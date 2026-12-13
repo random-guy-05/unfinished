@@ -9,4 +9,3 @@ matplotlib==3.11.2
 cellxgene-census==1.18.0
 requests==2.34.2
 h5py==3.16.0
-python-pptx  # pitch/build_deck.py only

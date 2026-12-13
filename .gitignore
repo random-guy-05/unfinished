@@ -6,8 +6,6 @@ data/*
 !data/provenance.json
 data/analysis/*.h5ad
 data/analysis/*.pkl
-# Microsoft theme converted locally (see pitch/build_deck.py)
-pitch/Editorial-new.pptx
 .venv/
 __pycache__/
 .DS_Store

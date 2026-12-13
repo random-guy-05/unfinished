@@ -5,7 +5,7 @@
    (or trains people for that field). Kept grants carry a topic and a verdict: can public data finish part of it today?
 3. NIH RePORTER check: is any award under the same core project number still active?
 
-Outputs: site/directory.json (for the page), data/directory/cardio_directory.csv
+Outputs: site/data.json, data/directory/directory.json and data/directory/directory.csv
 """
 import os, re, json, time, subprocess
 import pandas as pd
@@ -142,19 +142,20 @@ def main():
     print(meta)
 
 
-if __name__ == '__main__':
-    main()
+def directory_items():
+    """Read the saved four-agency reviews in the format used by the website."""
+    d = json.load(open(f'{W}/data/directory/directory.json'))
+    return [{'id': x['id'], 'code': x['code'], 'title': x['title'], 'org': x['org'] + (', ' + x['state'] if x['state'] else ''),
+                     'left': x['left'], 'can': x['verdict'], 'why': x['why']} for x in d['grants']]
 
 
 def update_page():
-    """Replace the directory items in site/data.json (D['orphans']); nothing else on the page changes."""
-    d = json.load(open(f'{W}/data/directory/directory.json'))
     D = json.load(open(f'{W}/site/data.json'))
-    D['orphans'] = [{'id': x['id'], 'code': x['code'], 'title': x['title'], 'org': x['org'] + (', ' + x['state'] if x['state'] else ''),
-                     'left': x['left'], 'can': x['verdict'], 'why': x['why']} for x in d['grants']]
+    D['orphans'] = directory_items()
     json.dump(D, open(f'{W}/site/data.json', 'w'), separators=(',', ':'))
     print('directory items:', len(D['orphans']))
 
 
 if __name__ == '__main__':
+    main()
     update_page()
