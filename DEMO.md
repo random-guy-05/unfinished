@@ -18,7 +18,7 @@ Open Grant directory. Expand a review to show how the team assessed feasibility.
 
 Select Partly feasible, then return to All review notes. Search HL168956 and expand the UC Davis result.
 
-> That’s how we came up with Unfinished. We reviewed 356 grants. For 82, public data could answer at least part of a research question. Here’s what comes up when I search for this UC Davis fellowship.
+> That’s how we came up with Unfinished. We reviewed all 2,951 still-cut grants. For 210, public data could answer at least part of a research question. Here’s what comes up when I search for this UC Davis fellowship.
 
 ## 0:47 / Slide 4
 

@@ -106,6 +106,11 @@ def main():
     for k, v in J2.items(): verdicts[k] = (False,) + v
     for k in shortlist:
         verdicts.setdefault(k, (False, '', 'No', 'Read by hand: needs new samples, lab work, a trial or restricted data.'))
+    # every other still-cut grant, read by hand title by title (data/directory/verdicts_rest.json)
+    for k, (verdict, topic, why, _code) in json.load(open(f'{W}/data/directory/verdicts_rest.json')).items():
+        verdicts.setdefault(k, (False, topic, verdict, why))
+    missing = set(allg.index) - set(verdicts)
+    assert not missing, f'{len(missing)} still-cut grants have no verdict'
     cache = json.load(open(CACHE)) if os.path.exists(CACHE) else {}
     out = []
     for aid, (cv, topic, verdict, why) in verdicts.items():
@@ -120,7 +125,7 @@ def main():
         out.append({'id': aid, 'agency': r['agency'], 'code': code, 'title': r['title'],
                     'org': str(r['org']).title().replace(' Of ', ' of ').replace(' At ', ' at ').replace(' And ', ' and '),
                     'state': r['state'] if isinstance(r['state'], str) else '', 'field': r['field'], 'status': r['status'], 'disrupted': r['disrupted'],
-                    'left': float(r['left']) if pd.notna(r['left']) else None, 'cardio': cv, 'topic': topic or r['field'] or r['agency'],
+                    'left': float(r['left']) if pd.notna(r['left']) else None, 'cardio': cv, 'topic': topic or (r['field'] if isinstance(r['field'], str) and r['field'] else r['agency']),
                     'verdict': verdict, 'why': why, 'checked': bool(check), 'active_awards': active, 'link': r['link']})
     json.dump(cache, open(CACHE, 'w'))
     order = {'Yes': 0, 'Partly': 1, 'No': 2}

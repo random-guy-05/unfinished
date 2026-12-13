@@ -8,7 +8,7 @@ Unfinished revisits research questions from NIH awards affected by funding disru
 
 ## Case study
 
-We screened 5,590 NIH awards affected by funding disruptions. Our December 2026 analysis counted 383 heart research awards, including 43 still marked as disrupted. Our searchable directory covers 356 still-cut NIH, NSF and AHRQ awards we read by hand, in every field; 82 have an aim public data can answer today.
+We screened 5,590 NIH awards affected by funding disruptions. Our December 2026 analysis counted 383 heart research awards, including 43 still marked as disrupted. Our searchable directory covers all 2,951 still-cut NIH, NSF, CDC and AHRQ awards, each read by hand, in every field; 210 have an aim public data can answer today.
 
 One UC Davis fellowship, F31HL168956, proposed testing whether strain on heart tissue activates an inflammation sensor called NLRP3 and contributes to atrial fibrillation. Its engineered tissue would contain heart muscle cells and fibroblasts. We asked which cells carry NLRP3 RNA in human atria.
 

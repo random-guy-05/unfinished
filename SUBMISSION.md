@@ -16,7 +16,7 @@ Funding records tell us when a grant changed status. They rarely tell us which s
 
 I’ve used public datasets to study heart disease, so when I read about the NIH funding cuts, I wondered whether those same datasets could help answer questions in the affected proposals.
 
-We built Unfinished to make those questions searchable. We screened 5,590 NIH awards and reviewed 356 disrupted grants across NIH, NSF and AHRQ. You can search by institution, project or award number and see what each study would need. We identified 12 projects where public data could address a research aim and 70 where it could address part of one.
+We built Unfinished to make those questions searchable. We screened 5,590 NIH awards and reviewed all 2,951 still-cut grants across NIH, NSF, CDC and AHRQ. You can search by institution, project or award number and see what each study would need. We identified 31 projects where public data could address a research aim and 179 where it could address part of one.
 
 We tried it ourselves with a UC Davis fellowship on atrial fibrillation. The proposed experiment would apply strain to tissue made of heart muscle cells and fibroblasts to see whether it activated an inflammation sensor called NLRP3. We wanted to know which cells in human hearts carry RNA for that sensor.
 
