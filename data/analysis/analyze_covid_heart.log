@@ -1,0 +1,135 @@
+                                             donors     ec
+cohort                                                    
+COVID autopsy · Broad (Delorey 2021)             17  10574
+COVID autopsy · CZ Biohub (eLife 2023)           10   6238
+DCM · Reichart 2022                              50  38433
+Healthy · CZ Biohub control (TS02)                1    735
+Healthy · Heart Cell Atlas 2020                  14  11626
+Healthy · Reichart 2022                          18  11573
+Postmortem · GTEx postmortem (Eraslan 2022)       3   7111
+
+                                 covid                                  comparator                                               var  n_covid  n_cmp  covid_mean  cmp_mean    diff      p   p_bh
+  COVID autopsy · Broad (Delorey 2021)                     Healthy · Reichart 2022                         KLF2/4 protective program       17     18     -0.2030    0.0022 -0.2051 0.1511 0.2266
+  COVID autopsy · Broad (Delorey 2021)                     Healthy · Reichart 2022 Flow/BMP quiescence (KLF2, ID1, ID3, KANK3, RGCC)       17     18     -2.8885   -0.0071 -2.8814 0.0000 0.0000
+  COVID autopsy · Broad (Delorey 2021)                     Healthy · Reichart 2022                                              KLF2       17     18      1.1682    1.7276 -0.5594 0.0001    NaN
+  COVID autopsy · Broad (Delorey 2021)                     Healthy · Reichart 2022                                               ID1       17     18      1.3719    2.7425 -1.3706 0.0000    NaN
+  COVID autopsy · Broad (Delorey 2021)                     Healthy · Reichart 2022                                               ID3       17     18      0.8837    2.0791 -1.1954 0.0000    NaN
+  COVID autopsy · Broad (Delorey 2021)                     Healthy · Reichart 2022                                             KANK3       17     18      0.7732    1.7710 -0.9978 0.0000    NaN
+  COVID autopsy · Broad (Delorey 2021)                     Healthy · Reichart 2022                                              RGCC       17     18      0.9324    1.6791 -0.7467 0.0000    NaN
+  COVID autopsy · Broad (Delorey 2021)             Healthy · Heart Cell Atlas 2020                         KLF2/4 protective program       17     14     -0.2030   -0.0028 -0.2002 0.2112 0.2112
+  COVID autopsy · Broad (Delorey 2021)             Healthy · Heart Cell Atlas 2020 Flow/BMP quiescence (KLF2, ID1, ID3, KANK3, RGCC)       17     14     -2.8885    0.0091 -2.8977 0.0000 0.0000
+  COVID autopsy · Broad (Delorey 2021)             Healthy · Heart Cell Atlas 2020                                              KLF2       17     14      1.1682    1.6440 -0.4758 0.0011    NaN
+  COVID autopsy · Broad (Delorey 2021)             Healthy · Heart Cell Atlas 2020                                               ID1       17     14      1.3719    2.7817 -1.4098 0.0000    NaN
+  COVID autopsy · Broad (Delorey 2021)             Healthy · Heart Cell Atlas 2020                                               ID3       17     14      0.8837    2.1907 -1.3070 0.0000    NaN
+  COVID autopsy · Broad (Delorey 2021)             Healthy · Heart Cell Atlas 2020                                             KANK3       17     14      0.7732    1.7203 -0.9471 0.0000    NaN
+  COVID autopsy · Broad (Delorey 2021)             Healthy · Heart Cell Atlas 2020                                              RGCC       17     14      0.9324    1.8023 -0.8699 0.0002    NaN
+  COVID autopsy · Broad (Delorey 2021)                         DCM · Reichart 2022                         KLF2/4 protective program       17     50     -0.2030   -0.0469 -0.1561 0.1397 0.2794
+  COVID autopsy · Broad (Delorey 2021)                         DCM · Reichart 2022 Flow/BMP quiescence (KLF2, ID1, ID3, KANK3, RGCC)       17     50     -2.8885   -0.1986 -2.6899 0.0000 0.0000
+  COVID autopsy · Broad (Delorey 2021)                         DCM · Reichart 2022                                              KLF2       17     50      1.1682    1.8633 -0.6951 0.0000    NaN
+  COVID autopsy · Broad (Delorey 2021)                         DCM · Reichart 2022                                               ID1       17     50      1.3719    2.6249 -1.2530 0.0000    NaN
+  COVID autopsy · Broad (Delorey 2021)                         DCM · Reichart 2022                                               ID3       17     50      0.8837    1.8521 -0.9685 0.0000    NaN
+  COVID autopsy · Broad (Delorey 2021)                         DCM · Reichart 2022                                             KANK3       17     50      0.7732    1.6295 -0.8563 0.0000    NaN
+  COVID autopsy · Broad (Delorey 2021)                         DCM · Reichart 2022                                              RGCC       17     50      0.9324    1.7370 -0.8046 0.0000    NaN
+  COVID autopsy · Broad (Delorey 2021) Postmortem · GTEx postmortem (Eraslan 2022)                         KLF2/4 protective program       17      3     -0.2030    0.1350 -0.3380 0.1789 0.2684
+  COVID autopsy · Broad (Delorey 2021) Postmortem · GTEx postmortem (Eraslan 2022) Flow/BMP quiescence (KLF2, ID1, ID3, KANK3, RGCC)       17      3     -2.8885   -1.2536 -1.6349 0.0035 0.0211
+  COVID autopsy · Broad (Delorey 2021) Postmortem · GTEx postmortem (Eraslan 2022)                                              KLF2       17      3      1.1682    2.0331 -0.8649 0.0070    NaN
+  COVID autopsy · Broad (Delorey 2021) Postmortem · GTEx postmortem (Eraslan 2022)                                               ID1       17      3      1.3719    2.7404 -1.3685 0.0018    NaN
+  COVID autopsy · Broad (Delorey 2021) Postmortem · GTEx postmortem (Eraslan 2022)                                               ID3       17      3      0.8837    2.3768 -1.4931 0.0018    NaN
+  COVID autopsy · Broad (Delorey 2021) Postmortem · GTEx postmortem (Eraslan 2022)                                             KANK3       17      3      0.7732    0.0000  0.7732 0.0080    NaN
+  COVID autopsy · Broad (Delorey 2021) Postmortem · GTEx postmortem (Eraslan 2022)                                              RGCC       17      3      0.9324    1.9025 -0.9701 0.0018    NaN
+COVID autopsy · CZ Biohub (eLife 2023)                     Healthy · Reichart 2022                         KLF2/4 protective program       10     18      0.0350    0.0022  0.0329 0.9046 0.9046
+COVID autopsy · CZ Biohub (eLife 2023)                     Healthy · Reichart 2022 Flow/BMP quiescence (KLF2, ID1, ID3, KANK3, RGCC)       10     18     -2.9649   -0.0071 -2.9578 0.0000 0.0001
+COVID autopsy · CZ Biohub (eLife 2023)                     Healthy · Reichart 2022                                              KLF2       10     18      1.1916    1.7276 -0.5360 0.0176    NaN
+COVID autopsy · CZ Biohub (eLife 2023)                     Healthy · Reichart 2022                                               ID1       10     18      1.0927    2.7425 -1.6498 0.0000    NaN
+COVID autopsy · CZ Biohub (eLife 2023)                     Healthy · Reichart 2022                                               ID3       10     18      0.7052    2.0791 -1.3739 0.0000    NaN
+COVID autopsy · CZ Biohub (eLife 2023)                     Healthy · Reichart 2022                                             KANK3       10     18      0.9244    1.7710 -0.8466 0.0000    NaN
+COVID autopsy · CZ Biohub (eLife 2023)                     Healthy · Reichart 2022                                              RGCC       10     18      0.9154    1.6791 -0.7637 0.0005    NaN
+COVID autopsy · CZ Biohub (eLife 2023)             Healthy · Heart Cell Atlas 2020                         KLF2/4 protective program       10     14      0.0350   -0.0028  0.0378 0.8836 0.8836
+COVID autopsy · CZ Biohub (eLife 2023)             Healthy · Heart Cell Atlas 2020 Flow/BMP quiescence (KLF2, ID1, ID3, KANK3, RGCC)       10     14     -2.9649    0.0091 -2.9740 0.0000 0.0003
+COVID autopsy · CZ Biohub (eLife 2023)             Healthy · Heart Cell Atlas 2020                                              KLF2       10     14      1.1916    1.6440 -0.4524 0.0376    NaN
+COVID autopsy · CZ Biohub (eLife 2023)             Healthy · Heart Cell Atlas 2020                                               ID1       10     14      1.0927    2.7817 -1.6890 0.0000    NaN
+COVID autopsy · CZ Biohub (eLife 2023)             Healthy · Heart Cell Atlas 2020                                               ID3       10     14      0.7052    2.1907 -1.4855 0.0000    NaN
+COVID autopsy · CZ Biohub (eLife 2023)             Healthy · Heart Cell Atlas 2020                                             KANK3       10     14      0.9244    1.7203 -0.7959 0.0001    NaN
+COVID autopsy · CZ Biohub (eLife 2023)             Healthy · Heart Cell Atlas 2020                                              RGCC       10     14      0.9154    1.8023 -0.8868 0.0008    NaN
+COVID autopsy · CZ Biohub (eLife 2023)                         DCM · Reichart 2022                         KLF2/4 protective program       10     50      0.0350   -0.0469  0.0819 0.8661 0.9447
+COVID autopsy · CZ Biohub (eLife 2023)                         DCM · Reichart 2022 Flow/BMP quiescence (KLF2, ID1, ID3, KANK3, RGCC)       10     50     -2.9649   -0.1986 -2.7663 0.0000 0.0000
+COVID autopsy · CZ Biohub (eLife 2023)                         DCM · Reichart 2022                                              KLF2       10     50      1.1916    1.8633 -0.6717 0.0009    NaN
+COVID autopsy · CZ Biohub (eLife 2023)                         DCM · Reichart 2022                                               ID1       10     50      1.0927    2.6249 -1.5322 0.0000    NaN
+COVID autopsy · CZ Biohub (eLife 2023)                         DCM · Reichart 2022                                               ID3       10     50      0.7052    1.8521 -1.1469 0.0000    NaN
+COVID autopsy · CZ Biohub (eLife 2023)                         DCM · Reichart 2022                                             KANK3       10     50      0.9244    1.6295 -0.7051 0.0000    NaN
+COVID autopsy · CZ Biohub (eLife 2023)                         DCM · Reichart 2022                                              RGCC       10     50      0.9154    1.7370 -0.8215 0.0000    NaN
+COVID autopsy · CZ Biohub (eLife 2023) Postmortem · GTEx postmortem (Eraslan 2022)                         KLF2/4 protective program       10      3      0.0350    0.1350 -0.1000 0.9371 0.9371
+COVID autopsy · CZ Biohub (eLife 2023) Postmortem · GTEx postmortem (Eraslan 2022) Flow/BMP quiescence (KLF2, ID1, ID3, KANK3, RGCC)       10      3     -2.9649   -1.2536 -1.7113 0.0070 0.0420
+COVID autopsy · CZ Biohub (eLife 2023) Postmortem · GTEx postmortem (Eraslan 2022)                                              KLF2       10      3      1.1916    2.0331 -0.8415 0.0280    NaN
+COVID autopsy · CZ Biohub (eLife 2023) Postmortem · GTEx postmortem (Eraslan 2022)                                               ID1       10      3      1.0927    2.7404 -1.6478 0.0070    NaN
+COVID autopsy · CZ Biohub (eLife 2023) Postmortem · GTEx postmortem (Eraslan 2022)                                               ID3       10      3      0.7052    2.3768 -1.6716 0.0070    NaN
+COVID autopsy · CZ Biohub (eLife 2023) Postmortem · GTEx postmortem (Eraslan 2022)                                             KANK3       10      3      0.9244    0.0000  0.9244 0.0137    NaN
+COVID autopsy · CZ Biohub (eLife 2023) Postmortem · GTEx postmortem (Eraslan 2022)                                              RGCC       10      3      0.9154    1.9025 -0.9871 0.0070    NaN
+cohort                                             COVID autopsy · Broad (Delorey 2021)  COVID autopsy · CZ Biohub (eLife 2023)  DCM · Reichart 2022  Healthy · CZ Biohub control (TS02)  Healthy · Heart Cell Atlas 2020  Healthy · Reichart 2022  Postmortem · GTEx postmortem (Eraslan 2022)
+KLF2                                                                               1.17                                    1.19                 1.86                                0.84                             1.64                     1.73                                         2.03
+KLF4                                                                               0.54                                    0.75                 0.83                                0.31                             0.87                     0.75                                         0.83
+NOS3                                                                               0.64                                    0.78                 0.59                                0.46                             0.48                     0.52                                         0.40
+THBD                                                                               0.51                                    0.61                 0.33                                0.16                             0.63                     0.56                                         0.75
+ID1                                                                                1.37                                    1.09                 2.62                                1.17                             2.78                     2.74                                         2.74
+ID3                                                                                0.88                                    0.71                 1.85                                0.56                             2.19                     2.08                                         2.38
+KANK3                                                                              0.77                                    0.92                 1.63                                1.07                             1.72                     1.77                                         0.00
+RGCC                                                                               0.93                                    0.92                 1.74                                1.26                             1.80                     1.68                                         1.90
+Flow/BMP quiescence (KLF2, ID1, ID3, KANK3, RGCC)                                 -2.89                                   -2.96                -0.20                               -2.95                             0.01                    -0.01                                        -1.25
+
+                                cohort                                               var  n     rho      p
+  COVID autopsy · Broad (Delorey 2021)                         KLF2/4 protective program 17 -0.3250 0.2031
+  COVID autopsy · Broad (Delorey 2021)                           Inflammatory activation 17 -0.0294 0.9107
+  COVID autopsy · Broad (Delorey 2021)                               Interferon response 17 -0.5077 0.0375
+  COVID autopsy · Broad (Delorey 2021)                     Antigen presentation (MHC II) 17 -0.0319 0.9033
+  COVID autopsy · Broad (Delorey 2021)                                    Pro-thrombotic 17  0.1263 0.6291
+  COVID autopsy · Broad (Delorey 2021) Flow/BMP quiescence (KLF2, ID1, ID3, KANK3, RGCC) 17  0.1594 0.5411
+  COVID autopsy · Broad (Delorey 2021)                                              KLF2 17  0.1901 0.4650
+  COVID autopsy · Broad (Delorey 2021)                                              KLF4 17 -0.1950 0.4533
+  COVID autopsy · Broad (Delorey 2021)                                              NOS3 17 -0.4684 0.0579
+  COVID autopsy · Broad (Delorey 2021)                                              THBD 17 -0.2980 0.2454
+  COVID autopsy · Broad (Delorey 2021)                                               ID1 17 -0.2575 0.3184
+  COVID autopsy · Broad (Delorey 2021)                                               ID3 17 -0.2452 0.3427
+  COVID autopsy · Broad (Delorey 2021)                                             KANK3 17  0.3716 0.1420
+  COVID autopsy · Broad (Delorey 2021)                                              RGCC 17  0.1888 0.4679
+COVID autopsy · CZ Biohub (eLife 2023)                         KLF2/4 protective program 10 -0.1341 0.7118
+COVID autopsy · CZ Biohub (eLife 2023)                           Inflammatory activation 10 -0.0976 0.7886
+COVID autopsy · CZ Biohub (eLife 2023)                               Interferon response 10  0.0793 0.8277
+COVID autopsy · CZ Biohub (eLife 2023)                     Antigen presentation (MHC II) 10  0.0793 0.8277
+COVID autopsy · CZ Biohub (eLife 2023)                                    Pro-thrombotic 10 -0.2256 0.5308
+COVID autopsy · CZ Biohub (eLife 2023) Flow/BMP quiescence (KLF2, ID1, ID3, KANK3, RGCC) 10 -0.1951 0.5890
+COVID autopsy · CZ Biohub (eLife 2023)                                              KLF2 10 -0.1890 0.6010
+COVID autopsy · CZ Biohub (eLife 2023)                                              KLF4 10 -0.0244 0.9467
+COVID autopsy · CZ Biohub (eLife 2023)                                              NOS3 10  0.0061 0.9867
+COVID autopsy · CZ Biohub (eLife 2023)                                              THBD 10 -0.3354 0.3435
+COVID autopsy · CZ Biohub (eLife 2023)                                               ID1 10 -0.0732 0.8408
+COVID autopsy · CZ Biohub (eLife 2023)                                               ID3 10 -0.2195 0.5423
+COVID autopsy · CZ Biohub (eLife 2023)                                             KANK3 10  0.1220 0.7372
+COVID autopsy · CZ Biohub (eLife 2023)                                              RGCC 10 -0.3720 0.2899
+           Both (ranked within cohort)                         KLF2/4 protective program 27 -0.2563 0.1970
+           Both (ranked within cohort)                           Inflammatory activation 27 -0.0561 0.7811
+           Both (ranked within cohort)                               Interferon response 27 -0.3114 0.1138
+           Both (ranked within cohort)                     Antigen presentation (MHC II) 27  0.0076 0.9698
+           Both (ranked within cohort)                                    Pro-thrombotic 27 -0.0008 0.9970
+           Both (ranked within cohort) Flow/BMP quiescence (KLF2, ID1, ID3, KANK3, RGCC) 27  0.0141 0.9445
+           Both (ranked within cohort)                                              KLF2 27  0.0564 0.7800
+           Both (ranked within cohort)                                              KLF4 27 -0.1389 0.4896
+           Both (ranked within cohort)                                              NOS3 27 -0.2749 0.1652
+           Both (ranked within cohort)                                              THBD 27 -0.3198 0.1039
+           Both (ranked within cohort)                                               ID1 27 -0.2051 0.3048
+           Both (ranked within cohort)                                               ID3 27 -0.2399 0.2281
+           Both (ranked within cohort)                                             KANK3 27  0.2790 0.1587
+           Both (ranked within cohort)                                              RGCC 27 -0.0151 0.9403
+
+Delorey confounders (Spearman with KLF2/4 program):
+pmi_h KLF2 17 [-0.194  0.456]
+pmi_h Flow/BMP qui 17 [0.018 0.944]
+imv_days KLF2 17 [-0.445  0.073]
+imv_days Flow/BMP qui 17 [-0.473  0.055]
+viral_per_million KLF2 17 [-0.154  0.554]
+viral_per_million Flow/BMP qui 17 [-0.164  0.529]
+n_ec KLF2 17 [-0.279  0.277]
+n_ec Flow/BMP qui 17 [-0.088  0.736]
+days_ill KLF2 17 [0.19  0.465]
+days_ill Flow/BMP qui 17 [0.159 0.541]
+prior heart dz {'count': {0.0: 9.0, 1.0: 8.0}, 'mean': {0.0: -0.34, 1.0: -0.05}}
+days_ill vs pmi [-0.427  0.088]

@@ -1,0 +1,242 @@
+{
+ "dataset": "GSE209664",
+ "pmid": "36537711",
+ "cells_ec": 2026,
+ "label_agreement": 0.894,
+ "mice": [
+  {
+   "mouse": "hyperoxia_female_mouse_number_1",
+   "sex": "female",
+   "condition": "hyperoxia",
+   "ec": 122,
+   "caps": 96,
+   "cap1_share": 29.2,
+   "cap1_share_markers": 22.9,
+   "p53_caps": 0.388,
+   "p53_cap2": 0.432,
+   "p21_pos_caps": 92.7
+  },
+  {
+   "mouse": "hyperoxia_female_mouse_number_2",
+   "sex": "female",
+   "condition": "hyperoxia",
+   "ec": 143,
+   "caps": 107,
+   "cap1_share": 29.0,
+   "cap1_share_markers": 20.6,
+   "p53_caps": 0.326,
+   "p53_cap2": 0.352,
+   "p21_pos_caps": 96.3
+  },
+  {
+   "mouse": "hyperoxia_female_mouse_number_4",
+   "sex": "female",
+   "condition": "hyperoxia",
+   "ec": 495,
+   "caps": 380,
+   "cap1_share": 30.3,
+   "cap1_share_markers": 14.5,
+   "p53_caps": 0.371,
+   "p53_cap2": 0.406,
+   "p21_pos_caps": 93.4
+  },
+  {
+   "mouse": "hyperoxia_male_mouse_number_1",
+   "sex": "male",
+   "condition": "hyperoxia",
+   "ec": 128,
+   "caps": 101,
+   "cap1_share": 25.7,
+   "cap1_share_markers": 29.7,
+   "p53_caps": 0.371,
+   "p53_cap2": 0.361,
+   "p21_pos_caps": 91.1
+  },
+  {
+   "mouse": "hyperoxia_male_mouse_number_3",
+   "sex": "male",
+   "condition": "hyperoxia",
+   "ec": 273,
+   "caps": 203,
+   "cap1_share": 40.4,
+   "cap1_share_markers": 34.0,
+   "p53_caps": 0.327,
+   "p53_cap2": 0.367,
+   "p21_pos_caps": 88.7
+  },
+  {
+   "mouse": "hyperoxia_male_mouse_number_4",
+   "sex": "male",
+   "condition": "hyperoxia",
+   "ec": 188,
+   "caps": 128,
+   "cap1_share": 31.2,
+   "cap1_share_markers": 31.2,
+   "p53_caps": 0.307,
+   "p53_cap2": 0.373,
+   "p21_pos_caps": 89.1
+  },
+  {
+   "mouse": "room_air_female_mouse_number_1",
+   "sex": "female",
+   "condition": "room_air",
+   "ec": 127,
+   "caps": 78,
+   "cap1_share": 61.5,
+   "cap1_share_markers": 55.1,
+   "p53_caps": -0.116,
+   "p53_cap2": -0.035,
+   "p21_pos_caps": 43.6
+  },
+  {
+   "mouse": "room_air_female_mouse_number_2",
+   "sex": "female",
+   "condition": "room_air",
+   "ec": 125,
+   "caps": 59,
+   "cap1_share": 79.7,
+   "cap1_share_markers": 78.0,
+   "p53_caps": -0.164,
+   "p53_cap2": -0.097,
+   "p21_pos_caps": 27.1
+  },
+  {
+   "mouse": "room_air_female_mouse_number_3",
+   "sex": "female",
+   "condition": "room_air",
+   "ec": 141,
+   "caps": 83,
+   "cap1_share": 86.7,
+   "cap1_share_markers": 80.7,
+   "p53_caps": -0.165,
+   "p53_cap2": -0.041,
+   "p21_pos_caps": 15.7
+  },
+  {
+   "mouse": "room_air_male_mouse_number_1",
+   "sex": "male",
+   "condition": "room_air",
+   "ec": 64,
+   "caps": 27,
+   "cap1_share": 63.0,
+   "cap1_share_markers": 63.0,
+   "p53_caps": -0.139,
+   "p53_cap2": -0.077,
+   "p21_pos_caps": 25.9
+  },
+  {
+   "mouse": "room_air_male_mouse_number_3",
+   "sex": "male",
+   "condition": "room_air",
+   "ec": 84,
+   "caps": 29,
+   "cap1_share": 82.8,
+   "cap1_share_markers": 79.3,
+   "p53_caps": -0.143,
+   "p53_cap2": -0.003,
+   "p21_pos_caps": 20.7
+  },
+  {
+   "mouse": "room_air_male_mouse_number_4",
+   "sex": "male",
+   "condition": "room_air",
+   "ec": 136,
+   "caps": 67,
+   "cap1_share": 59.7,
+   "cap1_share_markers": 53.7,
+   "p53_caps": -0.105,
+   "p53_cap2": -0.024,
+   "p21_pos_caps": 29.9
+  }
+ ],
+ "tests": [
+  {
+   "metric": "cap1_share",
+   "condition": "room_air",
+   "female_mean": 75.967,
+   "male_mean": 68.5,
+   "male_minus_female": -7.467,
+   "p_welch": 0.513,
+   "n": "3 F / 3 M"
+  },
+  {
+   "metric": "cap1_share",
+   "condition": "hyperoxia",
+   "female_mean": 29.5,
+   "male_mean": 32.433,
+   "male_minus_female": 2.933,
+   "p_welch": 0.565,
+   "n": "3 F / 3 M"
+  },
+  {
+   "metric": "cap1_share_markers",
+   "condition": "room_air",
+   "female_mean": 71.267,
+   "male_mean": 65.333,
+   "male_minus_female": -5.933,
+   "p_welch": 0.62,
+   "n": "3 F / 3 M"
+  },
+  {
+   "metric": "cap1_share_markers",
+   "condition": "hyperoxia",
+   "female_mean": 19.333,
+   "male_mean": 31.633,
+   "male_minus_female": 12.3,
+   "p_welch": 0.023,
+   "n": "3 F / 3 M"
+  },
+  {
+   "metric": "p53_caps",
+   "condition": "room_air",
+   "female_mean": -0.148,
+   "male_mean": -0.129,
+   "male_minus_female": 0.019,
+   "p_welch": 0.396,
+   "n": "3 F / 3 M"
+  },
+  {
+   "metric": "p53_caps",
+   "condition": "hyperoxia",
+   "female_mean": 0.362,
+   "male_mean": 0.335,
+   "male_minus_female": -0.027,
+   "p_welch": 0.37,
+   "n": "3 F / 3 M"
+  },
+  {
+   "metric": "p21_pos_caps",
+   "condition": "room_air",
+   "female_mean": 28.8,
+   "male_mean": 25.5,
+   "male_minus_female": -3.3,
+   "p_welch": 0.73,
+   "n": "3 F / 3 M"
+  },
+  {
+   "metric": "p21_pos_caps",
+   "condition": "hyperoxia",
+   "female_mean": 94.133,
+   "male_mean": 89.633,
+   "male_minus_female": -4.5,
+   "p_welch": 0.034,
+   "n": "3 F / 3 M"
+  }
+ ],
+ "hyperoxia_effect_by_sex": [
+  {
+   "sex": "female",
+   "ra_cap1": 76.0,
+   "hox_cap1": 29.5,
+   "change": -46.5,
+   "p_welch": 0.025
+  },
+  {
+   "sex": "male",
+   "ra_cap1": 68.5,
+   "hox_cap1": 32.4,
+   "change": -36.1,
+   "p_welch": 0.02
+  }
+ ]
+}

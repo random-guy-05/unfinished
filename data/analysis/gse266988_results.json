@@ -1,0 +1,849 @@
+{
+ "grant": "R00HL155845",
+ "dataset": "GSE266988",
+ "pmid": "40763040",
+ "order": [
+  "RA_wildtype",
+  "HOX_wildtype",
+  "RA_null",
+  "HOX_null",
+  "HOX_Tekmut1",
+  "HOX_Tekmut2"
+ ],
+ "nice": {
+  "RA_wildtype": "Room air, WT",
+  "HOX_wildtype": "Hyperoxia, WT",
+  "RA_null": "Room air, p53 null",
+  "HOX_null": "Hyperoxia, p53 null",
+  "HOX_Tekmut1": "Hyperoxia, EC p53 KO #1",
+  "HOX_Tekmut2": "Hyperoxia, EC p53 KO #2"
+ },
+ "cells_raw": {
+  "RA_wildtype": 7247,
+  "HOX_wildtype": 5043,
+  "RA_null": 4831,
+  "HOX_null": 9117,
+  "HOX_Tekmut1": 11736,
+  "HOX_Tekmut2": 8992
+ },
+ "cells_qc": {
+  "RA_wildtype": 6880,
+  "HOX_wildtype": 4643,
+  "RA_null": 4348,
+  "HOX_null": 8474,
+  "HOX_Tekmut1": 10947,
+  "HOX_Tekmut2": 8182
+ },
+ "lineage_counts": {
+  "RA_wildtype": {
+   "Doublet/ambiguous": 1128,
+   "Endothelial": 1254,
+   "Epithelial": 1986,
+   "Immune": 1147,
+   "Mesenchymal": 1365
+  },
+  "HOX_wildtype": {
+   "Doublet/ambiguous": 748,
+   "Endothelial": 1202,
+   "Epithelial": 853,
+   "Immune": 667,
+   "Mesenchymal": 1173
+  },
+  "RA_null": {
+   "Doublet/ambiguous": 827,
+   "Endothelial": 769,
+   "Epithelial": 1038,
+   "Immune": 696,
+   "Mesenchymal": 1018
+  },
+  "HOX_null": {
+   "Doublet/ambiguous": 802,
+   "Endothelial": 1393,
+   "Epithelial": 2427,
+   "Immune": 1822,
+   "Mesenchymal": 2030
+  },
+  "HOX_Tekmut1": {
+   "Doublet/ambiguous": 1314,
+   "Endothelial": 1807,
+   "Epithelial": 2806,
+   "Immune": 2224,
+   "Mesenchymal": 2796
+  },
+  "HOX_Tekmut2": {
+   "Doublet/ambiguous": 992,
+   "Endothelial": 1590,
+   "Epithelial": 1977,
+   "Immune": 1621,
+   "Mesenchymal": 2002
+  }
+ },
+ "p21_pos_pct_by_lineage": {
+  "RA_wildtype": {
+   "Endothelial": 21.1,
+   "Epithelial": 21.1,
+   "Mesenchymal": 10.0
+  },
+  "HOX_wildtype": {
+   "Endothelial": 77.7,
+   "Epithelial": 57.3,
+   "Mesenchymal": 51.2
+  },
+  "RA_null": {
+   "Endothelial": 13.9,
+   "Epithelial": 16.0,
+   "Mesenchymal": 8.7
+  },
+  "HOX_null": {
+   "Endothelial": 38.3,
+   "Epithelial": 46.6,
+   "Mesenchymal": 18.7
+  },
+  "HOX_Tekmut1": {
+   "Endothelial": 67.5,
+   "Epithelial": 68.1,
+   "Mesenchymal": 70.0
+  },
+  "HOX_Tekmut2": {
+   "Endothelial": 61.5,
+   "Epithelial": 66.9,
+   "Mesenchymal": 72.3
+  }
+ },
+ "ec_cells": {
+  "RA_wildtype": 1179,
+  "HOX_wildtype": 1116,
+  "RA_null": 702,
+  "HOX_null": 1288,
+  "HOX_Tekmut1": 1691,
+  "HOX_Tekmut2": 1474
+ },
+ "ec_marker_table": [
+  {
+   "ecl": "0",
+   "Car4": 0.44,
+   "Apln": 0.06,
+   "Tbx2": 0.14,
+   "Gpihbp1": 1.67,
+   "Kit": 1.92,
+   "Hpgd": 2.95,
+   "Gja5": 0.06,
+   "Slc6a2": 0.0,
+   "Vwf": 0.15,
+   "Prox1": 0.01,
+   "Mki67": 0.04,
+   "Cdkn1a": 0.16,
+   "Hmox1": 0.07,
+   "n": 1527,
+   "subtype": "Cap1 (gCap)"
+  },
+  {
+   "ecl": "1",
+   "Car4": 0.04,
+   "Apln": 0.03,
+   "Tbx2": 0.06,
+   "Gpihbp1": 0.74,
+   "Kit": 0.49,
+   "Hpgd": 2.06,
+   "Gja5": 1.38,
+   "Slc6a2": 0.01,
+   "Vwf": 2.11,
+   "Prox1": 0.02,
+   "Mki67": 0.04,
+   "Cdkn1a": 0.31,
+   "Hmox1": 0.09,
+   "n": 499,
+   "subtype": "Artery"
+  },
+  {
+   "ecl": "2",
+   "Car4": 0.01,
+   "Apln": 0.12,
+   "Tbx2": 0.02,
+   "Gpihbp1": 0.63,
+   "Kit": 0.19,
+   "Hpgd": 1.43,
+   "Gja5": 0.01,
+   "Slc6a2": 1.58,
+   "Vwf": 2.95,
+   "Prox1": 0.19,
+   "Mki67": 0.06,
+   "Cdkn1a": 0.4,
+   "Hmox1": 0.15,
+   "n": 285,
+   "subtype": "Vein"
+  },
+  {
+   "ecl": "3",
+   "Car4": 2.41,
+   "Apln": 1.46,
+   "Tbx2": 1.99,
+   "Gpihbp1": 0.44,
+   "Kit": 0.13,
+   "Hpgd": 2.04,
+   "Gja5": 0.01,
+   "Slc6a2": 0.0,
+   "Vwf": 0.02,
+   "Prox1": 0.01,
+   "Mki67": 0.02,
+   "Cdkn1a": 1.34,
+   "Hmox1": 0.07,
+   "n": 563,
+   "subtype": "Cap2 (aCap, Car4+)"
+  },
+  {
+   "ecl": "4",
+   "Car4": 1.82,
+   "Apln": 1.52,
+   "Tbx2": 1.24,
+   "Gpihbp1": 0.42,
+   "Kit": 0.05,
+   "Hpgd": 0.64,
+   "Gja5": 0.0,
+   "Slc6a2": 0.0,
+   "Vwf": 0.02,
+   "Prox1": 0.02,
+   "Mki67": 0.04,
+   "Cdkn1a": 1.61,
+   "Hmox1": 0.12,
+   "n": 933,
+   "subtype": "Cap2 (aCap, Car4+)"
+  },
+  {
+   "ecl": "5",
+   "Car4": 0.16,
+   "Apln": 1.51,
+   "Tbx2": 0.16,
+   "Gpihbp1": 0.6,
+   "Kit": 0.4,
+   "Hpgd": 0.09,
+   "Gja5": 0.02,
+   "Slc6a2": 0.0,
+   "Vwf": 0.11,
+   "Prox1": 0.03,
+   "Mki67": 0.05,
+   "Cdkn1a": 1.82,
+   "Hmox1": 0.81,
+   "n": 890,
+   "subtype": "Cap2 (aCap, Car4+)"
+  },
+  {
+   "ecl": "6",
+   "Car4": 0.42,
+   "Apln": 0.2,
+   "Tbx2": 0.18,
+   "Gpihbp1": 1.25,
+   "Kit": 1.46,
+   "Hpgd": 2.7,
+   "Gja5": 0.01,
+   "Slc6a2": 0.06,
+   "Vwf": 0.34,
+   "Prox1": 0.01,
+   "Mki67": 0.19,
+   "Cdkn1a": 1.08,
+   "Hmox1": 0.07,
+   "n": 496,
+   "subtype": "Cap1 (gCap)"
+  },
+  {
+   "ecl": "7",
+   "Car4": 0.39,
+   "Apln": 0.24,
+   "Tbx2": 0.24,
+   "Gpihbp1": 1.24,
+   "Kit": 0.98,
+   "Hpgd": 2.35,
+   "Gja5": 0.07,
+   "Slc6a2": 0.0,
+   "Vwf": 0.12,
+   "Prox1": 0.01,
+   "Mki67": 0.12,
+   "Cdkn1a": 0.45,
+   "Hmox1": 0.11,
+   "n": 1297,
+   "subtype": "Cap1 (gCap)"
+  },
+  {
+   "ecl": "8",
+   "Car4": 0.32,
+   "Apln": 0.45,
+   "Tbx2": 0.28,
+   "Gpihbp1": 0.89,
+   "Kit": 0.85,
+   "Hpgd": 1.69,
+   "Gja5": 0.04,
+   "Slc6a2": 0.02,
+   "Vwf": 0.17,
+   "Prox1": 0.01,
+   "Mki67": 2.03,
+   "Cdkn1a": 0.93,
+   "Hmox1": 0.08,
+   "n": 764,
+   "subtype": "Proliferating"
+  },
+  {
+   "ecl": "9",
+   "Car4": 0.32,
+   "Apln": 0.31,
+   "Tbx2": 0.2,
+   "Gpihbp1": 0.64,
+   "Kit": 0.27,
+   "Hpgd": 1.45,
+   "Gja5": 0.01,
+   "Slc6a2": 0.01,
+   "Vwf": 0.08,
+   "Prox1": 0.0,
+   "Mki67": 1.33,
+   "Cdkn1a": 0.69,
+   "Hmox1": 0.06,
+   "n": 196,
+   "subtype": "Proliferating"
+  }
+ ],
+ "transitional_cluster": {
+  "cluster": "5",
+  "fold_ECKO_vs_WT_HOX": 73.51
+ },
+ "ec_composition_pct": {
+  "RA_wildtype": {
+   "Artery": 7.9,
+   "Cap1 (gCap)": 70.8,
+   "Cap2 (aCap, Car4+)": 11.2,
+   "Proliferating": 5.1,
+   "Transitional capillary": 0.1,
+   "Vein": 4.9
+  },
+  "HOX_wildtype": {
+   "Artery": 4.5,
+   "Cap1 (gCap)": 53.1,
+   "Cap2 (aCap, Car4+)": 29.6,
+   "Proliferating": 6.9,
+   "Transitional capillary": 0.4,
+   "Vein": 5.6
+  },
+  "RA_null": {
+   "Artery": 6.3,
+   "Cap1 (gCap)": 74.1,
+   "Cap2 (aCap, Car4+)": 10.4,
+   "Proliferating": 5.0,
+   "Transitional capillary": 0.4,
+   "Vein": 3.8
+  },
+  "HOX_null": {
+   "Artery": 6.5,
+   "Cap1 (gCap)": 43.6,
+   "Cap2 (aCap, Car4+)": 21.4,
+   "Proliferating": 23.8,
+   "Transitional capillary": 1.3,
+   "Vein": 3.4
+  },
+  "HOX_Tekmut1": {
+   "Artery": 7.5,
+   "Cap1 (gCap)": 22.8,
+   "Cap2 (aCap, Car4+)": 22.4,
+   "Proliferating": 12.8,
+   "Transitional capillary": 30.8,
+   "Vein": 3.7
+  },
+  "HOX_Tekmut2": {
+   "Artery": 6.9,
+   "Cap1 (gCap)": 28.8,
+   "Cap2 (aCap, Car4+)": 20.8,
+   "Proliferating": 18.0,
+   "Transitional capillary": 23.3,
+   "Vein": 2.2
+  }
+ },
+ "cap1_share_of_capillaries": {
+  "RA_wildtype": 86.3,
+  "HOX_wildtype": 64.2,
+  "RA_null": 87.7,
+  "HOX_null": 67.1,
+  "HOX_Tekmut1": 50.5,
+  "HOX_Tekmut2": 58.1
+ },
+ "programs_caps": {
+  "HOX_Tekmut1|Cap1 (gCap)": {
+   "p53 targets": -0.028,
+   "Oxidative stress": -0.033,
+   "Growth factors": 0.194
+  },
+  "HOX_Tekmut1|Cap2 (aCap, Car4+)": {
+   "p53 targets": 0.304,
+   "Oxidative stress": -0.015,
+   "Growth factors": 0.417
+  },
+  "HOX_Tekmut1|Transitional capillary": {
+   "p53 targets": 0.266,
+   "Oxidative stress": 0.45,
+   "Growth factors": 0.495
+  },
+  "HOX_Tekmut2|Cap1 (gCap)": {
+   "p53 targets": -0.096,
+   "Oxidative stress": -0.038,
+   "Growth factors": 0.277
+  },
+  "HOX_Tekmut2|Cap2 (aCap, Car4+)": {
+   "p53 targets": 0.254,
+   "Oxidative stress": -0.004,
+   "Growth factors": 0.446
+  },
+  "HOX_Tekmut2|Transitional capillary": {
+   "p53 targets": 0.16,
+   "Oxidative stress": 0.466,
+   "Growth factors": 0.446
+  },
+  "HOX_null|Cap1 (gCap)": {
+   "p53 targets": -0.175,
+   "Oxidative stress": -0.069,
+   "Growth factors": 0.19
+  },
+  "HOX_null|Cap2 (aCap, Car4+)": {
+   "p53 targets": -0.11,
+   "Oxidative stress": -0.075,
+   "Growth factors": 0.341
+  },
+  "HOX_null|Transitional capillary": {
+   "p53 targets": -0.172,
+   "Oxidative stress": 0.04,
+   "Growth factors": 0.252
+  },
+  "HOX_wildtype|Cap1 (gCap)": {
+   "p53 targets": 0.03,
+   "Oxidative stress": -0.086,
+   "Growth factors": 0.136
+  },
+  "HOX_wildtype|Cap2 (aCap, Car4+)": {
+   "p53 targets": 0.305,
+   "Oxidative stress": -0.091,
+   "Growth factors": 0.296
+  },
+  "HOX_wildtype|Transitional capillary": {
+   "p53 targets": 0.026,
+   "Oxidative stress": 0.021,
+   "Growth factors": 0.145
+  },
+  "RA_null|Cap1 (gCap)": {
+   "p53 targets": -0.208,
+   "Oxidative stress": -0.107,
+   "Growth factors": 0.223
+  },
+  "RA_null|Cap2 (aCap, Car4+)": {
+   "p53 targets": -0.173,
+   "Oxidative stress": -0.12,
+   "Growth factors": 0.385
+  },
+  "RA_null|Transitional capillary": {
+   "p53 targets": -0.205,
+   "Oxidative stress": -0.054,
+   "Growth factors": 0.151
+  },
+  "RA_wildtype|Cap1 (gCap)": {
+   "p53 targets": -0.189,
+   "Oxidative stress": -0.095,
+   "Growth factors": 0.211
+  },
+  "RA_wildtype|Cap2 (aCap, Car4+)": {
+   "p53 targets": -0.101,
+   "Oxidative stress": -0.109,
+   "Growth factors": 0.357
+  },
+  "RA_wildtype|Transitional capillary": {
+   "p53 targets": -0.278,
+   "Oxidative stress": -0.18,
+   "Growth factors": 0.336
+  }
+ },
+ "p21_pos_caps": {
+  "RA_wildtype": {
+   "Cap1 (gCap)": 15.4,
+   "Cap2 (aCap, Car4+)": 40.2,
+   "Transitional capillary": 100.0
+  },
+  "HOX_wildtype": {
+   "Cap1 (gCap)": 71.8,
+   "Cap2 (aCap, Car4+)": 94.2,
+   "Transitional capillary": 25.0
+  },
+  "RA_null": {
+   "Cap1 (gCap)": 11.3,
+   "Cap2 (aCap, Car4+)": 16.4,
+   "Transitional capillary": 33.3
+  },
+  "HOX_null": {
+   "Cap1 (gCap)": 28.5,
+   "Cap2 (aCap, Car4+)": 43.6,
+   "Transitional capillary": 29.4
+  },
+  "HOX_Tekmut1": {
+   "Cap1 (gCap)": 44.8,
+   "Cap2 (aCap, Car4+)": 84.2,
+   "Transitional capillary": 83.7
+  },
+  "HOX_Tekmut2": {
+   "Cap1 (gCap)": 40.0,
+   "Cap2 (aCap, Car4+)": 79.2,
+   "Transitional capillary": 77.6
+  }
+ },
+ "sex_counts_ec": {
+  "RA_wildtype": {
+   "F": 1136,
+   "M": 0,
+   "unassigned": 43
+  },
+  "HOX_wildtype": {
+   "F": 646,
+   "M": 372,
+   "unassigned": 98
+  },
+  "RA_null": {
+   "F": 469,
+   "M": 170,
+   "unassigned": 63
+  },
+  "HOX_null": {
+   "F": 0,
+   "M": 1103,
+   "unassigned": 185
+  },
+  "HOX_Tekmut1": {
+   "F": 754,
+   "M": 713,
+   "unassigned": 224
+  },
+  "HOX_Tekmut2": {
+   "F": 618,
+   "M": 655,
+   "unassigned": 201
+  }
+ },
+ "sex_rows": [
+  {
+   "sample": "RA_wildtype",
+   "sex": "F",
+   "ec_cells": 1136,
+   "cap_cells": 950,
+   "cap1_share": 86.3,
+   "transitional_pct": 0.1,
+   "p53_cap2": -0.105,
+   "p53_cap1": -0.191,
+   "p21_pos_caps": 18.8,
+   "stress_caps": -0.096
+  },
+  {
+   "sample": "HOX_wildtype",
+   "sex": "F",
+   "ec_cells": 646,
+   "cap_cells": 552,
+   "cap1_share": 70.7,
+   "transitional_pct": 0.3,
+   "p53_cap2": 0.291,
+   "p53_cap1": 0.018,
+   "p21_pos_caps": 76.3,
+   "stress_caps": -0.087
+  },
+  {
+   "sample": "HOX_wildtype",
+   "sex": "M",
+   "ec_cells": 372,
+   "cap_cells": 302,
+   "cap1_share": 53.0,
+   "transitional_pct": 0.5,
+   "p53_cap2": 0.307,
+   "p53_cap1": 0.047,
+   "p21_pos_caps": 86.1,
+   "stress_caps": -0.096
+  },
+  {
+   "sample": "RA_null",
+   "sex": "F",
+   "ec_cells": 469,
+   "cap_cells": 399,
+   "cap1_share": 86.7,
+   "transitional_pct": 0.4,
+   "p53_cap2": -0.189,
+   "p53_cap1": -0.213,
+   "p21_pos_caps": 11.5,
+   "stress_caps": -0.107
+  },
+  {
+   "sample": "RA_null",
+   "sex": "M",
+   "ec_cells": 170,
+   "cap_cells": 147,
+   "cap1_share": 89.1,
+   "transitional_pct": 0.6,
+   "p53_cap2": -0.16,
+   "p53_cap1": -0.203,
+   "p21_pos_caps": 11.6,
+   "stress_caps": -0.113
+  },
+  {
+   "sample": "HOX_null",
+   "sex": "M",
+   "ec_cells": 1103,
+   "cap_cells": 742,
+   "cap1_share": 65.6,
+   "transitional_pct": 1.3,
+   "p53_cap2": -0.112,
+   "p53_cap1": -0.177,
+   "p21_pos_caps": 34.6,
+   "stress_caps": -0.072
+  },
+  {
+   "sample": "HOX_Tekmut1",
+   "sex": "F",
+   "ec_cells": 754,
+   "cap_cells": 275,
+   "cap1_share": 43.3,
+   "transitional_pct": 40.8,
+   "p53_cap2": 0.239,
+   "p53_cap1": -0.033,
+   "p21_pos_caps": 66.9,
+   "stress_caps": -0.031
+  },
+  {
+   "sample": "HOX_Tekmut1",
+   "sex": "M",
+   "ec_cells": 713,
+   "cap_cells": 394,
+   "cap1_share": 54.3,
+   "transitional_pct": 21.7,
+   "p53_cap2": 0.376,
+   "p53_cap1": -0.028,
+   "p21_pos_caps": 62.7,
+   "stress_caps": -0.021
+  },
+  {
+   "sample": "HOX_Tekmut2",
+   "sex": "F",
+   "ec_cells": 618,
+   "cap_cells": 306,
+   "cap1_share": 61.1,
+   "transitional_pct": 27.7,
+   "p53_cap2": 0.213,
+   "p53_cap1": -0.118,
+   "p21_pos_caps": 52.3,
+   "stress_caps": -0.029
+  },
+  {
+   "sample": "HOX_Tekmut2",
+   "sex": "M",
+   "ec_cells": 655,
+   "cap_cells": 357,
+   "cap1_share": 55.2,
+   "transitional_pct": 18.6,
+   "p53_cap2": 0.285,
+   "p53_cap1": -0.083,
+   "p21_pos_caps": 59.4,
+   "stress_caps": -0.02
+  }
+ ],
+ "sex_tests": [
+  {
+   "sample": "HOX_wildtype",
+   "F_caps": 552,
+   "M_caps": 302,
+   "cap1_odds_ratio_F_vs_M": 2.14,
+   "p_cap1": 3.43e-07,
+   "p53_M_minus_F": 0.071,
+   "p_p53": 0.000122
+  },
+  {
+   "sample": "RA_null",
+   "F_caps": 399,
+   "M_caps": 147,
+   "cap1_odds_ratio_F_vs_M": 0.8,
+   "p_cap1": 0.561,
+   "p53_M_minus_F": 0.012,
+   "p_p53": 0.121
+  },
+  {
+   "sample": "HOX_Tekmut1",
+   "F_caps": 275,
+   "M_caps": 394,
+   "cap1_odds_ratio_F_vs_M": 0.64,
+   "p_cap1": 0.00592,
+   "p53_M_minus_F": 0.036,
+   "p_p53": 0.523
+  },
+  {
+   "sample": "HOX_Tekmut2",
+   "F_caps": 306,
+   "M_caps": 357,
+   "cap1_odds_ratio_F_vs_M": 1.28,
+   "p_cap1": 0.134,
+   "p53_M_minus_F": 0.071,
+   "p_p53": 0.000698
+  }
+ ],
+ "top_markers": {
+  "Cap1 (gCap)": [
+   "Plcb1",
+   "Nckap5",
+   "Ptprm",
+   "Glp1r",
+   "Prex2",
+   "Kit",
+   "Ldb2",
+   "Ncald",
+   "Cyyr1",
+   "Hpgd",
+   "Epas1",
+   "Tek"
+  ],
+  "Vein": [
+   "Nr2f2",
+   "Pgm5",
+   "Car8",
+   "Cpe",
+   "Vwf",
+   "Eln",
+   "Tshz2",
+   "Zfpm2",
+   "Fbln2",
+   "Fstl1",
+   "Fbln5",
+   "Bgn"
+  ],
+  "Artery": [
+   "Ltbp4",
+   "Adgrg6",
+   "Cxcl12",
+   "Mecom",
+   "Fstl1",
+   "Efnb2",
+   "Col5a2",
+   "Vwf",
+   "Pcsk5",
+   "Thsd7a",
+   "Ptprb",
+   "Gja5"
+  ],
+  "Cap2 (aCap, Car4+)": [
+   "Kitl",
+   "Pmp22",
+   "Car4",
+   "Kdr",
+   "Timp3",
+   "Igfbp7",
+   "Tbx2",
+   "Rgs6",
+   "Emp2",
+   "Cyp4b1",
+   "2610203C22Rik",
+   "Cldn5"
+  ],
+  "Proliferating": [
+   "Hmgb2",
+   "Top2a",
+   "Mki67",
+   "H2afz",
+   "Prc1",
+   "Hist1h2ap",
+   "Birc5",
+   "Cenpf",
+   "Smc2",
+   "Stmn1",
+   "Tpx2",
+   "Ube2c"
+  ],
+  "Transitional capillary": [
+   "Esd",
+   "Ftl1",
+   "Eif1",
+   "2410006H16Rik",
+   "Taldo1",
+   "Gas5",
+   "Eif5",
+   "Snhg1",
+   "H3f3b",
+   "Rhoc",
+   "Cd63",
+   "1110038B12Rik"
+  ]
+ },
+ "transitional_vs_cap2": [
+  [
+   "Taldo1",
+   2.930000066757202
+  ],
+  [
+   "Esd",
+   2.990000009536743
+  ],
+  [
+   "Npm1",
+   1.7200000286102295
+  ],
+  [
+   "Gas5",
+   1.9600000381469727
+  ],
+  [
+   "Cd63",
+   2.740000009536743
+  ],
+  [
+   "Tmsb4x",
+   1.7999999523162842
+  ],
+  [
+   "2410006H16Rik",
+   2.2300000190734863
+  ],
+  [
+   "1110038B12Rik",
+   2.680000066757202
+  ],
+  [
+   "Snhg1",
+   2.6500000953674316
+  ],
+  [
+   "Eif5a",
+   1.5700000524520874
+  ],
+  [
+   "Crim1",
+   3.1700000762939453
+  ],
+  [
+   "Ftl1",
+   1.8700000047683716
+  ],
+  [
+   "Cnbp",
+   1.4500000476837158
+  ],
+  [
+   "H3f3b",
+   1.2999999523162842
+  ],
+  [
+   "Odc1",
+   2.4600000381469727
+  ],
+  [
+   "Slc38a2",
+   1.8899999856948853
+  ],
+  [
+   "Eif4a1",
+   1.1699999570846558
+  ],
+  [
+   "Zfas1",
+   2.180000066757202
+  ],
+  [
+   "Eif5",
+   1.5
+  ],
+  [
+   "Ybx3",
+   1.440000057220459
+  ]
+ ]
+}

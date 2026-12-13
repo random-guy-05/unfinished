@@ -1,0 +1,25 @@
+raw (104316, 33536)
+qc (39606, 33536)
+{'0': 'Cardiomyocyte', '1': 'Cardiomyocyte', '2': 'Cardiomyocyte', '3': 'Cardiomyocyte', '4': 'Endothelial', '5': 'Fibroblast', '6': 'Pericyte', '7': 'Smooth muscle', '8': 'Fibroblast', '9': 'Fibroblast', '10': 'Fibroblast', '11': 'Fibroblast', '12': 'Cardiomyocyte', '13': 'Endothelial', '14': 'Myeloid', '15': 'Endothelial', '16': 'Endothelial', '17': 'Endothelial', '18': 'Endothelial', '19': 'Endothelial', '20': 'Cardiomyocyte', '21': 'Fibroblast', '22': 'Neural', '23': 'Neural', '24': 'Lymphoid', '25': 'Cardiomyocyte', '26': 'Cardiomyocyte', '27': 'Lymphatic', '28': 'Cardiomyocyte', '29': 'Fibroblast', '30': 'Endothelial'}
+{'Cardiomyocyte': 11414, 'Endothelial': 10582, 'Fibroblast': 10282, 'Pericyte': 2828, 'Myeloid': 1743, 'Neural': 1079, 'Smooth muscle': 823, 'Lymphoid': 667, 'Lymphatic': 188}
+       viral_umi     total  nuclei  viral_per_million
+donor                                                
+D1           486  18882469   10577          25.738160
+D2           499  14631388    5846          34.104762
+D3            11    153014     215          71.888847
+D4           780  15781843    2945          49.423885
+D5            68   1736341     539          39.162814
+D6             0     17574      19           0.000000
+D7           122   4441855    3570          27.466002
+D8            83   2845546    1419          29.168392
+D10           43   1879031    1391          22.884135
+D11          158   3305544    2294          47.798486
+D14           25   1024193     626          24.409462
+D15          235   9276100    2852          25.333923
+D16          123   6465396    1563          19.024357
+D17          265   8234667    1312          32.181022
+D27           49   1639735    2049          29.882877
+D28           32    766394    1195          41.753980
+D31            7    179229     326          39.056180
+D32           16    640250     868          24.990238
+EC per donor {'D1': 2470, 'D2': 1365, 'D7': 1323, 'D11': 1024, 'D4': 1019, 'D15': 843, 'D16': 548, 'D10': 536, 'D8': 472, 'D5': 242, 'D27': 158, 'D28': 147, 'D32': 133, 'D14': 127, 'D31': 60, 'D3': 57, 'D17': 50, 'D6': 8}

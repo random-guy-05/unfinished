@@ -1,0 +1,135 @@
+{
+ "all_nih": 5590,
+ "all_still_cut_pct": 19.2,
+ "cardio_all": 383,
+ "cardio_still_cut": 43,
+ "cardio_still_cut_pct": 11.2,
+ "cardio_research_still_cut": 23,
+ "cardio_orphaned": 11,
+ "cardio_orphaned_papers": 7,
+ "cardio_orphaned_geo": 0,
+ "cardio_orphaned_own": 0,
+ "orphans": [
+  {
+   "id": "AG075327",
+   "code": "R00",
+   "title": "Identity influences on psychosocial traits, biologic age, and cardiovascular disease disparities",
+   "org": "Univ Of North Carolina Chapel Hill",
+   "pi": "Bey, Ganga Sarasvati",
+   "left": 552516.2,
+   "pmid": 12,
+   "geo": 0,
+   "own": 0
+  },
+  {
+   "id": "HG013773",
+   "code": "R01",
+   "title": "Social, Genomic, and Epigenomic Drivers of Clopidogrel Response in Puerto Ricans",
+   "org": "Northwestern University",
+   "pi": "Perera, Minoli A",
+   "left": 620240.29,
+   "pmid": 1,
+   "geo": 0,
+   "own": 0
+  },
+  {
+   "id": "MD019279",
+   "code": "R01",
+   "title": "Building Healthy Habits for Heart Health",
+   "org": "University Of Cincinnati",
+   "pi": "Hendrix, Chartrisa Lashan",
+   "left": 237324.77,
+   "pmid": 0,
+   "geo": 0,
+   "own": 0
+  },
+  {
+   "id": "MD019298",
+   "code": "R01",
+   "title": "Transforming Care Delivery Models for at-Risk Young Adult Patients with Congenital Heart Disease and Amplifying Research Efforts to Improve Health Equity in Pediatric Chronic Disease Care",
+   "org": "Baylor College Of Medicine",
+   "pi": "Lopez, Keila Natilde",
+   "left": 1187855.39,
+   "pmid": 0,
+   "geo": 0,
+   "own": 0
+  },
+  {
+   "id": "HL144928",
+   "code": "R01",
+   "title": "Plasmonically Enhanced Point-of-care Detection of Cardiac Biomarkers by a Smart Phone",
+   "org": "Duke University",
+   "pi": "Mikkelsen, Maiken",
+   "left": 1379503.47,
+   "pmid": 4,
+   "geo": 0,
+   "own": 0
+  },
+  {
+   "id": "HL172263",
+   "code": "R38",
+   "title": "The Columbia University Irving Medical Center (CUIMC) NHLBI Health Equity StARR Program",
+   "org": "Columbia University Health Sciences",
+   "pi": "Taylor, Jacquelyn Y",
+   "left": 392070.77,
+   "pmid": 0,
+   "geo": 0,
+   "own": 0
+  },
+  {
+   "id": "DK138411",
+   "code": "R21",
+   "title": "Energizing good fat by neurovascular development",
+   "org": "University Of Texas Hlth Sci Ctr Houston",
+   "pi": "Daquinag, Alexes",
+   "left": 200423.36,
+   "pmid": 1,
+   "geo": 0,
+   "own": 0
+  },
+  {
+   "id": "HD107609",
+   "code": "R21",
+   "title": "Cardiometabolic effects of gender-affirming hormone therapy in transgender adolescents",
+   "org": "Yale University",
+   "pi": "Weinzimer, Stuart Alan",
+   "left": 102911.59,
+   "pmid": 2,
+   "geo": 0,
+   "own": 0
+  },
+  {
+   "id": "HL177518",
+   "code": "R01",
+   "title": "Cardiometabolic Impact of Gender-Affirming Hormone Therapy in Transmasculine Young Adults",
+   "org": "Medical College Of Wisconsin",
+   "pi": "Widlansky, Michael E",
+   "left": 779771.0,
+   "pmid": 0,
+   "geo": 0,
+   "own": 0
+  },
+  {
+   "id": "MD014722",
+   "code": "R01",
+   "title": "Still Climbin': A Randomized Controlled Trial of an Intervention to Improve Coping with Discrimination, Address Medical Mistrust, and Reduce Health Disparities among Black Sexual Minority Men",
+   "org": "Rand Corporation",
+   "pi": "Bogart, Laura M",
+   "left": 1738949.49,
+   "pmid": 7,
+   "geo": 0,
+   "own": 0
+  },
+  {
+   "id": "CA260513",
+   "code": "U01",
+   "title": "Pre-exposure Immunologic Health and Linkages to SARS-COV2 Serologic Responses, Endothelial Cell Resilience, and Cardiovascular Complications: Defining the mechanistic basis of high risk endotypes.",
+   "org": "Case Western Reserve University",
+   "pi": "Zidar, David A.",
+   "left": 1228954.9,
+   "pmid": 14,
+   "geo": 0,
+   "own": 0
+  }
+ ]
+}

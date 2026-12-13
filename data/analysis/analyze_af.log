@@ -1,0 +1,107 @@
+##### ellinor 179697 34 {'AF': 18, 'No AF': 16} {'nucleus': 179697}
+cell share {'Fibroblast': 31.3, 'Cardiomyocyte': 18.1, 'Endothelial': 14.3, 'Macrophage': 12.0, 'Pericyte': 9.6, 'Adipocyte': 6.3, 'Smooth muscle': 3.2, 'Lymphoid': 2.4, 'Lymphatic EC': 1.0, 'Neural': 0.9, 'Epicardial': 0.6, 'Mast': 0.5, 'Other': 0.0}
+NLRP3 loc {'Cardiomyocyte': (0.87, 0.027), 'Fibroblast': (0.56, 0.03), 'Macrophage': (6.67, 0.391), 'Endothelial': (0.7, 0.042), 'Pericyte': (0.46, 0.027), 'Smooth muscle': (0.35, 0.019), 'Lymphoid': (1.48, 0.106), 'Mast': (0.85, 0.029), 'Adipocyte': (0.76, 0.027)}
+ share NLRP3 {'Adipocyte': 3.2, 'Cardiomyocyte': 6.3, 'Endothelial': 6.7, 'Epicardial': 0.2, 'Fibroblast': 13.4, 'Lymphatic EC': 0.4, 'Lymphoid': 2.3, 'Macrophage': 62.3, 'Mast': 0.5, 'Neural': 0.5, 'Other': 0.0, 'Pericyte': 3.3, 'Smooth muscle': 1.0}
+ share PYCARD {'Adipocyte': 3.8, 'Cardiomyocyte': 7.4, 'Endothelial': 11.1, 'Epicardial': 0.4, 'Fibroblast': 26.9, 'Lymphatic EC': 1.2, 'Lymphoid': 3.2, 'Macrophage': 34.8, 'Mast': 0.0, 'Neural': 0.8, 'Other': 0.0, 'Pericyte': 8.9, 'Smooth muscle': 1.6}
+ share CASP1 {'Adipocyte': 6.5, 'Cardiomyocyte': 5.8, 'Endothelial': 22.9, 'Epicardial': 0.5, 'Fibroblast': 20.8, 'Lymphatic EC': 0.7, 'Lymphoid': 6.0, 'Macrophage': 29.7, 'Mast': 0.7, 'Neural': 0.5, 'Other': 0.0, 'Pericyte': 4.9, 'Smooth muscle': 1.1}
+ share IL1B {'Adipocyte': 7.6, 'Cardiomyocyte': 5.5, 'Endothelial': 6.2, 'Epicardial': 0.9, 'Fibroblast': 14.8, 'Lymphatic EC': 0.4, 'Lymphoid': 1.9, 'Macrophage': 56.6, 'Mast': 0.7, 'Neural': 0.4, 'Other': 0.0, 'Pericyte': 4.4, 'Smooth muscle': 0.6}
+ share GSDMD {'Adipocyte': 4.4, 'Cardiomyocyte': 7.2, 'Endothelial': 19.5, 'Epicardial': 0.8, 'Fibroblast': 30.2, 'Lymphatic EC': 2.2, 'Lymphoid': 3.2, 'Macrophage': 21.2, 'Mast': 0.5, 'Neural': 0.9, 'Other': 0.0, 'Pericyte': 7.3, 'Smooth muscle': 2.7}
+  amb Cardiomyocyte 0.1 {'NLRP3': (0.7, 1.3e-06), 'PYCARD': (1.9, 0.19), 'CASP1': (1.2, 0.5), 'IL1B': (1.4, 0.41), 'IL18': (2.2, 2.2e-09), 'GSDMD': (2.5, 6.2e-08)}
+  amb Fibroblast 0.1356 {'NLRP3': (0.5, 3.6e-08), 'PYCARD': (2.7, 0.0012), 'CASP1': (2.1, 1.7e-05), 'IL1B': (0.9, 0.95), 'IL18': (2.0, 1.2e-10), 'GSDMD': (4.7, 1.2e-10)}
+  amb Endothelial 0.1782 {'NLRP3': (0.5, 3.2e-05), 'PYCARD': (1.8, 0.21), 'CASP1': (4.4, 1.2e-10), 'IL1B': (0.9, 0.57), 'IL18': (1.2, 0.45), 'GSDMD': (5.3, 4.3e-07)}
+           ct   gene  n_af  n_ctrl    af  ctrl   diff     p  p_bh
+Cardiomyocyte  NLRP3    18      16 0.034 0.042 -0.008 0.230  0.79
+Cardiomyocyte PYCARD    18      16 0.008 0.004  0.005 0.290  0.79
+Cardiomyocyte  CASP1    18      16 0.011 0.006  0.006 0.140  0.65
+Cardiomyocyte   IL1B    18      16 0.010 0.011 -0.000 0.780  0.90
+Cardiomyocyte  GSDMD    18      16 0.072 0.060  0.011 0.500  0.90
+Cardiomyocyte   IL18    18      16 0.247 0.198  0.049 0.051  0.65
+Cardiomyocyte  TXNIP    18      16 1.620 1.566  0.053 0.340  0.84
+Cardiomyocyte   NEK7    18      16 1.521 1.454  0.067 0.130  0.65
+   Fibroblast  NLRP3    18      16 0.042 0.051 -0.009 0.820  0.90
+   Fibroblast PYCARD    18      16 0.012 0.014 -0.002 0.690  0.90
+   Fibroblast  CASP1    18      16 0.020 0.022 -0.002 0.770  0.90
+   Fibroblast   IL1B    18      16 0.013 0.011  0.001 0.630  0.90
+   Fibroblast  GSDMD    18      16 0.137 0.133  0.003 0.770  0.90
+   Fibroblast   IL18    18      16 0.286 0.245  0.041 0.140  0.65
+   Fibroblast  TXNIP    18      16 1.282 1.165  0.117 0.290  0.79
+   Fibroblast   NEK7    18      16 1.163 1.160  0.003 0.850  0.90
+   Macrophage  NLRP3    18      16 0.402 0.432 -0.030 0.880  0.90
+   Macrophage PYCARD    18      16 0.041 0.038  0.003 0.820  0.90
+   Macrophage  CASP1    18      16 0.073 0.065  0.007 0.640  0.90
+   Macrophage   IL1B    18      16 0.087 0.104 -0.017 0.880  0.90
+   Macrophage  GSDMD    18      16 0.238 0.224  0.015 0.620  0.90
+   Macrophage   IL18    18      16 0.821 0.716  0.106 0.094  0.65
+   Macrophage  TXNIP    18      16 1.598 1.472  0.126 0.130  0.65
+   Macrophage   NEK7    18      16 1.285 1.208  0.078 0.081  0.65
+  Endothelial  NLRP3    18      16 0.054 0.060 -0.005 0.720  0.90
+  Endothelial PYCARD    18      16 0.011 0.015 -0.004 0.500  0.90
+  Endothelial  CASP1    18      16 0.052 0.050  0.001 0.590  0.90
+  Endothelial   IL1B    18      16 0.018 0.010  0.008 0.980  0.98
+  Endothelial  GSDMD    18      16 0.197 0.177  0.020 0.440  0.90
+  Endothelial   IL18    18      16 0.228 0.195  0.033 0.420  0.90
+  Endothelial  TXNIP    18      16 1.458 1.388  0.071 0.290  0.79
+  Endothelial   NEK7    18      16 1.286 1.244  0.043 0.280  0.79
+comp {'Macrophage': {'af': 13.1, 'ctrl': 10.9, 'p': 0.22}, 'Cardiomyocyte': {'af': 17.1, 'ctrl': 18.2, 'p': 0.4}, 'Fibroblast': {'af': 31.9, 'ctrl': 30.2, 'p': 0.31}, 'Lymphoid': {'af': 3.0, 'ctrl': 1.7, 'p': 0.076}}
+##### carebank 221756 47 {'No AF': 32, 'heart valve disorder': 9, 'heart failure': 4, 'myocardial ischemia': 2} {'nucleus': 221756}
+cell share {'Endocardial': 28.5, 'Fibroblast': 23.0, 'Cardiomyocyte': 20.4, 'Epicardial': 9.2, 'Endothelial': 9.2, 'Macrophage': 4.2, 'Pericyte': 1.5, 'Lymphoid': 1.3, 'Neural': 1.1, 'Adipocyte': 0.9, 'Smooth muscle': 0.7}
+NLRP3 loc {'Cardiomyocyte': (0.17, 0.005), 'Fibroblast': (0.14, 0.008), 'Macrophage': (10.48, 0.519), 'Endothelial': (0.0, 0.0), 'Pericyte': (0.0, 0.0), 'Smooth muscle': (0.0, 0.0), 'Lymphoid': (1.1, 0.065), 'Adipocyte': (0.0, 0.0)}
+ share NLRP3 {'Adipocyte': 0.20000000298023224, 'Cardiomyocyte': 3.5999999046325684, 'Endocardial': 4.900000095367432, 'Endothelial': 1.5, 'Epicardial': 3.200000047683716, 'Fibroblast': 5.300000190734863, 'Lymphoid': 2.799999952316284, 'Macrophage': 78.0999984741211, 'Neural': 0.30000001192092896, 'Pericyte': 0.10000000149011612, 'Smooth muscle': 0.0}
+ share PYCARD {'Adipocyte': 0.20000000298023224, 'Cardiomyocyte': 8.5, 'Endocardial': 27.600000381469727, 'Endothelial': 8.800000190734863, 'Epicardial': 15.899999618530273, 'Fibroblast': 18.0, 'Lymphoid': 2.5, 'Macrophage': 16.200000762939453, 'Neural': 0.800000011920929, 'Pericyte': 0.8999999761581421, 'Smooth muscle': 0.699999988079071}
+ share CASP1 {'Adipocyte': 0.10000000149011612, 'Cardiomyocyte': 4.300000190734863, 'Endocardial': 31.899999618530273, 'Endothelial': 14.899999618530273, 'Epicardial': 11.600000381469727, 'Fibroblast': 17.100000381469727, 'Lymphoid': 3.5, 'Macrophage': 14.899999618530273, 'Neural': 0.30000001192092896, 'Pericyte': 1.0, 'Smooth muscle': 0.30000001192092896}
+ share IL1B {'Adipocyte': 0.0, 'Cardiomyocyte': 3.200000047683716, 'Endocardial': 4.599999904632568, 'Endothelial': 1.100000023841858, 'Epicardial': 10.300000190734863, 'Fibroblast': 2.4000000953674316, 'Lymphoid': 0.4000000059604645, 'Macrophage': 77.4000015258789, 'Neural': 0.0, 'Pericyte': 0.4000000059604645, 'Smooth muscle': 0.10000000149011612}
+ share GSDMD {'Adipocyte': 0.4000000059604645, 'Cardiomyocyte': 11.5, 'Endocardial': 34.599998474121094, 'Endothelial': 11.300000190734863, 'Epicardial': 14.0, 'Fibroblast': 19.299999237060547, 'Lymphoid': 1.7000000476837158, 'Macrophage': 4.599999904632568, 'Neural': 0.699999988079071, 'Pericyte': 1.399999976158142, 'Smooth muscle': 0.6000000238418579}
+  amb Cardiomyocyte 0.0111 {'NLRP3': (0.9, 0.44), 'PYCARD': (12.0, 1.1e-09), 'CASP1': (3.8, 1.1e-07), 'IL1B': (1.0, 0.43), 'IL18': (5.9, 3.6e-12), 'GSDMD': (37.6, 3.6e-12)}
+  amb Fibroblast 0.014 {'NLRP3': (0.9, 0.9), 'PYCARD': (19.7, 1.1e-11), 'CASP1': (14.8, 7.4e-09), 'IL1B': (0.7, 0.99), 'IL18': (7.8, 3.6e-12), 'GSDMD': (52.6, 2.5e-11)}
+  amb Endothelial 0.0129 {'NLRP3': (0.5, 0.085), 'PYCARD': (23.2, 5e-10), 'CASP1': (36.4, 7.3e-12), 'IL1B': (1.0, 0.51), 'IL18': (2.4, 0.0041), 'GSDMD': (75.0, 1.1e-11)}
+no AF tests
+comp {}
+##### periheart 392819 54 {'No AF': 29, 'heart valve disorder': 21, 'coronary artery disorder': 3, 'myocardial infarction': 1} {'nucleus': 392819}
+cell share {'Endocardial': 29.2, 'Cardiomyocyte': 22.5, 'Fibroblast': 18.6, 'Endothelial': 13.2, 'Epicardial': 7.3, 'Macrophage': 3.8, 'Pericyte': 1.5, 'Smooth muscle': 1.2, 'Neural': 1.1, 'Lymphoid': 0.8, 'Adipocyte': 0.7}
+NLRP3 loc {'Cardiomyocyte': (0.21, 0.005), 'Fibroblast': (0.16, 0.009), 'Macrophage': (8.11, 0.401), 'Endothelial': (0.14, 0.005), 'Pericyte': (0.0, 0.0), 'Smooth muscle': (0.0, 0.0), 'Lymphoid': (1.4, 0.073), 'Adipocyte': (0.0, 0.0)}
+ share NLRP3 {'Adipocyte': 0.30000001192092896, 'Cardiomyocyte': 8.100000381469727, 'Endocardial': 7.5, 'Endothelial': 4.199999809265137, 'Epicardial': 4.5, 'Fibroblast': 6.5, 'Lymphoid': 1.7999999523162842, 'Macrophage': 65.5, 'Neural': 0.4000000059604645, 'Pericyte': 0.5, 'Smooth muscle': 0.6000000238418579}
+ share PYCARD {'Adipocyte': 0.4000000059604645, 'Cardiomyocyte': 10.600000381469727, 'Endocardial': 30.100000381469727, 'Endothelial': 14.100000381469727, 'Epicardial': 17.799999237060547, 'Fibroblast': 13.699999809265137, 'Lymphoid': 1.100000023841858, 'Macrophage': 9.399999618530273, 'Neural': 0.800000011920929, 'Pericyte': 0.8999999761581421, 'Smooth muscle': 0.8999999761581421}
+ share CASP1 {'Adipocyte': 0.4000000059604645, 'Cardiomyocyte': 6.699999809265137, 'Endocardial': 34.70000076293945, 'Endothelial': 20.700000762939453, 'Epicardial': 9.600000381469727, 'Fibroblast': 13.300000190734863, 'Lymphoid': 1.7000000476837158, 'Macrophage': 11.0, 'Neural': 0.5, 'Pericyte': 0.699999988079071, 'Smooth muscle': 0.699999988079071}
+ share IL1B {'Adipocyte': 0.0, 'Cardiomyocyte': 7.400000095367432, 'Endocardial': 8.399999618530273, 'Endothelial': 2.4000000953674316, 'Epicardial': 9.600000381469727, 'Fibroblast': 5.099999904632568, 'Lymphoid': 0.20000000298023224, 'Macrophage': 66.19999694824219, 'Neural': 0.4000000059604645, 'Pericyte': 0.20000000298023224, 'Smooth muscle': 0.20000000298023224}
+ share GSDMD {'Adipocyte': 0.4000000059604645, 'Cardiomyocyte': 15.300000190734863, 'Endocardial': 35.79999923706055, 'Endothelial': 14.699999809265137, 'Epicardial': 11.0, 'Fibroblast': 15.800000190734863, 'Lymphoid': 0.6000000238418579, 'Macrophage': 3.299999952316284, 'Neural': 1.0, 'Pericyte': 1.100000023841858, 'Smooth muscle': 1.0}
+  amb Cardiomyocyte 0.0141 {'NLRP3': (0.9, 0.076), 'PYCARD': (9.3, 3.5e-10), 'CASP1': (5.0, 2.1e-09), 'IL1B': (1.0, 0.31), 'IL18': (4.8, 6.3e-10), 'GSDMD': (27.7, 3.5e-10)}
+  amb Fibroblast 0.025 {'NLRP3': (0.9, 0.052), 'PYCARD': (13.6, 3.5e-10), 'CASP1': (12.3, 3.5e-10), 'IL1B': (0.8, 0.58), 'IL18': (4.9, 3.5e-10), 'GSDMD': (39.2, 3.5e-10)}
+  amb Endothelial 0.0222 {'NLRP3': (0.7, 0.0027), 'PYCARD': (20.8, 3.5e-10), 'CASP1': (23.8, 3.5e-10), 'IL1B': (0.6, 0.071), 'IL18': (2.0, 2e-07), 'GSDMD': (49.6, 3.5e-10)}
+no AF tests
+comp {}
+##### hulsmans 41279 12 {'AF': 7, 'No AF': 5} {'cell': 41279}
+cell share {'Lymphoid': 51.9, 'Macrophage': 25.6, 'Endothelial': 9.5, 'Fibroblast': 6.2, 'Pericyte': 5.9, 'Other': 1.0}
+NLRP3 loc {'Fibroblast': (0.0, 0.0), 'Macrophage': (50.3, 1.12), 'Endothelial': (0.45, 0.013), 'Pericyte': (0.37, 0.002), 'Lymphoid': (1.46, 0.048)}
+ share NLRP3 {'Endothelial': 0.20000000298023224, 'Fibroblast': 0.10000000149011612, 'Lymphoid': 2.4000000953674316, 'Macrophage': 97.0, 'Other': 0.10000000149011612, 'Pericyte': 0.10000000149011612}
+ share PYCARD {'Endothelial': 1.7000000476837158, 'Fibroblast': 1.600000023841858, 'Lymphoid': 19.399999618530273, 'Macrophage': 76.5, 'Other': 0.10000000149011612, 'Pericyte': 0.6000000238418579}
+ share CASP1 {'Endothelial': 2.799999952316284, 'Fibroblast': 1.399999976158142, 'Lymphoid': 30.399999618530273, 'Macrophage': 64.80000305175781, 'Other': 0.20000000298023224, 'Pericyte': 0.4000000059604645}
+ share IL1B {'Endothelial': 0.20000000298023224, 'Fibroblast': 0.10000000149011612, 'Lymphoid': 0.6000000238418579, 'Macrophage': 98.69999694824219, 'Other': 0.20000000298023224, 'Pericyte': 0.20000000298023224}
+ share GSDMD {'Endothelial': 13.699999809265137, 'Fibroblast': 7.900000095367432, 'Lymphoid': 41.20000076293945, 'Macrophage': 32.79999923706055, 'Other': 0.10000000149011612, 'Pericyte': 4.300000190734863}
+  amb Fibroblast 0.0028 {'NLRP3': (0.3, 0.019), 'PYCARD': (18.0, 0.00098), 'CASP1': (32.9, 0.00098), 'IL1B': (0.7, 0.12), 'IL18': (40.3, 0.002), 'GSDMD': (422.3, 0.00098)}
+  amb Endothelial 0.0136 {'NLRP3': (0.5, 0.24), 'PYCARD': (11.3, 0.00098), 'CASP1': (24.6, 0.00098), 'IL1B': (0.5, 0.0098), 'IL18': (0.7, 0.83), 'GSDMD': (249.6, 0.00098)}
+         ct   gene  n_af  n_ctrl    af  ctrl   diff     p  p_bh
+ Fibroblast  NLRP3     6       5 0.010 0.002  0.009 0.640  0.91
+ Fibroblast PYCARD     6       5 0.186 0.251 -0.065 0.430  0.69
+ Fibroblast  CASP1     6       5 0.161 0.165 -0.005 0.930  0.97
+ Fibroblast   IL1B     6       5 0.280 0.100  0.180 0.180  0.53
+ Fibroblast  GSDMD     6       5 0.447 0.444  0.002 0.930  0.97
+ Fibroblast   IL18     6       5 0.132 0.060  0.072 0.540  0.81
+ Fibroblast  TXNIP     6       5 2.086 2.399 -0.314 0.130  0.50
+ Fibroblast   NEK7     6       5 0.394 0.330  0.064 0.430  0.69
+ Macrophage  NLRP3     6       5 1.133 1.134 -0.001 0.930  0.97
+ Macrophage PYCARD     6       5 1.268 1.143  0.125 0.052  0.31
+ Macrophage  CASP1     6       5 0.892 0.984 -0.092 0.430  0.69
+ Macrophage   IL1B     6       5 3.963 4.228 -0.266 0.180  0.53
+ Macrophage  GSDMD     6       5 0.338 0.326  0.012 0.930  0.97
+ Macrophage   IL18     6       5 0.604 0.462  0.142 0.052  0.31
+ Macrophage  TXNIP     6       5 2.180 2.006  0.174 0.330  0.66
+ Macrophage   NEK7     6       5 0.315 0.332 -0.017 0.790  0.97
+Endothelial  NLRP3     6       5 0.068 0.009  0.059 0.230  0.59
+Endothelial PYCARD     6       5 0.358 0.216  0.143 0.052  0.31
+Endothelial  CASP1     6       5 0.427 0.298  0.129 0.130  0.50
+Endothelial   IL1B     6       5 0.541 0.166  0.375 0.017  0.31
+Endothelial  GSDMD     6       5 0.804 0.870 -0.065 0.330  0.66
+Endothelial   IL18     6       5 0.020 0.007  0.013 0.930  0.97
+Endothelial  TXNIP     6       5 2.918 3.095 -0.177 0.250  0.59
+Endothelial   NEK7     6       5 0.367 0.364  0.002 1.000  1.00
+comp {'Macrophage': {'af': 28.7, 'ctrl': 14.9, 'p': 0.03}, 'Fibroblast': {'af': 5.3, 'ctrl': 8.7, 'p': 0.34}, 'Lymphoid': {'af': 55.1, 'ctrl': 52.3, 'p': 0.88}}

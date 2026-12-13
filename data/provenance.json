@@ -1,0 +1,2219 @@
+{
+ "AG070273": {
+  "pi": "HILL, CRISTAL MONIQUE",
+  "gse": 1,
+  "own": 0,
+  "own_sc": 0,
+  "rows": [
+   [
+    "GSE299132",
+    false,
+    false,
+    20,
+    "Effects of different diets on autophagy control and unfolded protein response in the aging"
+   ]
+  ]
+ },
+ "AG070390": {
+  "pi": "WINSTON, CHARISSE N",
+  "gse": 4,
+  "own": 3,
+  "own_sc": 0,
+  "rows": [
+   [
+    "GSE165757",
+    true,
+    false,
+    21,
+    "High-frequency head impacts cause chronic synaptic adaptations and long-term cognitive imp"
+   ],
+   [
+    "GSE165758",
+    true,
+    false,
+    15,
+    "High-frequency head impacts cause chronic synaptic adaptations and long-term cognitive imp"
+   ],
+   [
+    "GSE165759",
+    true,
+    false,
+    40,
+    "High-frequency head impacts cause chronic synaptic adaptations and long-term cognitive imp"
+   ],
+   [
+    "GSE165760",
+    false,
+    false,
+    76,
+    "High-frequency head impacts cause chronic synaptic adaptations and long-term cognitive imp"
+   ]
+  ]
+ },
+ "AG071833": {
+  "pi": "BROWN, ELIZABETH",
+  "gse": 2,
+  "own": 2,
+  "own_sc": 1,
+  "rows": [
+   [
+    "GSE272264",
+    true,
+    true,
+    3,
+    "Targeted single cell expression profiling identifies integrators of sleep and metabolic st"
+   ],
+   [
+    "GSE273715",
+    true,
+    false,
+    6,
+    "Aging is associated with a modality-specific decline in taste"
+   ]
+  ]
+ },
+ "AI125524": {
+  "pi": "LYNCH, KRISTEN W",
+  "gse": 4,
+  "own": 1,
+  "own_sc": 0,
+  "rows": [
+   [
+    "GSE132363",
+    false,
+    false,
+    66,
+    "Gene expression profiling of human DLD-1 cells after instant depletion of basket nucleopor"
+   ],
+   [
+    "GSE142499",
+    true,
+    false,
+    15,
+    "Viral-Induced Alternative Splicing of Host Genes Promotes Influenza Replication"
+   ],
+   [
+    "GSE148560",
+    false,
+    false,
+    6,
+    "Gene expression profiling of human DLD-1 cells after block of CRM1 receptor with Leptomyci"
+   ],
+   [
+    "GSE149890",
+    false,
+    false,
+    24,
+    "Nascent RNA-seq of human AID-NeonGreen-Tpr tagged DLD-1 cells after loss of Tpr nucleopori"
+   ]
+  ]
+ },
+ "AI178947": {
+  "pi": "SUN, XIAO-HONG",
+  "gse": 2,
+  "own": 2,
+  "own_sc": 0,
+  "rows": [
+   [
+    "GSE326669",
+    true,
+    false,
+    11,
+    "Fate mapping reveals a prenatal-to-neonatal wave of ILC2s with a history of Cd3g expressio"
+   ],
+   [
+    "GSE326762",
+    true,
+    false,
+    35,
+    "Fate mapping reveals a prenatal-to-neonatal wave of ILC2s with a history of Cd3g expressio"
+   ]
+  ]
+ },
+ "AI178973": {
+  "pi": "KADOSH, DAVID",
+  "gse": 1,
+  "own": 1,
+  "own_sc": 0,
+  "rows": [
+   [
+    "GSE274931",
+    true,
+    false,
+    12,
+    "Ribosome Profiling Reveals Differences in Global Translational vs. Transcriptional Gene Ex"
+   ]
+  ]
+ },
+ "AI187084": {
+  "pi": "PENALOZA-MACMASTER, PABLO",
+  "gse": 1,
+  "own": 0,
+  "own_sc": 0,
+  "rows": [
+   [
+    "GSE260817",
+    false,
+    false,
+    8,
+    "Time-dependent enhancement of mRNA vaccines by 4-1BB costimulatory antibodies"
+   ]
+  ]
+ },
+ "DE033741": {
+  "pi": "STOTT, SHANNON L",
+  "gse": 1,
+  "own": 1,
+  "own_sc": 1,
+  "rows": [
+   [
+    "GSE273138",
+    true,
+    true,
+    12,
+    "Dendritic cell effector mechanisms and tumor immune microenvironment infiltration define T"
+   ]
+  ]
+ },
+ "MD016946": {
+  "pi": "COTTRELL, KYLE",
+  "gse": 2,
+  "own": 2,
+  "own_sc": 0,
+  "rows": [
+   [
+    "GSE224677",
+    true,
+    false,
+    16,
+    "Induction of viral mimicry upon loss of DHX9 and ADAR1 in breast cancer cells"
+   ],
+   [
+    "GSE298233",
+    true,
+    false,
+    12,
+    "PACT suppresses PKR activation through dsRNA binding and dimerization, and is a therapeuti"
+   ]
+  ]
+ },
+ "AR075914": {
+  "pi": "MOURKIOTI, FOTEINI",
+  "gse": 2,
+  "own": 2,
+  "own_sc": 0,
+  "rows": [
+   [
+    "GSE263262",
+    true,
+    false,
+    16,
+    "The impact of TRF2 deletion on gene expression profile of muscle stem cells"
+   ],
+   [
+    "GSE264045",
+    true,
+    false,
+    7,
+    "Changes in sites of open chromatin in muscle stem cells that occur upon knockout of TRF2"
+   ]
+  ]
+ },
+ "AR079184": {
+  "pi": "MCNULTY, AMY L",
+  "gse": 3,
+  "own": 3,
+  "own_sc": 0,
+  "rows": [
+   [
+    "GSE191175",
+    true,
+    false,
+    24,
+    "Effect of dynamic compression on meniscus tissue explants in the presence and absence of I"
+   ],
+   [
+    "GSE191321",
+    true,
+    false,
+    24,
+    "Effect of cyclic tensile stretch on meniscus cells in the presence and absence of IL-1"
+   ],
+   [
+    "GSE275100",
+    true,
+    false,
+    14,
+    "Meniscus Gene Expression Profiling: Inner and Outer Zone Tissue Comparison to Cartilage an"
+   ]
+  ]
+ },
+ "AR079483": {
+  "pi": "LEUNG, THOMAS H.",
+  "gse": 6,
+  "own": 6,
+  "own_sc": 3,
+  "rows": [
+   [
+    "GSE190335",
+    true,
+    false,
+    23,
+    "Expression data for Sweet Syndrome patient and Healthy Controls"
+   ],
+   [
+    "GSE226896",
+    true,
+    true,
+    62,
+    "Immune profiles of human cells"
+   ],
+   [
+    "GSE227041",
+    true,
+    true,
+    9,
+    "Spatial profiling of human immune cells in sarcoidosis"
+   ],
+   [
+    "GSE245864",
+    true,
+    false,
+    19,
+    "CXCR2 knockout promotes skin and hair regeneration without scarring"
+   ],
+   [
+    "GSE254542",
+    true,
+    true,
+    20,
+    "T-lymphocyte recruitment and retention in lichen planus"
+   ],
+   [
+    "GSE298490",
+    true,
+    false,
+    8,
+    "Carnosic acid in topical rosemary extract promotes TRPA1-mediated scarless wound healing"
+   ]
+  ]
+ },
+ "AI118903": {
+  "pi": "KO, DENNIS CHUN-YONE",
+  "gse": 4,
+  "own": 0,
+  "own_sc": 0,
+  "rows": [
+   [
+    "GSE104354",
+    false,
+    false,
+    12,
+    "Salmonella activation of STAT3 signaling by SarA effector promotes intracellular replicati"
+   ],
+   [
+    "GSE161731",
+    false,
+    false,
+    198,
+    "Dysregulated transcriptional responses to SARS-CoV-2 in the periphery support novel diagno"
+   ],
+   [
+    "GSE185077",
+    false,
+    false,
+    36,
+    "Whole-genome integration of DNA methylomics and transcriptomics in Salmonella enterica ser"
+   ],
+   [
+    "GSE324622",
+    false,
+    true,
+    4,
+    "Transcriptional mechanisms of sex-biased gene expression and their connections to disease-"
+   ]
+  ]
+ },
+ "CA190991": {
+  "pi": "SAMPSON, JOHN H.",
+  "gse": 13,
+  "own": 1,
+  "own_sc": 0,
+  "rows": [
+   [
+    "GSE73556",
+    false,
+    false,
+    6,
+    "Expression data from Glioma-Initiating Cells (GICs) cultured under hypoxia and normoxia"
+   ],
+   [
+    "GSE73573",
+    false,
+    false,
+    6,
+    "Expression data for KDM1B knockdown in Glioma-Initiating Cells (GICs)"
+   ],
+   [
+    "GSE73625",
+    false,
+    false,
+    8,
+    "Expression profiles of microRNAs in Glioma-Initiating Cells (GICs) cultured under hypoxia "
+   ],
+   [
+    "GSE77422",
+    false,
+    false,
+    10,
+    "The effect of Abl kinases on non-small cell carcinoma global transcriptome"
+   ],
+   [
+    "GSE106384",
+    false,
+    false,
+    21,
+    "Transcript analysis of CD45+Ter119+CD71+ erythroid-like progenitor cells from tumor-bearin"
+   ],
+   [
+    "GSE130425",
+    false,
+    false,
+    2,
+    "Identification of a TAZ-dependent transcriptional program in non-small cell lung adenocarc"
+   ],
+   [
+    "GSE149246",
+    false,
+    false,
+    8,
+    "Characterizing an HSF1-dependent transcriptional program in metastatic lung adenocarcinoma"
+   ],
+   [
+    "GSE197879",
+    false,
+    true,
+    4,
+    "Single-cell RNAseq analysis of wildtype and CaMKK2 KO immune infiltrate of CT2a preclinica"
+   ],
+   [
+    "GSE220960",
+    false,
+    false,
+    9,
+    "Gene expression profiles of OT-1 T cells co-cultured with MHC-I Negative Tumors and Antige"
+   ],
+   [
+    "GSE224691",
+    false,
+    false,
+    12,
+    "The role of ABL kinases in medulloblastoma"
+   ],
+   [
+    "GSE248471",
+    false,
+    false,
+    245,
+    "The epigenetic evolution of glioma is determined by the IDH1 mutation status and treatment"
+   ],
+   [
+    "GSE284759",
+    false,
+    true,
+    8,
+    "Ataxia-telangiectasia mutated kinase disruption enhances the efficacy of radiation therapy"
+   ],
+   [
+    "GSE288436",
+    true,
+    false,
+    14,
+    "IL-7-mediated expansion of autologous lymphocytes increases CD8+ T Cell VLA-4 expression a"
+   ]
+  ]
+ },
+ "CA248611": {
+  "pi": "BAYIK WATSON, DEFNE",
+  "gse": 4,
+  "own": 2,
+  "own_sc": 0,
+  "rows": [
+   [
+    "GSE148467",
+    true,
+    false,
+    18,
+    "Myeloid-derived suppressor cell subsets drive glioblastoma growth in a sex-specific manner"
+   ],
+   [
+    "GSE181410",
+    false,
+    true,
+    4,
+    "Macrophage and MDA-MB-231 coculture and mitochondrial transfer"
+   ],
+   [
+    "GSE183004",
+    true,
+    false,
+    9,
+    "Horizontal mitochondrial transfer from microenvironment increases glioblastoma tumorigenic"
+   ],
+   [
+    "GSE206551",
+    false,
+    false,
+    16,
+    "Distinct cell adhesion signature defines glioblastoma myeloid-derived suppressor cell subs"
+   ]
+  ]
+ },
+ "CA255372": {
+  "pi": "SNYDER, JOSHUA CLAIR",
+  "gse": 1,
+  "own": 1,
+  "own_sc": 1,
+  "rows": [
+   [
+    "GSE152422",
+    true,
+    true,
+    12,
+    "Visualizing programmed lineage trajectories at cancer initiation"
+   ]
+  ]
+ },
+ "HL155845": {
+  "pi": "VILA ELLIS, LISANDRA",
+  "gse": 6,
+  "own": 4,
+  "own_sc": 4,
+  "rows": [
+   [
+    "GSE124323",
+    true,
+    true,
+    9,
+    "Epithelial Vegfa specifies a distinct endothelial population in the mouse lung [scRNA-seq]"
+   ],
+   [
+    "GSE124324",
+    true,
+    true,
+    6,
+    "Epithelial Vegfa specifies a distinct endothelial population in the mouse lung [bulk RNA-s"
+   ],
+   [
+    "GSE124325",
+    false,
+    false,
+    15,
+    "Epithelial Vegfa specifies a distinct endothelial population in the mouse lung"
+   ],
+   [
+    "GSE209664",
+    true,
+    true,
+    12,
+    "Neonatal hyperoxia induces sex-dependent pulmonary cellular and transcriptomic changes in "
+   ],
+   [
+    "GSE264623",
+    false,
+    true,
+    4,
+    "Transcriptomic profile of the developing chicken lung"
+   ],
+   [
+    "GSE266988",
+    true,
+    true,
+    6,
+    "p53 maintains lineage fidelity during lung capillary injury-repair in neonatal hyperoxia"
+   ]
+  ]
+ },
+ "GM142002": {
+  "pi": "READY, JOSEPH M",
+  "gse": 3,
+  "own": 0,
+  "own_sc": 0,
+  "rows": [
+   [
+    "GSE333394",
+    false,
+    true,
+    4,
+    "Depletion of endothelial KLF4 drives age-related neurovascular dysfunction and neuropsychi"
+   ],
+   [
+    "GSE333395",
+    false,
+    false,
+    9,
+    "Depletion of endothelial KLF4 drives age-related neurovascular dysfunction and neuropsychi"
+   ],
+   [
+    "GSE333397",
+    false,
+    false,
+    4,
+    "Depletion of endothelial KLF4 drives age-related neurovascular dysfunction and neuropsychi"
+   ]
+  ]
+ },
+ "NS121137": {
+  "pi": "ACKERMAN, SARAH D",
+  "gse": 1,
+  "own": 1,
+  "own_sc": 1,
+  "rows": [
+   [
+    "GSE208324",
+    true,
+    true,
+    8,
+    "An embryonic stage 17 single cell atlas from Drosophila melanogaster"
+   ]
+  ]
+ },
+ "AI151758": {
+  "pi": "SAKUNTABHAI, ANAVAJ",
+  "gse": 3,
+  "own": 2,
+  "own_sc": 2,
+  "rows": [
+   [
+    "GSE279890",
+    false,
+    true,
+    3,
+    "Assessing the role of Fc\u03b3RIIIa expression on CD8 T cells"
+   ],
+   [
+    "GSE288613",
+    true,
+    true,
+    46,
+    "Immune profiling in subclinical secondary dengue-infected cases"
+   ],
+   [
+    "GSE314883",
+    true,
+    true,
+    14,
+    "Characterization of DENV E-dimer-Binding Memory B cells and Antibodies"
+   ]
+  ]
+ },
+ "AI151812": {
+  "pi": "ANDERSEN, KRISTIAN GRAUGAARD",
+  "gse": 2,
+  "own": 1,
+  "own_sc": 0,
+  "rows": [
+   [
+    "GSE189787",
+    false,
+    false,
+    23,
+    "Ebola virus delta peptide is an\u00a0enterotoxin"
+   ],
+   [
+    "GSE215906",
+    true,
+    false,
+    64,
+    "Immunological Signatures Driving COVID-19 Severity in Ghanaians: Insights from Upper Airwa"
+   ]
+  ]
+ },
+ "GM142717": {
+  "pi": "NECHEMIA-ARBELY, YAEL",
+  "gse": 2,
+  "own": 1,
+  "own_sc": 1,
+  "rows": [
+   [
+    "GSE221541",
+    false,
+    false,
+    6,
+    "Epigenetic centromere identity is precisely maintained through DNA replication but is uniq"
+   ],
+   [
+    "GSE336584",
+    true,
+    true,
+    60,
+    "Neocentromeres fail to maintain DNA methylation boundaries, driving CENP-A drift, instabil"
+   ]
+  ]
+ },
+ "NS114111": {
+  "pi": "WHEELER, MICHAEL ALEX",
+  "gse": 64,
+  "own": 32,
+  "own_sc": 6,
+  "rows": [
+   [
+    "GSE144572",
+    true,
+    true,
+    4,
+    "Genome-wide analysis of the transcriptional profile of TRAIL+LAMP1+ astrocytes and LAMP1+ "
+   ],
+   [
+    "GSE144855",
+    true,
+    false,
+    6,
+    "Genome-wide analysis of the transcriptional profile of WT and Lamp1 KD astrocytes during E"
+   ],
+   [
+    "GSE144859",
+    false,
+    false,
+    53,
+    "IFN-gamma+ NK cells control TRAIL+ anti-inflammatory astrocytes"
+   ],
+   [
+    "GSE144872",
+    true,
+    false,
+    19,
+    "Analysis of astrocyte interferon gamma signaling during EAE."
+   ],
+   [
+    "GSE149052",
+    false,
+    false,
+    24,
+    "Eph Receptor B3/EphrinB3 signaling impact CNS pathology during EAE"
+   ],
+   [
+    "GSE149105",
+    false,
+    false,
+    32,
+    "Pharmacologic or genetic inhibition of EphB3 receptor kinase impacts CNS pathology during "
+   ],
+   [
+    "GSE149107",
+    false,
+    false,
+    4,
+    "Astrocytes and microglia establish physical interactions during CNS inflammation"
+   ],
+   [
+    "GSE149135",
+    false,
+    false,
+    24,
+    "Pharmacologic inhibition of EphB3 receptor kinase ameliorates EAE"
+   ],
+   [
+    "GSE149897",
+    true,
+    false,
+    36,
+    "Negative feedback control of neuronal activity by microglia"
+   ],
+   [
+    "GSE149994",
+    true,
+    false,
+    1,
+    "Analysis of diversity in barcoded plasmid library"
+   ],
+   [
+    "GSE149998",
+    true,
+    false,
+    1,
+    "Analysis of diversity in barcoded virus library"
+   ],
+   [
+    "GSE150858",
+    false,
+    true,
+    128,
+    "Barcoded viral tracing of single-cell interactions in CNS inflammation"
+   ],
+   [
+    "GSE154389",
+    true,
+    false,
+    19,
+    "Analysis of microglia responses following astrocyte knockdown of interferon gamma signalin"
+   ],
+   [
+    "GSE156581",
+    true,
+    false,
+    1,
+    "RABID barcodes from naive astrocyte networks"
+   ],
+   [
+    "GSE156583",
+    true,
+    false,
+    1,
+    "RABID transcriptome from peak EAE astrocyte networks"
+   ],
+   [
+    "GSE156586",
+    true,
+    false,
+    1,
+    "RABID transcriptome from naive astrocyte networks"
+   ],
+   [
+    "GSE156631",
+    true,
+    false,
+    2,
+    "RABID barcodes from peak EAE astrocyte networks"
+   ],
+   [
+    "GSE156757",
+    true,
+    false,
+    15,
+    "Microglial Semaphorin4D and astrocyte PlexinB1-B2 knockdown in EAE"
+   ],
+   [
+    "GSE157782",
+    true,
+    true,
+    5,
+    "Genome-wide analysis of the transcriptional profile of astrocytes during EAE in Gfap-TdTom"
+   ],
+   [
+    "GSE165311",
+    true,
+    false,
+    11,
+    "RABID barcodes from priming EAE astrocyte networks"
+   ],
+   [
+    "GSE165313",
+    true,
+    false,
+    11,
+    "RABID transcriptome from priming EAE astrocyte networks"
+   ],
+   [
+    "GSE175766",
+    false,
+    false,
+    5,
+    "RNAseq analysis of the herbicide propyzamide on a pre-clinical model of IBD"
+   ],
+   [
+    "GSE188499",
+    false,
+    true,
+    20,
+    "Analyses of HIF-1a-deficient DCs in the context of pre-clinical model of Multiple Sclerosi"
+   ],
+   [
+    "GSE188500",
+    false,
+    true,
+    18,
+    "Effect of free D-Lactate in CNS pathology"
+   ],
+   [
+    "GSE188502",
+    false,
+    true,
+    39,
+    "Effect of XBP1-deficiency in DCs on CNS pathology"
+   ],
+   [
+    "GSE188503",
+    false,
+    true,
+    36,
+    "Study of the protective effect of D-Lactate-producing probiotics on CNS pathology"
+   ],
+   [
+    "GSE188504",
+    false,
+    false,
+    113,
+    "Engineered probiotics limit T-cell driven CNS autoimmunity by promoting mitochondrial fitn"
+   ],
+   [
+    "GSE189028",
+    false,
+    false,
+    24,
+    "CRIPSR screen identified CLEC16A suppresses astrocyte inflammasome-involved pathology via "
+   ],
+   [
+    "GSE189029",
+    false,
+    false,
+    24,
+    "CRISPR screen identified CLEC16A suppresses astrocyte inflammasome-involved pathology via "
+   ],
+   [
+    "GSE189030",
+    false,
+    false,
+    48,
+    "CLEC16A in astrocytes promotes mitophagy and limits pathology in a multiple sclerosis mous"
+   ],
+   [
+    "GSE194407",
+    false,
+    false,
+    24,
+    "RNAseq analysis of the herbicide propyzamide on a pre-clinical model of IBD on Antigen ind"
+   ],
+   [
+    "GSE194408",
+    false,
+    false,
+    48,
+    "RNAseq analysis of the herbicide propyzamide on a pre-clinical model of IBD on Danio rerio"
+   ],
+   [
+    "GSE194409",
+    false,
+    true,
+    7,
+    "RNAseq analysis of the herbicide propyzamide on a pre-clinical model of IBD on Mouse using"
+   ],
+   [
+    "GSE194411",
+    false,
+    true,
+    4,
+    "RNAseq analysis of the herbicide propyzamide on a pre-clinical model of IBD on Mouse using"
+   ],
+   [
+    "GSE194412",
+    false,
+    false,
+    83,
+    "Propyzamide and a pre-clinical model of IBD"
+   ],
+   [
+    "GSE198971",
+    true,
+    false,
+    41,
+    "Analysis of NCOR2 function in astrocytes"
+   ],
+   [
+    "GSE200457",
+    true,
+    false,
+    50,
+    "Droplet-based genome-wide forward genetic screening of astrocyte-microglia communication m"
+   ],
+   [
+    "GSE225606",
+    false,
+    false,
+    6,
+    "Astrocyte-produced HB-EGF limits autoimmune CNS pathology [RNA-Seq]"
+   ],
+   [
+    "GSE237558",
+    false,
+    false,
+    12,
+    "Disease-associated astrocyte epigenetic memory promotes CNS pathology [H3K27ac Chip-seq]"
+   ],
+   [
+    "GSE245382",
+    false,
+    false,
+    8,
+    "Astrocyte-produced HB-EGF limits autoimmune CNS pathology [WGBS]"
+   ],
+   [
+    "GSE245383",
+    false,
+    false,
+    14,
+    "Astrocyte-produced HB-EGF limits autoimmune CNS pathology"
+   ],
+   [
+    "GSE246293",
+    false,
+    true,
+    102,
+    "Astrocyte-driven suppression of tumor-specific T-cell immunity in glioblastoma"
+   ],
+   [
+    "GSE252498",
+    false,
+    false,
+    8,
+    "Disease-associated astrocyte epigenetic memory promotes CNS pathology [RNA-Seq of p300 KD,"
+   ],
+   [
+    "GSE252551",
+    false,
+    false,
+    32,
+    "Disease-associated astrocyte epigenetic memory promotes CNS pathology [ATAC-Seq and RNA-Se"
+   ],
+   [
+    "GSE262854",
+    true,
+    true,
+    2,
+    "Analysis of MDD and control patients by snRNA-seq"
+   ],
+   [
+    "GSE262979",
+    true,
+    true,
+    6,
+    "Analysis of Aldh1l1-tdTomato+ cells during chronic stress by scRNA-seq"
+   ],
+   [
+    "GSE262981",
+    true,
+    false,
+    7,
+    "Analysis of amygdala astrocyte responses during chronic stress by EGFR"
+   ],
+   [
+    "GSE262982",
+    true,
+    false,
+    18,
+    "Analysis of psychedelic control of primary human monocytes"
+   ],
+   [
+    "GSE262983",
+    true,
+    false,
+    12,
+    "Analysis of mouse monocytes in chronic stress"
+   ],
+   [
+    "GSE262984",
+    true,
+    false,
+    8,
+    "Analysis of amygdala neuron chromatin accessibility by NR2F2"
+   ],
+   [
+    "GSE262985",
+    true,
+    false,
+    7,
+    "Analysis of amygdala neuron control by NR2F2 in chronic stress"
+   ],
+   [
+    "GSE262986",
+    true,
+    false,
+    6,
+    "Analysis of amygdala neurons in chronic stress by EGFR+ astrocytes"
+   ],
+   [
+    "GSE262989",
+    true,
+    false,
+    108,
+    "Psychedelic control of neuroimmune interactions governing fear"
+   ],
+   [
+    "GSE263450",
+    true,
+    true,
+    6,
+    "Spatial transcriptomic mapping of the mouse brain in chronic stress"
+   ],
+   [
+    "GSE263612",
+    false,
+    true,
+    12,
+    "Bi-directional immunosuppressive interactions between astrocytes and glioblastoma cells id"
+   ],
+   [
+    "GSE263613",
+    false,
+    true,
+    6,
+    "Bi-directional immunosuppressive interactions between astrocytes and glioblastoma cells id"
+   ],
+   [
+    "GSE263737",
+    false,
+    true,
+    33,
+    "Bi-directional immunosuppressive interactions between astrocytes and glioblastoma cells id"
+   ],
+   [
+    "GSE263738",
+    false,
+    true,
+    57,
+    "Bi-directional immunosuppressive interactions between astrocytes and glioblastoma cells id"
+   ],
+   [
+    "GSE264441",
+    true,
+    false,
+    5,
+    "Analysis of amygdala astrocytes following monocyte depletion"
+   ],
+   [
+    "GSE281353",
+    true,
+    false,
+    6,
+    "Analysis of amygdala astrocytes in stress after meningeal monocyte depletion"
+   ],
+   [
+    "GSE281354",
+    true,
+    false,
+    5,
+    "Analysis of amygdala astrocytes following monocyte adoptive transfer during stress"
+   ],
+   [
+    "GSE281355",
+    true,
+    false,
+    20,
+    "Analysis of amygdala astrocytes as a function of stress and fear"
+   ],
+   [
+    "GSE283395",
+    true,
+    true,
+    2,
+    "CLEC16A in astrocytes promotes mitophagy and limits pathology in a multiple sclerosis mous"
+   ],
+   [
+    "GSE286996",
+    false,
+    false,
+    33,
+    "Barcoded viral tracing identifies bi-directional immunosuppressive astrocyte-glioblastoma "
+   ]
+  ]
+ },
+ "TR001857": {
+  "pi": "REIS, STEVEN E",
+  "gse": 2,
+  "own": 0,
+  "own_sc": 0,
+  "rows": [
+   [
+    "GSE281341",
+    false,
+    true,
+    3,
+    "Elevation of KIR+CD8+ T cells during human pregnancy"
+   ],
+   [
+    "GSE307823",
+    false,
+    true,
+    34,
+    "Neutrophil-enriched gene signature correlates with teplizumab therapy resistance in differ"
+   ]
+  ]
+ },
+ "AI151163": {
+  "pi": "SOKOL, CAROLINE LAUREN",
+  "gse": 1,
+  "own": 1,
+  "own_sc": 0,
+  "rows": [
+   [
+    "GSE223220",
+    true,
+    false,
+    4,
+    "A T cell-IL-3 axis controls the responsiveness of sensory neurons to allergens"
+   ]
+  ]
+ },
+ "AI174875": {
+  "pi": "BALAZS, ALEJANDRO BENJAMIN",
+  "gse": 3,
+  "own": 0,
+  "own_sc": 0,
+  "rows": [
+   [
+    "GSE255198",
+    false,
+    true,
+    8,
+    "Resolution of SARS-CoV-2 infection in human lung tissues is driven by CD163+ inflammatory "
+   ],
+   [
+    "GSE255199",
+    false,
+    false,
+    12,
+    "Resolution of SARS-CoV-2 infection in human lung tissues is driven by CD163+ inflammatory "
+   ],
+   [
+    "GSE255200",
+    false,
+    false,
+    20,
+    "Resolution of SARS-CoV-2 infection in human lung tissues is driven by CD163+ inflammatory "
+   ]
+  ]
+ },
+ "CA195568": {
+  "pi": "CERHAN, JAMES R",
+  "gse": 3,
+  "own": 0,
+  "own_sc": 0,
+  "rows": [
+   [
+    "GSE93261",
+    false,
+    false,
+    149,
+    "Transcriptome analysis of Follicular Lymphomas from the PRIMABIO cohort"
+   ],
+   [
+    "GSE267437",
+    false,
+    false,
+    2,
+    "Genome wide mapping of IKAROS binding (ChIP-Seq) in U-2932 cell line."
+   ],
+   [
+    "GSE280480",
+    false,
+    false,
+    393,
+    "Gene expression profiling reveals two overarching types of anaplastic large cell lymphoma "
+   ]
+  ]
+ },
+ "AG070102": {
+  "pi": "KANE, ALICE E",
+  "gse": 4,
+  "own": 1,
+  "own_sc": 0,
+  "rows": [
+   [
+    "GSE232346",
+    true,
+    false,
+    103,
+    "TIME-Seq Enables Scalable and Inexpensive Epigenetic Age Predictions"
+   ],
+   [
+    "GSE245628",
+    false,
+    false,
+    24,
+    "Methylation microarray data related to TIME-Seq benchmarking"
+   ],
+   [
+    "GSE245629",
+    false,
+    false,
+    48,
+    "Mouse methylation microarray data related to TIME-Seq benchmarking"
+   ],
+   [
+    "GSE245630",
+    false,
+    false,
+    175,
+    "TIME-Seq Enables Scalable and Inexpensive Epigenetic Age Predictions."
+   ]
+  ]
+ },
+ "AI150762": {
+  "pi": "BARCZAK, AMY K",
+  "gse": 4,
+  "own": 4,
+  "own_sc": 2,
+  "rows": [
+   [
+    "GSE227851",
+    true,
+    false,
+    38,
+    "THP1 cell response to Mycobacterium tuberculosis infection and Mtb PAMP stimulation"
+   ],
+   [
+    "GSE229190",
+    true,
+    true,
+    1,
+    "Gene expression profile at single cell level of mice infected with Mtb (-/+ TLR2)"
+   ],
+   [
+    "GSE232320",
+    true,
+    true,
+    2,
+    "Gene expression profile at single cell level of murine macrophages infected with Mtb (-/+ "
+   ],
+   [
+    "GSE300035",
+    true,
+    false,
+    20,
+    "Analyzing the impact of antibiotics treatment on lung inflammation in Mtb infected mouse l"
+   ]
+  ]
+ },
+ "DK124327": {
+  "pi": "SPEED, JOSHUA S",
+  "gse": 1,
+  "own": 1,
+  "own_sc": 0,
+  "rows": [
+   [
+    "GSE136387",
+    true,
+    false,
+    4,
+    "Acclimation to a High Salt Diet is Sex-Dependent"
+   ]
+  ]
+ },
+ "DK128143": {
+  "pi": "GOODMAN, WENDY ANN",
+  "gse": 2,
+  "own": 2,
+  "own_sc": 0,
+  "rows": [
+   [
+    "GSE252888",
+    true,
+    false,
+    12,
+    "Myeloid and lymphoid lineage C9orf72 regulates the IL-17 inflammatory axis in mice"
+   ],
+   [
+    "GSE253024",
+    true,
+    false,
+    10,
+    "Sex-dependent niche responses modulate steady-state and regenerative hematopoiesis"
+   ]
+  ]
+ },
+ "DK129552": {
+  "pi": "YIMLAMAI, DEAN",
+  "gse": 12,
+  "own": 8,
+  "own_sc": 4,
+  "rows": [
+   [
+    "GSE185051",
+    true,
+    false,
+    57,
+    "Hepatic Transcriptome Profiling of A Multiethnic Cohort of Pediatric Non-Alcoholic Fatty L"
+   ],
+   [
+    "GSE199637",
+    true,
+    false,
+    6,
+    "CYR61 orchestrates NASH fibrosis through SYK-NF\u03baB-PDGF signaling in monocyte-derived macro"
+   ],
+   [
+    "GSE199638",
+    true,
+    true,
+    4,
+    "CYR61 orchestrates NASH fibrosis through SYK-NF\u03baB-PDGF signaling in monocyte-derived macro"
+   ],
+   [
+    "GSE199639",
+    true,
+    true,
+    8,
+    "CYR61 orchestrates NASH fibrosis through SYK-NF\u03baB-PDGF signaling in monocyte-derived macro"
+   ],
+   [
+    "GSE199640",
+    false,
+    false,
+    18,
+    "CYR61 orchestrates NASH fibrosis through SYK-NF\u03baB-PDGF signaling in monocyte-derived macro"
+   ],
+   [
+    "GSE271413",
+    false,
+    true,
+    83,
+    "A single-cell atlas of circulating immune cells over the first 2 months of age in extremel"
+   ],
+   [
+    "GSE285887",
+    false,
+    true,
+    12,
+    "Gene expression profile in single cells of neonatal murine anemic liver"
+   ],
+   [
+    "GSE314318",
+    true,
+    true,
+    8,
+    "Inflammatory Monocytes Constrain YAP-Induced Cell Proliferation [snRNA-seq]"
+   ],
+   [
+    "GSE314321",
+    true,
+    false,
+    15,
+    "Inflammatory Monocytes Constrain YAP-Induced Cell Proliferation [bulk RNA-seq]"
+   ],
+   [
+    "GSE314325",
+    true,
+    false,
+    7,
+    "Inflammatory Monocytes Constrain YAP-Induced Cell Proliferation [MERFISH]"
+   ],
+   [
+    "GSE314329",
+    false,
+    false,
+    34,
+    "Inflammatory Monocytes Constrain YAP-Induced Cell Proliferation"
+   ],
+   [
+    "GSE329924",
+    true,
+    true,
+    4,
+    "Inflammatory Monocytes Constrain YAP-Induced Cell Proliferation [scRNA-seq immune]"
+   ]
+  ]
+ },
+ "DK138390": {
+  "pi": "MARTINEZ, LAISEL",
+  "gse": 6,
+  "own": 5,
+  "own_sc": 4,
+  "rows": [
+   [
+    "GSE233264",
+    true,
+    false,
+    29,
+    "Whole genome transcriptomics of upper extremity veins from end-stage kidney disease patien"
+   ],
+   [
+    "GSE250469",
+    true,
+    true,
+    5,
+    "The intricate cellular ecosystem of human peripheral veins as revealed by single-cell tran"
+   ],
+   [
+    "GSE266681",
+    true,
+    true,
+    7,
+    "Single-cell analyses offer insights into the different remodeling programs of arteries and"
+   ],
+   [
+    "GSE266682",
+    true,
+    true,
+    3,
+    "Single-cell analyses offer insights into the different remodeling programs of arteries and"
+   ],
+   [
+    "GSE266684",
+    false,
+    true,
+    10,
+    "Single-cell analyses offer insights into the different remodeling programs of arteries and"
+   ],
+   [
+    "GSE305423",
+    true,
+    true,
+    21,
+    "The single cell landscape of the human vein after arteriovenous fistula creation and impli"
+   ]
+  ]
+ },
+ "HG012216": {
+  "pi": "JOVANOVIC, MARKO",
+  "gse": 26,
+  "own": 16,
+  "own_sc": 0,
+  "rows": [
+   [
+    "GSE206557",
+    false,
+    false,
+    9,
+    "Loss of CPSF6 causes developmental disease via bimodal changes in polyadenylation site usa"
+   ],
+   [
+    "GSE206558",
+    false,
+    false,
+    20,
+    "Loss of CPSF6 causes developmental disease via bimodal changes in polyadenylation site usa"
+   ],
+   [
+    "GSE206559",
+    false,
+    false,
+    29,
+    "Loss of CPSF6 causes developmental disease via bimodal changes in polyadenylation site usa"
+   ],
+   [
+    "GSE207031",
+    false,
+    false,
+    11,
+    "The Pumilio1 brain-region specific interactome reveals a direct connection with multiple R"
+   ],
+   [
+    "GSE227773",
+    false,
+    false,
+    10,
+    "ChIP-DIP maps binding of hundreds of proteins to DNA simultaneously and identifies diverse"
+   ],
+   [
+    "GSE230717",
+    true,
+    false,
+    24,
+    "Large-scale map of RNA binding protein interactomes across the mRNA life-cycle"
+   ],
+   [
+    "GSE232597",
+    true,
+    false,
+    20,
+    "Systematic identification of RNA-binding proteins and tethered domains that activate exon "
+   ],
+   [
+    "GSE232598",
+    true,
+    false,
+    15,
+    "Systematic identification of RNA-binding proteins and tethered domains that activate exon "
+   ],
+   [
+    "GSE232599",
+    false,
+    false,
+    35,
+    "Systematic identification of RNA-binding proteins and tethered domains that activate exon "
+   ],
+   [
+    "GSE237700",
+    false,
+    false,
+    56,
+    "Mrc1 facilitates epigenetic inheritance through proper parental histone segregation"
+   ],
+   [
+    "GSE249245",
+    false,
+    false,
+    90,
+    "Integrated multi-omics analysis of zinc finger proteins uncovers roles in RNA regulation ["
+   ],
+   [
+    "GSE249246",
+    true,
+    false,
+    134,
+    "Integrated multi-omics analysis of zinc finger proteins uncovers roles in RNA regulation ["
+   ],
+   [
+    "GSE249247",
+    false,
+    false,
+    630,
+    "Integrated multi-omics analysis of zinc finger proteins uncovers roles in RNA regulation."
+   ],
+   [
+    "GSE268963",
+    true,
+    false,
+    120,
+    "Integrated multi-omics analysis of zinc finger proteins uncovers roles in RNA regulation ["
+   ],
+   [
+    "GSE270160",
+    true,
+    false,
+    36,
+    "De novo gene synthesis by an antiviral reverse transcriptase [cDIP-seq]"
+   ],
+   [
+    "GSE270161",
+    true,
+    false,
+    36,
+    "De novo gene synthesis by an antiviral reverse transcriptase [RIP-seq]"
+   ],
+   [
+    "GSE270162",
+    true,
+    false,
+    3,
+    "De novo gene synthesis by an antiviral reverse transcriptase [RNA-seq]"
+   ],
+   [
+    "GSE270164",
+    false,
+    false,
+    75,
+    "De novo gene synthesis by an antiviral reverse transcriptase"
+   ],
+   [
+    "GSE274620",
+    true,
+    false,
+    20,
+    "Temporal multiomics gene expression data across human embryonic stem cell derived cardiomy"
+   ],
+   [
+    "GSE274622",
+    true,
+    false,
+    20,
+    "Temporal multiomics gene expression data across human embryonic stem cell derived cardiomy"
+   ],
+   [
+    "GSE277047",
+    true,
+    false,
+    4,
+    "Integrated multi-omics analysis of zinc finger proteins uncovers roles in RNA regulation ["
+   ],
+   [
+    "GSE277160",
+    true,
+    false,
+    242,
+    "Integrated multi-omics analysis of zinc finger proteins uncovers roles in RNA regulation ["
+   ],
+   [
+    "GSE277161",
+    true,
+    false,
+    40,
+    "Integrated multi-omics analysis of zinc finger proteins uncovers roles in RNA regulation ["
+   ],
+   [
+    "GSE299553",
+    true,
+    false,
+    4,
+    "SPIDR enables multiplexed mapping of RNA-protein interactions and uncovers a mechanism for"
+   ],
+   [
+    "GSE305933",
+    true,
+    false,
+    20,
+    "Temporal multi-omics gene expression data across human embryonic stem cell-derived polyhor"
+   ],
+   [
+    "GSE305934",
+    true,
+    false,
+    20,
+    "Temporal multi-omics gene expression data across human embryonic stem cell-derived polyhor"
+   ]
+  ]
+ },
+ "MH106460": {
+  "pi": "MCCLUNG, COLLEEN A",
+  "gse": 6,
+  "own": 6,
+  "own_sc": 0,
+  "rows": [
+   [
+    "GSE160374",
+    true,
+    false,
+    64,
+    "Ventral tegmental area brain region from wild-type and Clock delta 19 mutant mice in respo"
+   ],
+   [
+    "GSE160521",
+    true,
+    false,
+    177,
+    "Diurnal rhythms across the human dorsal and ventral striatum"
+   ],
+   [
+    "GSE160761",
+    true,
+    false,
+    24,
+    "RNA sequencing  in human  iPSCs derived from  bipolar  patients  to identify important the"
+   ],
+   [
+    "GSE202537",
+    true,
+    false,
+    215,
+    "Diurnal alterations in gene expression across striatal subregions in psychosis"
+   ],
+   [
+    "GSE282275",
+    true,
+    false,
+    62,
+    "Adolescent circadian rhythm disruption increases reward and risk-taking"
+   ],
+   [
+    "GSE287818",
+    true,
+    false,
+    114,
+    "Molecular and cellular rhythms in excitatory and inhibitory neurons in the mouse prefronta"
+   ]
+  ]
+ },
+ "AI110700": {
+  "pi": "BARIC, RALPH S",
+  "gse": 5,
+  "own": 4,
+  "own_sc": 0,
+  "rows": [
+   [
+    "GSE200982",
+    true,
+    false,
+    9,
+    "Genome-wide CRISPR Knockout Screen Identified PLAC8 as an Essential Factor for SADS-CoVs I"
+   ],
+   [
+    "GSE249438",
+    true,
+    false,
+    22,
+    "SARS-CoV-2 Infection Induces Pro-Fibrotic and Pro-Thrombotic Lipid-Laden Macrophage Expans"
+   ],
+   [
+    "GSE253698",
+    false,
+    false,
+    13,
+    "SARS-CoV-2 Variant of Concern Fitness and Adaptation in Primary Human Airway Epithelia"
+   ],
+   [
+    "GSE262575",
+    true,
+    false,
+    24,
+    "Prolonged airway explant culture enables study of health, disease, and viral pathogenesis"
+   ],
+   [
+    "GSE275563",
+    true,
+    false,
+    61,
+    "SARS-CoV-2 Infection Induces Pro-Fibrotic and Pro-Thrombotic Lipid-Laden Foam Cell Formati"
+   ]
+  ]
+ },
+ "AI157155": {
+  "pi": "DIAMOND, MICHAEL S",
+  "gse": 12,
+  "own": 5,
+  "own_sc": 0,
+  "rows": [
+   [
+    "GSE106850",
+    false,
+    true,
+    12,
+    "Progenitor identification and SARS-CoV-2 infection in human distal lung organoids "
+   ],
+   [
+    "GSE149036",
+    false,
+    true,
+    1,
+    "Murine B cell response to immunization with SARS-CoV-2"
+   ],
+   [
+    "GSE154104",
+    true,
+    false,
+    20,
+    "SARS-CoV-2 infection in the lungs of human ACE2 transgenic mice causes severe inflammation"
+   ],
+   [
+    "GSE158930",
+    false,
+    false,
+    156,
+    "Translational landscape of SARS-CoV-2 and infected cells"
+   ],
+   [
+    "GSE161615",
+    true,
+    false,
+    27,
+    "Neutralizing antibodies against SARS-CoV-2 require intact Fc effector functions and monocy"
+   ],
+   [
+    "GSE163547",
+    false,
+    false,
+    48,
+    "Transcriptome analysis of SARS-CoV-2 infected H522 human lung adenocarcinoma cells"
+   ],
+   [
+    "GSE171703",
+    false,
+    true,
+    36,
+    "SARS-CoV-2 infection-induced human B cells"
+   ],
+   [
+    "GSE174635",
+    false,
+    true,
+    4,
+    "Development, Cryo-EM structure and function of potent monospecific and bispecific monoclon"
+   ],
+   [
+    "GSE183850",
+    false,
+    false,
+    24,
+    "Human cardiac pericytes are susceptible to SARS-CoV-2 infection"
+   ],
+   [
+    "GSE193990",
+    true,
+    false,
+    12,
+    "Nasally-delivered interferon-\u03bb in mice protects against upper and lower respiratory tract "
+   ],
+   [
+    "GSE227562",
+    true,
+    false,
+    39,
+    "SARS-CoV-2 Omicron boosting induces de novo B cell response in humans"
+   ],
+   [
+    "GSE313869",
+    true,
+    false,
+    36,
+    "Impact of Fc engineering on the transcriptional profile of monocytes and interstitial macr"
+   ]
+  ]
+ },
+ "AI120942": {
+  "pi": "WEAVER, SCOTT C",
+  "gse": 2,
+  "own": 0,
+  "own_sc": 0,
+  "rows": [
+   [
+    "GSE153970",
+    false,
+    false,
+    6,
+    "Primary Human Airway Epithelial Cultures infected with SARS-CoV-2"
+   ],
+   [
+    "GSE220562",
+    false,
+    false,
+    12,
+    "Insect-Specific Chimeric Viruses Potentiated Antiviral Responses and Inhibited Pathogenic "
+   ]
+  ]
+ },
+ "AI150533": {
+  "pi": "CAO, YAMING",
+  "gse": 3,
+  "own": 3,
+  "own_sc": 0,
+  "rows": [
+   [
+    "GSE198287",
+    true,
+    false,
+    4,
+    "A G-protein-coupled receptor modulates gametogenesis via PKG-mediated signaling cascade in"
+   ],
+   [
+    "GSE269994",
+    true,
+    false,
+    4,
+    "An inner membrane complex protein IMC1g in Plasmodium berghei plays an essential role in a"
+   ],
+   [
+    "GSE271105",
+    true,
+    false,
+    6,
+    "The Serine/Threonine Protein Phosphatase 6 Is Required for Efficient Gametogenesis in Sexu"
+   ]
+  ]
+ },
+ "HD098233": {
+  "pi": "MORAVEK, MOLLY BENNETTE",
+  "gse": 1,
+  "own": 1,
+  "own_sc": 0,
+  "rows": [
+   [
+    "GSE200502",
+    true,
+    false,
+    16,
+    "Presence of Ovarian Stromal Aberrations after Cessation of Testosterone Therapy in a Trans"
+   ]
+  ]
+ },
+ "AI148684": {
+  "pi": "STEPHENS, DAVID S",
+  "gse": 3,
+  "own": 0,
+  "own_sc": 0,
+  "rows": [
+   [
+    "GSE157175",
+    false,
+    true,
+    1,
+    "Single cell gene expresison profiling in human embryonic stem cell derived cardiomyocytes"
+   ],
+   [
+    "GSE162736",
+    false,
+    false,
+    48,
+    "SARS-CoV-2 infects human pluripotent stem cell-derived cardiomyocytes, impairing electrica"
+   ],
+   [
+    "GSE282932",
+    false,
+    true,
+    5,
+    "The vaccine platform used for COVID-19 primary immunization shapes the quality of the huma"
+   ]
+  ]
+ },
+ "AI171413": {
+  "pi": "MENACHERY, VINEET D",
+  "gse": 13,
+  "own": 0,
+  "own_sc": 0,
+  "rows": [
+   [
+    "GSE186621",
+    false,
+    false,
+    6,
+    "ATACseq analysis of A549 cells infected with SARS-CoV-2"
+   ],
+   [
+    "GSE186622",
+    false,
+    false,
+    18,
+    "RNAseq analysis of SARS-CoV-2 infection of A549ACE cells"
+   ],
+   [
+    "GSE186623",
+    false,
+    false,
+    6,
+    "ATACseq analysis of HEK cells transfected with SARS-CoV-2 protein Orf8"
+   ],
+   [
+    "GSE186624",
+    false,
+    false,
+    3,
+    "CUT&TAG seq analysis of HEK cells transfected with SARS-CoV-2 protein Orf8"
+   ],
+   [
+    "GSE186625",
+    false,
+    false,
+    7,
+    "RNAseq analysis of HEK293T expressing GFP, Orf8, or Orf8 with an ARKSAP deletion"
+   ],
+   [
+    "GSE186627",
+    false,
+    false,
+    18,
+    "RNAseq analysis of SARS-CoV-2 infection of iAT2 cells"
+   ],
+   [
+    "GSE186628",
+    false,
+    false,
+    162,
+    "Analysis of histone mimicry by SARS-CoV-2 Orf8 encoded protein"
+   ],
+   [
+    "GSE186672",
+    false,
+    false,
+    36,
+    "ChIP sequencing following infection with CoV-02 Orf8 KO"
+   ],
+   [
+    "GSE205369",
+    false,
+    false,
+    22,
+    "ChIP sequencing following infection with CoV-02 Orf8 or ARKSAP KO"
+   ],
+   [
+    "GSE205619",
+    false,
+    false,
+    11,
+    "ATACseq analysis of A549 cells infected with SARS-CoV-2 with dARKSAP virus Set 2"
+   ],
+   [
+    "GSE205620",
+    false,
+    false,
+    11,
+    "ATACseq analysis of A549 cells infected with SARS-CoV-2 with dARKSAP virus Set 3"
+   ],
+   [
+    "GSE205621",
+    false,
+    false,
+    24,
+    "RNAseq analysis of SARS-CoV-2 infection of A549ACE cells with dARKSAP virus"
+   ],
+   [
+    "GSE209750",
+    false,
+    true,
+    7,
+    "Integrated multi-omics analyses identify key anti-viral host factors and pathways controll"
+   ]
+  ]
+ },
+ "CA260462": {
+  "pi": "BOPPANA, SURESH B",
+  "gse": 1,
+  "own": 0,
+  "own_sc": 0,
+  "rows": [
+   [
+    "GSE178994",
+    false,
+    false,
+    14,
+    "Human intestinal stromal cells promote homeostasis in normal mucosa but inflammation in Cr"
+   ]
+  ]
+ },
+ "CA260563": {
+  "pi": "ROBACK, JOHN D",
+  "gse": 16,
+  "own": 0,
+  "own_sc": 0,
+  "rows": [
+   [
+    "GSE66612",
+    false,
+    false,
+    158,
+    "Longitudinal Studies of a B-Cell-Derived Signature of Tolerance in Renal Transplantation"
+   ],
+   [
+    "GSE80405",
+    false,
+    false,
+    10,
+    "Plasma cell mutation analysis"
+   ],
+   [
+    "GSE92387",
+    false,
+    false,
+    24,
+    "Gene expresison studies of lupus and healthy B cell subsets through RNA sequencing"
+   ],
+   [
+    "GSE114774",
+    false,
+    false,
+    12,
+    "LSD1 regulates plasmablast chromatin accessibility"
+   ],
+   [
+    "GSE114775",
+    false,
+    false,
+    12,
+    "LSD1 regulates the plasmablast transcriptome"
+   ],
+   [
+    "GSE114777",
+    false,
+    false,
+    24,
+    "LSD1 regulates plasmablast chromatin accessibility and transcriptome"
+   ],
+   [
+    "GSE178788",
+    false,
+    false,
+    53,
+    "RNA-Seq analysis of human blood and bone marrow antibody secreting cell subsets"
+   ],
+   [
+    "GSE180088",
+    false,
+    false,
+    21,
+    "RNA-Seq analysis of human blood and bone marrow na\u00efve B cell subsets"
+   ],
+   [
+    "GSE180090",
+    false,
+    false,
+    189,
+    "Epigenetic and Transcriptional Analysis of human ASC populations"
+   ],
+   [
+    "GSE190693",
+    false,
+    false,
+    53,
+    "RNA-seq time course analysis of in vitro differentiated antibody-secreting cells"
+   ],
+   [
+    "GSE193642",
+    false,
+    false,
+    35,
+    "ATAC-seq analysis of human blood and bone marrow antibody-secreting cell subsets"
+   ],
+   [
+    "GSE193643",
+    false,
+    false,
+    15,
+    "ATAC-seq analysis of human blood and bone marrow na\u00efve B cell subsets"
+   ],
+   [
+    "GSE193644",
+    false,
+    false,
+    12,
+    "ATAC-seq time course analysis of in vitro differentiated antibody-secreting cells"
+   ],
+   [
+    "GSE230689",
+    false,
+    true,
+    15,
+    "Understanding Heterogeneity of Human Bone Marrow Plasma Cell Maturation and Survival Pathw"
+   ],
+   [
+    "GSE230690",
+    false,
+    true,
+    15,
+    "Understanding Heterogeneity of Human Bone Marrow Plasma Cell Maturation and Survival Pathw"
+   ],
+   [
+    "GSE230705",
+    false,
+    true,
+    30,
+    "Understanding Heterogeneity of Human Bone Marrow Plasma Cell Maturation and Survival Pathw"
+   ]
+  ]
+ },
+ "CA260581": {
+  "pi": "ROBINSON, JAMES E",
+  "gse": 1,
+  "own": 0,
+  "own_sc": 0,
+  "rows": [
+   [
+    "GSE315893",
+    false,
+    false,
+    44,
+    "Characterization of Subchronic Lung and Brain Consequences Caused by Mouse-Adapted SARS-Co"
+   ]
+  ]
+ },
+ "CA260582": {
+  "pi": "OLTZ, EUGENE M",
+  "gse": 3,
+  "own": 0,
+  "own_sc": 0,
+  "rows": [
+   [
+    "GSE184678",
+    false,
+    false,
+    9,
+    "Caspase-11 promotes inflammation and thrombosis  in SARS-CoV-2 infection"
+   ],
+   [
+    "GSE194062",
+    false,
+    false,
+    6,
+    "RNA sequencing of lungs from WT and IFITM3 knockout mouse lungs after SARS-CoV-2 infection"
+   ],
+   [
+    "GSE203052",
+    false,
+    false,
+    6,
+    "Gene expression profiling by CRISPR/Cas13d-mediated CTSL knockdown in 293FT cells"
+   ]
+  ]
+ },
+ "AI151797": {
+  "pi": "DASZAK, PETER",
+  "gse": 1,
+  "own": 0,
+  "own_sc": 0,
+  "rows": [
+   [
+    "GSE200982",
+    false,
+    false,
+    9,
+    "Genome-wide CRISPR Knockout Screen Identified PLAC8 as an Essential Factor for SADS-CoVs I"
+   ]
+  ]
+ }
+}

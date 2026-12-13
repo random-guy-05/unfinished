@@ -1,0 +1,2875 @@
+{
+ "name": "ellinor",
+ "nuclei": 179697,
+ "donors": 34,
+ "groups": {
+  "AF": 18,
+  "No AF": 16
+ },
+ "suspension": {
+  "nucleus": 179697
+ },
+ "share": {
+  "NLRP3": {
+   "Adipocyte": 3.2,
+   "Cardiomyocyte": 6.3,
+   "Endothelial": 6.7,
+   "Epicardial": 0.2,
+   "Fibroblast": 13.4,
+   "Lymphatic EC": 0.4,
+   "Lymphoid": 2.3,
+   "Macrophage": 62.3,
+   "Mast": 0.5,
+   "Neural": 0.5,
+   "Other": 0.0,
+   "Pericyte": 3.3,
+   "Smooth muscle": 1.0
+  },
+  "PYCARD": {
+   "Adipocyte": 3.8,
+   "Cardiomyocyte": 7.4,
+   "Endothelial": 11.1,
+   "Epicardial": 0.4,
+   "Fibroblast": 26.9,
+   "Lymphatic EC": 1.2,
+   "Lymphoid": 3.2,
+   "Macrophage": 34.8,
+   "Mast": 0.0,
+   "Neural": 0.8,
+   "Other": 0.0,
+   "Pericyte": 8.9,
+   "Smooth muscle": 1.6
+  },
+  "CASP1": {
+   "Adipocyte": 6.5,
+   "Cardiomyocyte": 5.8,
+   "Endothelial": 22.9,
+   "Epicardial": 0.5,
+   "Fibroblast": 20.8,
+   "Lymphatic EC": 0.7,
+   "Lymphoid": 6.0,
+   "Macrophage": 29.7,
+   "Mast": 0.7,
+   "Neural": 0.5,
+   "Other": 0.0,
+   "Pericyte": 4.9,
+   "Smooth muscle": 1.1
+  },
+  "IL1B": {
+   "Adipocyte": 7.6,
+   "Cardiomyocyte": 5.5,
+   "Endothelial": 6.2,
+   "Epicardial": 0.9,
+   "Fibroblast": 14.8,
+   "Lymphatic EC": 0.4,
+   "Lymphoid": 1.9,
+   "Macrophage": 56.6,
+   "Mast": 0.7,
+   "Neural": 0.4,
+   "Other": 0.0,
+   "Pericyte": 4.4,
+   "Smooth muscle": 0.6
+  },
+  "IL18": {
+   "Adipocyte": 4.8,
+   "Cardiomyocyte": 12.4,
+   "Endothelial": 7.9,
+   "Epicardial": 3.1,
+   "Fibroblast": 23.3,
+   "Lymphatic EC": 0.6,
+   "Lymphoid": 1.6,
+   "Macrophage": 38.1,
+   "Mast": 1.0,
+   "Neural": 0.4,
+   "Other": 0.0,
+   "Pericyte": 5.5,
+   "Smooth muscle": 1.2
+  },
+  "GSDMD": {
+   "Adipocyte": 4.4,
+   "Cardiomyocyte": 7.2,
+   "Endothelial": 19.5,
+   "Epicardial": 0.8,
+   "Fibroblast": 30.2,
+   "Lymphatic EC": 2.2,
+   "Lymphoid": 3.2,
+   "Macrophage": 21.2,
+   "Mast": 0.5,
+   "Neural": 0.9,
+   "Other": 0.0,
+   "Pericyte": 7.3,
+   "Smooth muscle": 2.7
+  },
+  "NEK7": {
+   "Adipocyte": 4.8,
+   "Cardiomyocyte": 26.7,
+   "Endothelial": 13.4,
+   "Epicardial": 0.6,
+   "Fibroblast": 27.0,
+   "Lymphatic EC": 0.9,
+   "Lymphoid": 2.6,
+   "Macrophage": 11.9,
+   "Mast": 0.4,
+   "Neural": 0.7,
+   "Other": 0.0,
+   "Pericyte": 7.9,
+   "Smooth muscle": 2.9
+  },
+  "P2RX7": {
+   "Adipocyte": 3.8,
+   "Cardiomyocyte": 11.4,
+   "Endothelial": 8.5,
+   "Epicardial": 0.6,
+   "Fibroblast": 17.1,
+   "Lymphatic EC": 0.8,
+   "Lymphoid": 2.1,
+   "Macrophage": 46.3,
+   "Mast": 0.9,
+   "Neural": 2.8,
+   "Other": 0.1,
+   "Pericyte": 4.1,
+   "Smooth muscle": 1.5
+  },
+  "TXNIP": {
+   "Adipocyte": 7.7,
+   "Cardiomyocyte": 23.2,
+   "Endothelial": 13.1,
+   "Epicardial": 0.4,
+   "Fibroblast": 24.5,
+   "Lymphatic EC": 0.9,
+   "Lymphoid": 3.2,
+   "Macrophage": 14.8,
+   "Mast": 0.5,
+   "Neural": 0.7,
+   "Other": 0.0,
+   "Pericyte": 9.2,
+   "Smooth muscle": 1.8
+  },
+  "NLRP1": {
+   "Adipocyte": 4.9,
+   "Cardiomyocyte": 4.2,
+   "Endothelial": 24.1,
+   "Epicardial": 0.4,
+   "Fibroblast": 39.2,
+   "Lymphatic EC": 0.7,
+   "Lymphoid": 4.9,
+   "Macrophage": 14.3,
+   "Mast": 0.3,
+   "Neural": 0.6,
+   "Other": 0.0,
+   "Pericyte": 3.7,
+   "Smooth muscle": 2.7
+  },
+  "NLRC4": {
+   "Adipocyte": 5.7,
+   "Cardiomyocyte": 24.7,
+   "Endothelial": 7.5,
+   "Epicardial": 0.2,
+   "Fibroblast": 15.2,
+   "Lymphatic EC": 0.5,
+   "Lymphoid": 1.2,
+   "Macrophage": 39.1,
+   "Mast": 0.4,
+   "Neural": 0.5,
+   "Other": 0.0,
+   "Pericyte": 3.7,
+   "Smooth muscle": 1.2
+  },
+  "AIM2": {
+   "Adipocyte": 3.2,
+   "Cardiomyocyte": 4.8,
+   "Endothelial": 46.5,
+   "Epicardial": 0.3,
+   "Fibroblast": 28.8,
+   "Lymphatic EC": 1.1,
+   "Lymphoid": 5.3,
+   "Macrophage": 4.5,
+   "Mast": 0.1,
+   "Neural": 0.8,
+   "Other": 0.0,
+   "Pericyte": 3.3,
+   "Smooth muscle": 1.3
+  },
+  "CASP4": {
+   "Adipocyte": 7.2,
+   "Cardiomyocyte": 4.1,
+   "Endothelial": 19.2,
+   "Epicardial": 1.1,
+   "Fibroblast": 39.6,
+   "Lymphatic EC": 2.0,
+   "Lymphoid": 2.2,
+   "Macrophage": 15.7,
+   "Mast": 0.2,
+   "Neural": 0.7,
+   "Other": 0.0,
+   "Pericyte": 5.9,
+   "Smooth muscle": 2.1
+  },
+  "IL1RN": {
+   "Adipocyte": 7.2,
+   "Cardiomyocyte": 14.9,
+   "Endothelial": 5.1,
+   "Epicardial": 3.1,
+   "Fibroblast": 19.9,
+   "Lymphatic EC": 0.6,
+   "Lymphoid": 4.1,
+   "Macrophage": 35.4,
+   "Mast": 0.6,
+   "Neural": 1.3,
+   "Other": 0.0,
+   "Pericyte": 7.5,
+   "Smooth muscle": 0.3
+  },
+  "GSDME": {
+   "Adipocyte": 5.7,
+   "Cardiomyocyte": 12.8,
+   "Endothelial": 6.9,
+   "Epicardial": 1.7,
+   "Fibroblast": 52.8,
+   "Lymphatic EC": 0.7,
+   "Lymphoid": 1.2,
+   "Macrophage": 9.3,
+   "Mast": 0.2,
+   "Neural": 0.5,
+   "Other": 0.0,
+   "Pericyte": 5.2,
+   "Smooth muscle": 3.1
+  }
+ },
+ "cell_share": {
+  "Fibroblast": 31.3,
+  "Cardiomyocyte": 18.1,
+  "Endothelial": 14.3,
+  "Macrophage": 12.0,
+  "Pericyte": 9.6,
+  "Adipocyte": 6.3,
+  "Smooth muscle": 3.2,
+  "Lymphoid": 2.4,
+  "Lymphatic EC": 1.0,
+  "Neural": 0.9,
+  "Epicardial": 0.6,
+  "Mast": 0.5,
+  "Other": 0.0
+ },
+ "loc": {
+  "NLRP3": {
+   "Cardiomyocyte": {
+    "pct": 0.87,
+    "expr": 0.027,
+    "donors": 34
+   },
+   "Fibroblast": {
+    "pct": 0.56,
+    "expr": 0.03,
+    "donors": 34
+   },
+   "Macrophage": {
+    "pct": 6.67,
+    "expr": 0.391,
+    "donors": 34
+   },
+   "Endothelial": {
+    "pct": 0.7,
+    "expr": 0.042,
+    "donors": 34
+   },
+   "Pericyte": {
+    "pct": 0.46,
+    "expr": 0.027,
+    "donors": 34
+   },
+   "Smooth muscle": {
+    "pct": 0.35,
+    "expr": 0.019,
+    "donors": 29
+   },
+   "Lymphoid": {
+    "pct": 1.48,
+    "expr": 0.106,
+    "donors": 29
+   },
+   "Mast": {
+    "pct": 0.85,
+    "expr": 0.029,
+    "donors": 15
+   },
+   "Adipocyte": {
+    "pct": 0.76,
+    "expr": 0.027,
+    "donors": 32
+   }
+  },
+  "PYCARD": {
+   "Cardiomyocyte": {
+    "pct": 0.09,
+    "expr": 0.003,
+    "donors": 34
+   },
+   "Fibroblast": {
+    "pct": 0.19,
+    "expr": 0.01,
+    "donors": 34
+   },
+   "Macrophage": {
+    "pct": 0.54,
+    "expr": 0.031,
+    "donors": 34
+   },
+   "Endothelial": {
+    "pct": 0.17,
+    "expr": 0.009,
+    "donors": 34
+   },
+   "Pericyte": {
+    "pct": 0.17,
+    "expr": 0.01,
+    "donors": 34
+   },
+   "Smooth muscle": {
+    "pct": 0.0,
+    "expr": 0.0,
+    "donors": 29
+   },
+   "Lymphoid": {
+    "pct": 0.0,
+    "expr": 0.0,
+    "donors": 29
+   },
+   "Mast": {
+    "pct": 0.0,
+    "expr": 0.0,
+    "donors": 15
+   },
+   "Adipocyte": {
+    "pct": 0.13,
+    "expr": 0.005,
+    "donors": 32
+   }
+  },
+  "CASP1": {
+   "Cardiomyocyte": {
+    "pct": 0.18,
+    "expr": 0.007,
+    "donors": 34
+   },
+   "Fibroblast": {
+    "pct": 0.32,
+    "expr": 0.018,
+    "donors": 34
+   },
+   "Macrophage": {
+    "pct": 1.18,
+    "expr": 0.063,
+    "donors": 34
+   },
+   "Endothelial": {
+    "pct": 0.64,
+    "expr": 0.045,
+    "donors": 34
+   },
+   "Pericyte": {
+    "pct": 0.18,
+    "expr": 0.008,
+    "donors": 34
+   },
+   "Smooth muscle": {
+    "pct": 0.0,
+    "expr": 0.0,
+    "donors": 29
+   },
+   "Lymphoid": {
+    "pct": 0.64,
+    "expr": 0.056,
+    "donors": 29
+   },
+   "Mast": {
+    "pct": 0.0,
+    "expr": 0.0,
+    "donors": 15
+   },
+   "Adipocyte": {
+    "pct": 0.65,
+    "expr": 0.027,
+    "donors": 32
+   }
+  },
+  "IL1B": {
+   "Cardiomyocyte": {
+    "pct": 0.0,
+    "expr": 0.0,
+    "donors": 34
+   },
+   "Fibroblast": {
+    "pct": 0.04,
+    "expr": 0.002,
+    "donors": 34
+   },
+   "Macrophage": {
+    "pct": 0.55,
+    "expr": 0.036,
+    "donors": 34
+   },
+   "Endothelial": {
+    "pct": 0.0,
+    "expr": 0.0,
+    "donors": 34
+   },
+   "Pericyte": {
+    "pct": 0.0,
+    "expr": 0.0,
+    "donors": 34
+   },
+   "Smooth muscle": {
+    "pct": 0.0,
+    "expr": 0.0,
+    "donors": 29
+   },
+   "Lymphoid": {
+    "pct": 0.0,
+    "expr": 0.0,
+    "donors": 29
+   },
+   "Mast": {
+    "pct": 0.0,
+    "expr": 0.0,
+    "donors": 15
+   },
+   "Adipocyte": {
+    "pct": 0.08,
+    "expr": 0.002,
+    "donors": 32
+   }
+  },
+  "IL18": {
+   "Cardiomyocyte": {
+    "pct": 7.3,
+    "expr": 0.204,
+    "donors": 34
+   },
+   "Fibroblast": {
+    "pct": 5.18,
+    "expr": 0.259,
+    "donors": 34
+   },
+   "Macrophage": {
+    "pct": 18.52,
+    "expr": 0.764,
+    "donors": 34
+   },
+   "Endothelial": {
+    "pct": 3.37,
+    "expr": 0.176,
+    "donors": 34
+   },
+   "Pericyte": {
+    "pct": 3.2,
+    "expr": 0.241,
+    "donors": 34
+   },
+   "Smooth muscle": {
+    "pct": 2.69,
+    "expr": 0.158,
+    "donors": 29
+   },
+   "Lymphoid": {
+    "pct": 4.0,
+    "expr": 0.26,
+    "donors": 29
+   },
+   "Mast": {
+    "pct": 10.0,
+    "expr": 0.669,
+    "donors": 15
+   },
+   "Adipocyte": {
+    "pct": 6.24,
+    "expr": 0.237,
+    "donors": 32
+   }
+  },
+  "GSDMD": {
+   "Cardiomyocyte": {
+    "pct": 2.0,
+    "expr": 0.053,
+    "donors": 34
+   },
+   "Fibroblast": {
+    "pct": 2.21,
+    "expr": 0.127,
+    "donors": 34
+   },
+   "Macrophage": {
+    "pct": 3.82,
+    "expr": 0.204,
+    "donors": 34
+   },
+   "Endothelial": {
+    "pct": 2.97,
+    "expr": 0.187,
+    "donors": 34
+   },
+   "Pericyte": {
+    "pct": 1.47,
+    "expr": 0.099,
+    "donors": 34
+   },
+   "Smooth muscle": {
+    "pct": 1.45,
+    "expr": 0.094,
+    "donors": 29
+   },
+   "Lymphoid": {
+    "pct": 2.7,
+    "expr": 0.2,
+    "donors": 29
+   },
+   "Mast": {
+    "pct": 2.74,
+    "expr": 0.111,
+    "donors": 15
+   },
+   "Adipocyte": {
+    "pct": 1.97,
+    "expr": 0.089,
+    "donors": 32
+   }
+  },
+  "NEK7": {
+   "Cardiomyocyte": {
+    "pct": 68.71,
+    "expr": 1.501,
+    "donors": 34
+   },
+   "Fibroblast": {
+    "pct": 33.26,
+    "expr": 1.166,
+    "donors": 34
+   },
+   "Macrophage": {
+    "pct": 37.28,
+    "expr": 1.214,
+    "donors": 34
+   },
+   "Endothelial": {
+    "pct": 32.38,
+    "expr": 1.266,
+    "donors": 34
+   },
+   "Pericyte": {
+    "pct": 28.39,
+    "expr": 1.21,
+    "donors": 34
+   },
+   "Smooth muscle": {
+    "pct": 32.67,
+    "expr": 1.232,
+    "donors": 29
+   },
+   "Lymphoid": {
+    "pct": 33.87,
+    "expr": 1.458,
+    "donors": 29
+   },
+   "Mast": {
+    "pct": 26.39,
+    "expr": 1.235,
+    "donors": 15
+   },
+   "Adipocyte": {
+    "pct": 33.74,
+    "expr": 1.004,
+    "donors": 32
+   }
+  },
+  "P2RX7": {
+   "Cardiomyocyte": {
+    "pct": 2.95,
+    "expr": 0.083,
+    "donors": 34
+   },
+   "Fibroblast": {
+    "pct": 1.39,
+    "expr": 0.077,
+    "donors": 34
+   },
+   "Macrophage": {
+    "pct": 8.13,
+    "expr": 0.491,
+    "donors": 34
+   },
+   "Endothelial": {
+    "pct": 1.58,
+    "expr": 0.076,
+    "donors": 34
+   },
+   "Pericyte": {
+    "pct": 0.93,
+    "expr": 0.083,
+    "donors": 34
+   },
+   "Smooth muscle": {
+    "pct": 0.92,
+    "expr": 0.059,
+    "donors": 29
+   },
+   "Lymphoid": {
+    "pct": 1.76,
+    "expr": 0.114,
+    "donors": 29
+   },
+   "Mast": {
+    "pct": 3.57,
+    "expr": 0.282,
+    "donors": 15
+   },
+   "Adipocyte": {
+    "pct": 1.77,
+    "expr": 0.074,
+    "donors": 32
+   }
+  },
+  "TXNIP": {
+   "Cardiomyocyte": {
+    "pct": 72.59,
+    "expr": 1.593,
+    "donors": 34
+   },
+   "Fibroblast": {
+    "pct": 33.59,
+    "expr": 1.203,
+    "donors": 34
+   },
+   "Macrophage": {
+    "pct": 50.59,
+    "expr": 1.564,
+    "donors": 34
+   },
+   "Endothelial": {
+    "pct": 38.69,
+    "expr": 1.434,
+    "donors": 34
+   },
+   "Pericyte": {
+    "pct": 38.2,
+    "expr": 1.454,
+    "donors": 34
+   },
+   "Smooth muscle": {
+    "pct": 26.92,
+    "expr": 1.081,
+    "donors": 29
+   },
+   "Lymphoid": {
+    "pct": 49.4,
+    "expr": 1.748,
+    "donors": 29
+   },
+   "Mast": {
+    "pct": 40.54,
+    "expr": 1.525,
+    "donors": 15
+   },
+   "Adipocyte": {
+    "pct": 53.59,
+    "expr": 1.445,
+    "donors": 32
+   }
+  },
+  "NLRP1": {
+   "Cardiomyocyte": {
+    "pct": 6.53,
+    "expr": 0.209,
+    "donors": 34
+   },
+   "Fibroblast": {
+    "pct": 21.71,
+    "expr": 0.928,
+    "donors": 34
+   },
+   "Macrophage": {
+    "pct": 19.69,
+    "expr": 0.906,
+    "donors": 34
+   },
+   "Endothelial": {
+    "pct": 26.82,
+    "expr": 1.161,
+    "donors": 34
+   },
+   "Pericyte": {
+    "pct": 7.63,
+    "expr": 0.439,
+    "donors": 34
+   },
+   "Smooth muscle": {
+    "pct": 13.19,
+    "expr": 0.675,
+    "donors": 29
+   },
+   "Lymphoid": {
+    "pct": 28.0,
+    "expr": 1.307,
+    "donors": 29
+   },
+   "Mast": {
+    "pct": 11.11,
+    "expr": 0.646,
+    "donors": 15
+   },
+   "Adipocyte": {
+    "pct": 15.96,
+    "expr": 0.593,
+    "donors": 32
+   }
+  },
+  "NLRC4": {
+   "Cardiomyocyte": {
+    "pct": 6.41,
+    "expr": 0.199,
+    "donors": 34
+   },
+   "Fibroblast": {
+    "pct": 1.67,
+    "expr": 0.092,
+    "donors": 34
+   },
+   "Macrophage": {
+    "pct": 9.58,
+    "expr": 0.449,
+    "donors": 34
+   },
+   "Endothelial": {
+    "pct": 1.53,
+    "expr": 0.095,
+    "donors": 34
+   },
+   "Pericyte": {
+    "pct": 1.12,
+    "expr": 0.087,
+    "donors": 34
+   },
+   "Smooth muscle": {
+    "pct": 1.04,
+    "expr": 0.056,
+    "donors": 29
+   },
+   "Lymphoid": {
+    "pct": 1.33,
+    "expr": 0.1,
+    "donors": 29
+   },
+   "Mast": {
+    "pct": 2.38,
+    "expr": 0.191,
+    "donors": 15
+   },
+   "Adipocyte": {
+    "pct": 4.0,
+    "expr": 0.136,
+    "donors": 32
+   }
+  },
+  "AIM2": {
+   "Cardiomyocyte": {
+    "pct": 0.39,
+    "expr": 0.009,
+    "donors": 34
+   },
+   "Fibroblast": {
+    "pct": 0.82,
+    "expr": 0.048,
+    "donors": 34
+   },
+   "Macrophage": {
+    "pct": 0.35,
+    "expr": 0.017,
+    "donors": 34
+   },
+   "Endothelial": {
+    "pct": 2.04,
+    "expr": 0.124,
+    "donors": 34
+   },
+   "Pericyte": {
+    "pct": 0.27,
+    "expr": 0.021,
+    "donors": 34
+   },
+   "Smooth muscle": {
+    "pct": 0.0,
+    "expr": 0.0,
+    "donors": 29
+   },
+   "Lymphoid": {
+    "pct": 1.16,
+    "expr": 0.096,
+    "donors": 29
+   },
+   "Mast": {
+    "pct": 0.0,
+    "expr": 0.0,
+    "donors": 15
+   },
+   "Adipocyte": {
+    "pct": 0.43,
+    "expr": 0.012,
+    "donors": 32
+   }
+  },
+  "CASP4": {
+   "Cardiomyocyte": {
+    "pct": 2.99,
+    "expr": 0.111,
+    "donors": 34
+   },
+   "Fibroblast": {
+    "pct": 11.75,
+    "expr": 0.515,
+    "donors": 34
+   },
+   "Macrophage": {
+    "pct": 11.46,
+    "expr": 0.522,
+    "donors": 34
+   },
+   "Endothelial": {
+    "pct": 10.83,
+    "expr": 0.549,
+    "donors": 34
+   },
+   "Pericyte": {
+    "pct": 4.23,
+    "expr": 0.299,
+    "donors": 34
+   },
+   "Smooth muscle": {
+    "pct": 5.71,
+    "expr": 0.339,
+    "donors": 29
+   },
+   "Lymphoid": {
+    "pct": 6.25,
+    "expr": 0.474,
+    "donors": 29
+   },
+   "Mast": {
+    "pct": 2.94,
+    "expr": 0.147,
+    "donors": 15
+   },
+   "Adipocyte": {
+    "pct": 14.23,
+    "expr": 0.456,
+    "donors": 32
+   }
+  },
+  "IL1RN": {
+   "Cardiomyocyte": {
+    "pct": 0.11,
+    "expr": 0.003,
+    "donors": 34
+   },
+   "Fibroblast": {
+    "pct": 0.05,
+    "expr": 0.002,
+    "donors": 34
+   },
+   "Macrophage": {
+    "pct": 0.23,
+    "expr": 0.012,
+    "donors": 34
+   },
+   "Endothelial": {
+    "pct": 0.0,
+    "expr": 0.0,
+    "donors": 34
+   },
+   "Pericyte": {
+    "pct": 0.0,
+    "expr": 0.0,
+    "donors": 34
+   },
+   "Smooth muscle": {
+    "pct": 0.0,
+    "expr": 0.0,
+    "donors": 29
+   },
+   "Lymphoid": {
+    "pct": 0.0,
+    "expr": 0.0,
+    "donors": 29
+   },
+   "Mast": {
+    "pct": 0.0,
+    "expr": 0.0,
+    "donors": 15
+   },
+   "Adipocyte": {
+    "pct": 0.0,
+    "expr": 0.0,
+    "donors": 32
+   }
+  },
+  "GSDME": {
+   "Cardiomyocyte": {
+    "pct": 3.23,
+    "expr": 0.09,
+    "donors": 34
+   },
+   "Fibroblast": {
+    "pct": 4.59,
+    "expr": 0.241,
+    "donors": 34
+   },
+   "Macrophage": {
+    "pct": 1.99,
+    "expr": 0.119,
+    "donors": 34
+   },
+   "Endothelial": {
+    "pct": 1.45,
+    "expr": 0.067,
+    "donors": 34
+   },
+   "Pericyte": {
+    "pct": 1.2,
+    "expr": 0.094,
+    "donors": 34
+   },
+   "Smooth muscle": {
+    "pct": 2.52,
+    "expr": 0.135,
+    "donors": 29
+   },
+   "Lymphoid": {
+    "pct": 0.83,
+    "expr": 0.079,
+    "donors": 29
+   },
+   "Mast": {
+    "pct": 0.0,
+    "expr": 0.0,
+    "donors": 15
+   },
+   "Adipocyte": {
+    "pct": 3.29,
+    "expr": 0.123,
+    "donors": 32
+   }
+  }
+ },
+ "ambient_ref_cm_over_mac": 0.1,
+ "ambient_genes": [
+  "CD163",
+  "F13A1",
+  "MRC1",
+  "PTPRC",
+  "TYROBP",
+  "FCER1G"
+ ],
+ "ambient": {
+  "NLRP3": {
+   "median_log10_excess": -0.18,
+   "fold_over_ambient": 0.7,
+   "p": 1.3e-06,
+   "n": 34,
+   "ct_over_mac": 0.0679
+  },
+  "PYCARD": {
+   "median_log10_excess": 0.27,
+   "fold_over_ambient": 1.9,
+   "p": 0.19,
+   "n": 34,
+   "ct_over_mac": 0.1702
+  },
+  "CASP1": {
+   "median_log10_excess": 0.09,
+   "fold_over_ambient": 1.2,
+   "p": 0.5,
+   "n": 34,
+   "ct_over_mac": 0.1311
+  },
+  "IL1B": {
+   "median_log10_excess": 0.14,
+   "fold_over_ambient": 1.4,
+   "p": 0.41,
+   "n": 34,
+   "ct_over_mac": 0.1104
+  },
+  "IL18": {
+   "median_log10_excess": 0.34,
+   "fold_over_ambient": 2.2,
+   "p": 2.2e-09,
+   "n": 34,
+   "ct_over_mac": 0.1962
+  },
+  "GSDMD": {
+   "median_log10_excess": 0.4,
+   "fold_over_ambient": 2.5,
+   "p": 6.2e-08,
+   "n": 34,
+   "ct_over_mac": 0.2569
+  },
+  "NEK7": {
+   "median_log10_excess": 1.14,
+   "fold_over_ambient": 13.8,
+   "p": 1.2e-10,
+   "n": 34,
+   "ct_over_mac": 1.4
+  },
+  "P2RX7": {
+   "median_log10_excess": 0.26,
+   "fold_over_ambient": 1.8,
+   "p": 3.7e-07,
+   "n": 34,
+   "ct_over_mac": 0.1837
+  },
+  "TXNIP": {
+   "median_log10_excess": 1.07,
+   "fold_over_ambient": 11.8,
+   "p": 1.2e-10,
+   "n": 34,
+   "ct_over_mac": 1.1523
+  },
+  "NLRP1": {
+   "median_log10_excess": 0.28,
+   "fold_over_ambient": 1.9,
+   "p": 5e-09,
+   "n": 34,
+   "ct_over_mac": 0.1977
+  },
+  "NLRC4": {
+   "median_log10_excess": 0.59,
+   "fold_over_ambient": 3.9,
+   "p": 3.5e-10,
+   "n": 34,
+   "ct_over_mac": 0.3526
+  },
+  "AIM2": {
+   "median_log10_excess": 0.75,
+   "fold_over_ambient": 5.7,
+   "p": 3.6e-06,
+   "n": 34,
+   "ct_over_mac": 0.6421
+  },
+  "CASP4": {
+   "median_log10_excess": 0.22,
+   "fold_over_ambient": 1.6,
+   "p": 1.5e-07,
+   "n": 34,
+   "ct_over_mac": 0.1709
+  },
+  "IL1RN": {
+   "median_log10_excess": 0.75,
+   "fold_over_ambient": 5.7,
+   "p": 0.00043,
+   "n": 34,
+   "ct_over_mac": 0.3419
+  },
+  "GSDME": {
+   "median_log10_excess": 1.04,
+   "fold_over_ambient": 11.0,
+   "p": 1.2e-10,
+   "n": 34,
+   "ct_over_mac": 0.9408
+  }
+ },
+ "ambient_by_ct": {
+  "Cardiomyocyte": {
+   "ref_ct_over_mac": 0.1,
+   "tests": {
+    "NLRP3": {
+     "median_log10_excess": -0.18,
+     "fold_over_ambient": 0.7,
+     "p": 1.3e-06,
+     "n": 34,
+     "ct_over_mac": 0.0679
+    },
+    "PYCARD": {
+     "median_log10_excess": 0.27,
+     "fold_over_ambient": 1.9,
+     "p": 0.19,
+     "n": 34,
+     "ct_over_mac": 0.1702
+    },
+    "CASP1": {
+     "median_log10_excess": 0.09,
+     "fold_over_ambient": 1.2,
+     "p": 0.5,
+     "n": 34,
+     "ct_over_mac": 0.1311
+    },
+    "IL1B": {
+     "median_log10_excess": 0.14,
+     "fold_over_ambient": 1.4,
+     "p": 0.41,
+     "n": 34,
+     "ct_over_mac": 0.1104
+    },
+    "IL18": {
+     "median_log10_excess": 0.34,
+     "fold_over_ambient": 2.2,
+     "p": 2.2e-09,
+     "n": 34,
+     "ct_over_mac": 0.1962
+    },
+    "GSDMD": {
+     "median_log10_excess": 0.4,
+     "fold_over_ambient": 2.5,
+     "p": 6.2e-08,
+     "n": 34,
+     "ct_over_mac": 0.2569
+    },
+    "NEK7": {
+     "median_log10_excess": 1.14,
+     "fold_over_ambient": 13.8,
+     "p": 1.2e-10,
+     "n": 34,
+     "ct_over_mac": 1.4
+    },
+    "P2RX7": {
+     "median_log10_excess": 0.26,
+     "fold_over_ambient": 1.8,
+     "p": 3.7e-07,
+     "n": 34,
+     "ct_over_mac": 0.1837
+    },
+    "TXNIP": {
+     "median_log10_excess": 1.07,
+     "fold_over_ambient": 11.8,
+     "p": 1.2e-10,
+     "n": 34,
+     "ct_over_mac": 1.1523
+    },
+    "NLRP1": {
+     "median_log10_excess": 0.28,
+     "fold_over_ambient": 1.9,
+     "p": 5e-09,
+     "n": 34,
+     "ct_over_mac": 0.1977
+    },
+    "NLRC4": {
+     "median_log10_excess": 0.59,
+     "fold_over_ambient": 3.9,
+     "p": 3.5e-10,
+     "n": 34,
+     "ct_over_mac": 0.3526
+    },
+    "AIM2": {
+     "median_log10_excess": 0.75,
+     "fold_over_ambient": 5.7,
+     "p": 3.6e-06,
+     "n": 34,
+     "ct_over_mac": 0.6421
+    },
+    "CASP4": {
+     "median_log10_excess": 0.22,
+     "fold_over_ambient": 1.6,
+     "p": 1.5e-07,
+     "n": 34,
+     "ct_over_mac": 0.1709
+    },
+    "IL1RN": {
+     "median_log10_excess": 0.75,
+     "fold_over_ambient": 5.7,
+     "p": 0.00043,
+     "n": 34,
+     "ct_over_mac": 0.3419
+    },
+    "GSDME": {
+     "median_log10_excess": 1.04,
+     "fold_over_ambient": 11.0,
+     "p": 1.2e-10,
+     "n": 34,
+     "ct_over_mac": 0.9408
+    }
+   }
+  },
+  "Fibroblast": {
+   "ref_ct_over_mac": 0.1356,
+   "tests": {
+    "NLRP3": {
+     "median_log10_excess": -0.28,
+     "fold_over_ambient": 0.5,
+     "p": 3.6e-08,
+     "n": 34,
+     "ct_over_mac": 0.072
+    },
+    "PYCARD": {
+     "median_log10_excess": 0.44,
+     "fold_over_ambient": 2.7,
+     "p": 0.0012,
+     "n": 34,
+     "ct_over_mac": 0.2784
+    },
+    "CASP1": {
+     "median_log10_excess": 0.32,
+     "fold_over_ambient": 2.1,
+     "p": 1.7e-05,
+     "n": 34,
+     "ct_over_mac": 0.3111
+    },
+    "IL1B": {
+     "median_log10_excess": -0.04,
+     "fold_over_ambient": 0.9,
+     "p": 0.95,
+     "n": 34,
+     "ct_over_mac": 0.0903
+    },
+    "IL18": {
+     "median_log10_excess": 0.3,
+     "fold_over_ambient": 2.0,
+     "p": 1.2e-10,
+     "n": 34,
+     "ct_over_mac": 0.2544
+    },
+    "GSDMD": {
+     "median_log10_excess": 0.67,
+     "fold_over_ambient": 4.7,
+     "p": 1.2e-10,
+     "n": 34,
+     "ct_over_mac": 0.5447
+    },
+    "NEK7": {
+     "median_log10_excess": 0.81,
+     "fold_over_ambient": 6.5,
+     "p": 1.2e-10,
+     "n": 34,
+     "ct_over_mac": 0.8904
+    },
+    "P2RX7": {
+     "median_log10_excess": 0.09,
+     "fold_over_ambient": 1.2,
+     "p": 0.043,
+     "n": 34,
+     "ct_over_mac": 0.1318
+    },
+    "TXNIP": {
+     "median_log10_excess": 0.73,
+     "fold_over_ambient": 5.4,
+     "p": 1.2e-10,
+     "n": 34,
+     "ct_over_mac": 0.6764
+    },
+    "NLRP1": {
+     "median_log10_excess": 0.96,
+     "fold_over_ambient": 9.2,
+     "p": 1.2e-10,
+     "n": 34,
+     "ct_over_mac": 1.0486
+    },
+    "NLRC4": {
+     "median_log10_excess": 0.08,
+     "fold_over_ambient": 1.2,
+     "p": 0.012,
+     "n": 34,
+     "ct_over_mac": 0.1459
+    },
+    "AIM2": {
+     "median_log10_excess": 1.43,
+     "fold_over_ambient": 26.9,
+     "p": 1.2e-10,
+     "n": 34,
+     "ct_over_mac": 3.5441
+    },
+    "CASP4": {
+     "median_log10_excess": 0.85,
+     "fold_over_ambient": 7.1,
+     "p": 1.2e-10,
+     "n": 34,
+     "ct_over_mac": 0.9373
+    },
+    "IL1RN": {
+     "median_log10_excess": 0.46,
+     "fold_over_ambient": 2.9,
+     "p": 0.00034,
+     "n": 34,
+     "ct_over_mac": 0.3924
+    },
+    "GSDME": {
+     "median_log10_excess": 1.19,
+     "fold_over_ambient": 15.3,
+     "p": 1.2e-10,
+     "n": 34,
+     "ct_over_mac": 2.263
+    }
+   }
+  },
+  "Endothelial": {
+   "ref_ct_over_mac": 0.1782,
+   "tests": {
+    "NLRP3": {
+     "median_log10_excess": -0.3,
+     "fold_over_ambient": 0.5,
+     "p": 3.2e-05,
+     "n": 34,
+     "ct_over_mac": 0.0939
+    },
+    "PYCARD": {
+     "median_log10_excess": 0.25,
+     "fold_over_ambient": 1.8,
+     "p": 0.21,
+     "n": 34,
+     "ct_over_mac": 0.2745
+    },
+    "CASP1": {
+     "median_log10_excess": 0.64,
+     "fold_over_ambient": 4.4,
+     "p": 1.2e-10,
+     "n": 34,
+     "ct_over_mac": 0.6838
+    },
+    "IL1B": {
+     "median_log10_excess": -0.07,
+     "fold_over_ambient": 0.9,
+     "p": 0.57,
+     "n": 34,
+     "ct_over_mac": 0.1271
+    },
+    "IL18": {
+     "median_log10_excess": 0.07,
+     "fold_over_ambient": 1.2,
+     "p": 0.45,
+     "n": 34,
+     "ct_over_mac": 0.1984
+    },
+    "GSDMD": {
+     "median_log10_excess": 0.73,
+     "fold_over_ambient": 5.3,
+     "p": 4.3e-07,
+     "n": 34,
+     "ct_over_mac": 0.8799
+    },
+    "NEK7": {
+     "median_log10_excess": 0.76,
+     "fold_over_ambient": 5.7,
+     "p": 1.2e-10,
+     "n": 34,
+     "ct_over_mac": 1.0253
+    },
+    "P2RX7": {
+     "median_log10_excess": 0.01,
+     "fold_over_ambient": 1.0,
+     "p": 0.43,
+     "n": 34,
+     "ct_over_mac": 0.1654
+    },
+    "TXNIP": {
+     "median_log10_excess": 0.71,
+     "fold_over_ambient": 5.1,
+     "p": 1.2e-10,
+     "n": 34,
+     "ct_over_mac": 0.8774
+    },
+    "NLRP1": {
+     "median_log10_excess": 0.99,
+     "fold_over_ambient": 9.8,
+     "p": 1.2e-10,
+     "n": 34,
+     "ct_over_mac": 1.5126
+    },
+    "NLRC4": {
+     "median_log10_excess": 0.02,
+     "fold_over_ambient": 1.0,
+     "p": 0.74,
+     "n": 34,
+     "ct_over_mac": 0.16
+    },
+    "AIM2": {
+     "median_log10_excess": 1.71,
+     "fold_over_ambient": 51.9,
+     "p": 1.2e-10,
+     "n": 34,
+     "ct_over_mac": 9.8512
+    },
+    "CASP4": {
+     "median_log10_excess": 0.77,
+     "fold_over_ambient": 5.8,
+     "p": 1.2e-10,
+     "n": 34,
+     "ct_over_mac": 1.0368
+    },
+    "IL1RN": {
+     "median_log10_excess": 0.0,
+     "fold_over_ambient": 1.0,
+     "p": 0.99,
+     "n": 34,
+     "ct_over_mac": 0.1339
+    },
+    "GSDME": {
+     "median_log10_excess": 0.53,
+     "fold_over_ambient": 3.4,
+     "p": 5e-07,
+     "n": 34,
+     "ct_over_mac": 0.5635
+    }
+   }
+  }
+ },
+ "af_tests": [
+  {
+   "ct": "Cardiomyocyte",
+   "gene": "NLRP3",
+   "n_af": 18,
+   "n_ctrl": 16,
+   "af": 0.034,
+   "ctrl": 0.042,
+   "diff": -0.008,
+   "p": 0.23,
+   "p_bh": 0.79
+  },
+  {
+   "ct": "Cardiomyocyte",
+   "gene": "PYCARD",
+   "n_af": 18,
+   "n_ctrl": 16,
+   "af": 0.008,
+   "ctrl": 0.004,
+   "diff": 0.005,
+   "p": 0.29,
+   "p_bh": 0.79
+  },
+  {
+   "ct": "Cardiomyocyte",
+   "gene": "CASP1",
+   "n_af": 18,
+   "n_ctrl": 16,
+   "af": 0.011,
+   "ctrl": 0.006,
+   "diff": 0.006,
+   "p": 0.14,
+   "p_bh": 0.65
+  },
+  {
+   "ct": "Cardiomyocyte",
+   "gene": "IL1B",
+   "n_af": 18,
+   "n_ctrl": 16,
+   "af": 0.01,
+   "ctrl": 0.011,
+   "diff": -0.0,
+   "p": 0.78,
+   "p_bh": 0.9
+  },
+  {
+   "ct": "Cardiomyocyte",
+   "gene": "GSDMD",
+   "n_af": 18,
+   "n_ctrl": 16,
+   "af": 0.072,
+   "ctrl": 0.06,
+   "diff": 0.011,
+   "p": 0.5,
+   "p_bh": 0.9
+  },
+  {
+   "ct": "Cardiomyocyte",
+   "gene": "IL18",
+   "n_af": 18,
+   "n_ctrl": 16,
+   "af": 0.247,
+   "ctrl": 0.198,
+   "diff": 0.049,
+   "p": 0.051,
+   "p_bh": 0.65
+  },
+  {
+   "ct": "Cardiomyocyte",
+   "gene": "TXNIP",
+   "n_af": 18,
+   "n_ctrl": 16,
+   "af": 1.62,
+   "ctrl": 1.566,
+   "diff": 0.053,
+   "p": 0.34,
+   "p_bh": 0.84
+  },
+  {
+   "ct": "Cardiomyocyte",
+   "gene": "NEK7",
+   "n_af": 18,
+   "n_ctrl": 16,
+   "af": 1.521,
+   "ctrl": 1.454,
+   "diff": 0.067,
+   "p": 0.13,
+   "p_bh": 0.65
+  },
+  {
+   "ct": "Fibroblast",
+   "gene": "NLRP3",
+   "n_af": 18,
+   "n_ctrl": 16,
+   "af": 0.042,
+   "ctrl": 0.051,
+   "diff": -0.009,
+   "p": 0.82,
+   "p_bh": 0.9
+  },
+  {
+   "ct": "Fibroblast",
+   "gene": "PYCARD",
+   "n_af": 18,
+   "n_ctrl": 16,
+   "af": 0.012,
+   "ctrl": 0.014,
+   "diff": -0.002,
+   "p": 0.69,
+   "p_bh": 0.9
+  },
+  {
+   "ct": "Fibroblast",
+   "gene": "CASP1",
+   "n_af": 18,
+   "n_ctrl": 16,
+   "af": 0.02,
+   "ctrl": 0.022,
+   "diff": -0.002,
+   "p": 0.77,
+   "p_bh": 0.9
+  },
+  {
+   "ct": "Fibroblast",
+   "gene": "IL1B",
+   "n_af": 18,
+   "n_ctrl": 16,
+   "af": 0.013,
+   "ctrl": 0.011,
+   "diff": 0.001,
+   "p": 0.63,
+   "p_bh": 0.9
+  },
+  {
+   "ct": "Fibroblast",
+   "gene": "GSDMD",
+   "n_af": 18,
+   "n_ctrl": 16,
+   "af": 0.137,
+   "ctrl": 0.133,
+   "diff": 0.003,
+   "p": 0.77,
+   "p_bh": 0.9
+  },
+  {
+   "ct": "Fibroblast",
+   "gene": "IL18",
+   "n_af": 18,
+   "n_ctrl": 16,
+   "af": 0.286,
+   "ctrl": 0.245,
+   "diff": 0.041,
+   "p": 0.14,
+   "p_bh": 0.65
+  },
+  {
+   "ct": "Fibroblast",
+   "gene": "TXNIP",
+   "n_af": 18,
+   "n_ctrl": 16,
+   "af": 1.282,
+   "ctrl": 1.165,
+   "diff": 0.117,
+   "p": 0.29,
+   "p_bh": 0.79
+  },
+  {
+   "ct": "Fibroblast",
+   "gene": "NEK7",
+   "n_af": 18,
+   "n_ctrl": 16,
+   "af": 1.163,
+   "ctrl": 1.16,
+   "diff": 0.003,
+   "p": 0.85,
+   "p_bh": 0.9
+  },
+  {
+   "ct": "Macrophage",
+   "gene": "NLRP3",
+   "n_af": 18,
+   "n_ctrl": 16,
+   "af": 0.402,
+   "ctrl": 0.432,
+   "diff": -0.03,
+   "p": 0.88,
+   "p_bh": 0.9
+  },
+  {
+   "ct": "Macrophage",
+   "gene": "PYCARD",
+   "n_af": 18,
+   "n_ctrl": 16,
+   "af": 0.041,
+   "ctrl": 0.038,
+   "diff": 0.003,
+   "p": 0.82,
+   "p_bh": 0.9
+  },
+  {
+   "ct": "Macrophage",
+   "gene": "CASP1",
+   "n_af": 18,
+   "n_ctrl": 16,
+   "af": 0.073,
+   "ctrl": 0.065,
+   "diff": 0.007,
+   "p": 0.64,
+   "p_bh": 0.9
+  },
+  {
+   "ct": "Macrophage",
+   "gene": "IL1B",
+   "n_af": 18,
+   "n_ctrl": 16,
+   "af": 0.087,
+   "ctrl": 0.104,
+   "diff": -0.017,
+   "p": 0.88,
+   "p_bh": 0.9
+  },
+  {
+   "ct": "Macrophage",
+   "gene": "GSDMD",
+   "n_af": 18,
+   "n_ctrl": 16,
+   "af": 0.238,
+   "ctrl": 0.224,
+   "diff": 0.015,
+   "p": 0.62,
+   "p_bh": 0.9
+  },
+  {
+   "ct": "Macrophage",
+   "gene": "IL18",
+   "n_af": 18,
+   "n_ctrl": 16,
+   "af": 0.821,
+   "ctrl": 0.716,
+   "diff": 0.106,
+   "p": 0.094,
+   "p_bh": 0.65
+  },
+  {
+   "ct": "Macrophage",
+   "gene": "TXNIP",
+   "n_af": 18,
+   "n_ctrl": 16,
+   "af": 1.598,
+   "ctrl": 1.472,
+   "diff": 0.126,
+   "p": 0.13,
+   "p_bh": 0.65
+  },
+  {
+   "ct": "Macrophage",
+   "gene": "NEK7",
+   "n_af": 18,
+   "n_ctrl": 16,
+   "af": 1.285,
+   "ctrl": 1.208,
+   "diff": 0.078,
+   "p": 0.081,
+   "p_bh": 0.65
+  },
+  {
+   "ct": "Endothelial",
+   "gene": "NLRP3",
+   "n_af": 18,
+   "n_ctrl": 16,
+   "af": 0.054,
+   "ctrl": 0.06,
+   "diff": -0.005,
+   "p": 0.72,
+   "p_bh": 0.9
+  },
+  {
+   "ct": "Endothelial",
+   "gene": "PYCARD",
+   "n_af": 18,
+   "n_ctrl": 16,
+   "af": 0.011,
+   "ctrl": 0.015,
+   "diff": -0.004,
+   "p": 0.5,
+   "p_bh": 0.9
+  },
+  {
+   "ct": "Endothelial",
+   "gene": "CASP1",
+   "n_af": 18,
+   "n_ctrl": 16,
+   "af": 0.052,
+   "ctrl": 0.05,
+   "diff": 0.001,
+   "p": 0.59,
+   "p_bh": 0.9
+  },
+  {
+   "ct": "Endothelial",
+   "gene": "IL1B",
+   "n_af": 18,
+   "n_ctrl": 16,
+   "af": 0.018,
+   "ctrl": 0.01,
+   "diff": 0.008,
+   "p": 0.98,
+   "p_bh": 0.98
+  },
+  {
+   "ct": "Endothelial",
+   "gene": "GSDMD",
+   "n_af": 18,
+   "n_ctrl": 16,
+   "af": 0.197,
+   "ctrl": 0.177,
+   "diff": 0.02,
+   "p": 0.44,
+   "p_bh": 0.9
+  },
+  {
+   "ct": "Endothelial",
+   "gene": "IL18",
+   "n_af": 18,
+   "n_ctrl": 16,
+   "af": 0.228,
+   "ctrl": 0.195,
+   "diff": 0.033,
+   "p": 0.42,
+   "p_bh": 0.9
+  },
+  {
+   "ct": "Endothelial",
+   "gene": "TXNIP",
+   "n_af": 18,
+   "n_ctrl": 16,
+   "af": 1.458,
+   "ctrl": 1.388,
+   "diff": 0.071,
+   "p": 0.29,
+   "p_bh": 0.79
+  },
+  {
+   "ct": "Endothelial",
+   "gene": "NEK7",
+   "n_af": 18,
+   "n_ctrl": 16,
+   "af": 1.286,
+   "ctrl": 1.244,
+   "diff": 0.043,
+   "p": 0.28,
+   "p_bh": 0.79
+  }
+ ],
+ "composition": {
+  "Macrophage": {
+   "af": 13.1,
+   "ctrl": 10.9,
+   "p": 0.22
+  },
+  "Cardiomyocyte": {
+   "af": 17.1,
+   "ctrl": 18.2,
+   "p": 0.4
+  },
+  "Fibroblast": {
+   "af": 31.9,
+   "ctrl": 30.2,
+   "p": 0.31
+  },
+  "Lymphoid": {
+   "af": 3.0,
+   "ctrl": 1.7,
+   "p": 0.076
+  }
+ },
+ "donor_table": [
+  {
+   "donor": "P1279_3n",
+   "grp": "AF",
+   "NLRP3|Cardiomyocyte": 0.0154,
+   "PYCARD|Cardiomyocyte": 0.0,
+   "CASP1|Cardiomyocyte": 0.007,
+   "IL1B|Cardiomyocyte": 0.0,
+   "NLRP3|Fibroblast": 0.0206,
+   "PYCARD|Fibroblast": 0.0084,
+   "CASP1|Fibroblast": 0.0044,
+   "IL1B|Fibroblast": 0.0098,
+   "NLRP3|Macrophage": 0.6347,
+   "PYCARD|Macrophage": 0.0956,
+   "CASP1|Macrophage": 0.0491,
+   "IL1B|Macrophage": 0.145,
+   "NLRP3|Endothelial": 0.0251,
+   "PYCARD|Endothelial": 0.0089,
+   "CASP1|Endothelial": 0.044,
+   "IL1B|Endothelial": 0.0088,
+   "xs|NLRP3": -0.183,
+   "xs|PYCARD": -0.458,
+   "xs|CASP1": 0.743,
+   "xs|IL1B": -0.649,
+   "xs|GSDMD": 1.022,
+   "xs|IL18": 0.685,
+   "xs|CD163": 0.033,
+   "xs|F13A1": -0.016,
+   "xs|MRC1": 0.016,
+   "xs|PTPRC": 0.201,
+   "xs|TYROBP": -0.491,
+   "xs|FCER1G": -0.084
+  },
+  {
+   "donor": "P1296_1n",
+   "grp": "AF",
+   "NLRP3|Cardiomyocyte": 0.0256,
+   "PYCARD|Cardiomyocyte": 0.0027,
+   "CASP1|Cardiomyocyte": 0.0146,
+   "IL1B|Cardiomyocyte": 0.0,
+   "NLRP3|Fibroblast": 0.0363,
+   "PYCARD|Fibroblast": 0.0,
+   "CASP1|Fibroblast": 0.0345,
+   "IL1B|Fibroblast": 0.0,
+   "NLRP3|Macrophage": 0.1822,
+   "PYCARD|Macrophage": 0.0,
+   "CASP1|Macrophage": 0.0286,
+   "IL1B|Macrophage": 0.0,
+   "NLRP3|Endothelial": 0.1458,
+   "PYCARD|Endothelial": 0.0352,
+   "CASP1|Endothelial": 0.0346,
+   "IL1B|Endothelial": 0.0,
+   "xs|NLRP3": 0.024,
+   "xs|PYCARD": 1.465,
+   "xs|CASP1": 0.614,
+   "xs|IL1B": 0.896,
+   "xs|GSDMD": 0.39,
+   "xs|IL18": 0.472,
+   "xs|CD163": -0.122,
+   "xs|F13A1": 0.005,
+   "xs|MRC1": -0.083,
+   "xs|PTPRC": 0.039,
+   "xs|TYROBP": 0.113,
+   "xs|FCER1G": -0.005
+  },
+  {
+   "donor": "P1334_3n",
+   "grp": "AF",
+   "NLRP3|Cardiomyocyte": 0.0252,
+   "PYCARD|Cardiomyocyte": 0.0057,
+   "CASP1|Cardiomyocyte": 0.0139,
+   "IL1B|Cardiomyocyte": 0.0,
+   "NLRP3|Fibroblast": 0.0301,
+   "PYCARD|Fibroblast": 0.0036,
+   "CASP1|Fibroblast": 0.0085,
+   "IL1B|Fibroblast": 0.002,
+   "NLRP3|Macrophage": 0.5199,
+   "PYCARD|Macrophage": 0.0189,
+   "CASP1|Macrophage": 0.0627,
+   "IL1B|Macrophage": 0.0513,
+   "NLRP3|Endothelial": 0.0051,
+   "PYCARD|Endothelial": 0.0,
+   "CASP1|Endothelial": 0.0427,
+   "IL1B|Endothelial": 0.0,
+   "xs|NLRP3": -0.111,
+   "xs|PYCARD": 0.825,
+   "xs|CASP1": 0.659,
+   "xs|IL1B": -0.43,
+   "xs|GSDMD": 0.632,
+   "xs|IL18": 0.418,
+   "xs|CD163": 0.066,
+   "xs|F13A1": 0.265,
+   "xs|MRC1": 0.093,
+   "xs|PTPRC": -0.066,
+   "xs|TYROBP": -0.246,
+   "xs|FCER1G": -0.328
+  },
+  {
+   "donor": "P1357_2n",
+   "grp": "No AF",
+   "NLRP3|Cardiomyocyte": 0.0217,
+   "PYCARD|Cardiomyocyte": 0.0,
+   "CASP1|Cardiomyocyte": 0.0,
+   "IL1B|Cardiomyocyte": 0.0,
+   "NLRP3|Fibroblast": 0.0265,
+   "PYCARD|Fibroblast": 0.0354,
+   "CASP1|Fibroblast": 0.0,
+   "IL1B|Fibroblast": 0.0,
+   "NLRP3|Macrophage": 0.2188,
+   "PYCARD|Macrophage": 0.0,
+   "CASP1|Macrophage": 0.0,
+   "IL1B|Macrophage": 0.0,
+   "NLRP3|Endothelial": 0.0835,
+   "PYCARD|Endothelial": 0.0222,
+   "CASP1|Endothelial": 0.0553,
+   "IL1B|Endothelial": 0.0,
+   "xs|NLRP3": -0.137,
+   "xs|PYCARD": 0.893,
+   "xs|CASP1": 0.893,
+   "xs|IL1B": 0.893,
+   "xs|GSDMD": 0.399,
+   "xs|IL18": 0.569,
+   "xs|CD163": 0.023,
+   "xs|F13A1": 0.074,
+   "xs|MRC1": -0.023,
+   "xs|PTPRC": -0.081,
+   "xs|TYROBP": 0.159,
+   "xs|FCER1G": -0.186
+  },
+  {
+   "donor": "P1360_1n",
+   "grp": "AF",
+   "NLRP3|Cardiomyocyte": 0.0372,
+   "PYCARD|Cardiomyocyte": 0.0,
+   "CASP1|Cardiomyocyte": 0.0142,
+   "IL1B|Cardiomyocyte": 0.0012,
+   "NLRP3|Fibroblast": 0.0562,
+   "PYCARD|Fibroblast": 0.0043,
+   "CASP1|Fibroblast": 0.0188,
+   "IL1B|Fibroblast": 0.0,
+   "NLRP3|Macrophage": 0.3995,
+   "PYCARD|Macrophage": 0.021,
+   "CASP1|Macrophage": 0.0511,
+   "IL1B|Macrophage": 0.0105,
+   "NLRP3|Endothelial": 0.044,
+   "PYCARD|Endothelial": 0.0087,
+   "CASP1|Endothelial": 0.0589,
+   "IL1B|Endothelial": 0.0,
+   "xs|NLRP3": -0.149,
+   "xs|PYCARD": -0.394,
+   "xs|CASP1": 0.411,
+   "xs|IL1B": 0.244,
+   "xs|GSDMD": 0.399,
+   "xs|IL18": 0.403,
+   "xs|CD163": -0.011,
+   "xs|F13A1": 0.214,
+   "xs|MRC1": 0.046,
+   "xs|PTPRC": 0.011,
+   "xs|TYROBP": -0.261,
+   "xs|FCER1G": -0.498
+  },
+  {
+   "donor": "P1365_1n",
+   "grp": "No AF",
+   "NLRP3|Cardiomyocyte": 0.0148,
+   "PYCARD|Cardiomyocyte": 0.0038,
+   "CASP1|Cardiomyocyte": 0.0014,
+   "IL1B|Cardiomyocyte": 0.0,
+   "NLRP3|Fibroblast": 0.0266,
+   "PYCARD|Fibroblast": 0.0195,
+   "CASP1|Fibroblast": 0.0204,
+   "IL1B|Fibroblast": 0.0,
+   "NLRP3|Macrophage": 0.3091,
+   "PYCARD|Macrophage": 0.0855,
+   "CASP1|Macrophage": 0.0949,
+   "IL1B|Macrophage": 0.0477,
+   "NLRP3|Endothelial": 0.0122,
+   "PYCARD|Endothelial": 0.0215,
+   "CASP1|Endothelial": 0.1442,
+   "IL1B|Endothelial": 0.0,
+   "xs|NLRP3": -0.18,
+   "xs|PYCARD": -0.098,
+   "xs|CASP1": -0.436,
+   "xs|IL1B": -0.52,
+   "xs|GSDMD": 0.19,
+   "xs|IL18": 0.384,
+   "xs|CD163": 0.01,
+   "xs|F13A1": 0.224,
+   "xs|MRC1": 0.167,
+   "xs|PTPRC": -0.181,
+   "xs|TYROBP": -0.01,
+   "xs|FCER1G": -0.025
+  },
+  {
+   "donor": "P1369_3n",
+   "grp": "AF",
+   "NLRP3|Cardiomyocyte": 0.0112,
+   "PYCARD|Cardiomyocyte": 0.0,
+   "CASP1|Cardiomyocyte": 0.0066,
+   "IL1B|Cardiomyocyte": 0.0032,
+   "NLRP3|Fibroblast": 0.0159,
+   "PYCARD|Fibroblast": 0.0,
+   "CASP1|Fibroblast": 0.0205,
+   "IL1B|Fibroblast": 0.0,
+   "NLRP3|Macrophage": 0.461,
+   "PYCARD|Macrophage": 0.0,
+   "CASP1|Macrophage": 0.0448,
+   "IL1B|Macrophage": 0.0488,
+   "NLRP3|Endothelial": 0.0104,
+   "PYCARD|Endothelial": 0.0,
+   "CASP1|Endothelial": 0.0331,
+   "IL1B|Endothelial": 0.0069,
+   "xs|NLRP3": -0.306,
+   "xs|PYCARD": 1.373,
+   "xs|CASP1": 0.584,
+   "xs|IL1B": 0.287,
+   "xs|GSDMD": 0.306,
+   "xs|IL18": 0.842,
+   "xs|CD163": -0.049,
+   "xs|F13A1": 0.085,
+   "xs|MRC1": 0.049,
+   "xs|PTPRC": -0.184,
+   "xs|TYROBP": -0.635,
+   "xs|FCER1G": 0.425
+  },
+  {
+   "donor": "P1377_3n",
+   "grp": "AF",
+   "NLRP3|Cardiomyocyte": 0.0063,
+   "PYCARD|Cardiomyocyte": 0.0014,
+   "CASP1|Cardiomyocyte": 0.0097,
+   "IL1B|Cardiomyocyte": 0.0,
+   "NLRP3|Fibroblast": 0.0357,
+   "PYCARD|Fibroblast": 0.0056,
+   "CASP1|Fibroblast": 0.0113,
+   "IL1B|Fibroblast": 0.0,
+   "NLRP3|Macrophage": 0.5354,
+   "PYCARD|Macrophage": 0.0685,
+   "CASP1|Macrophage": 0.0834,
+   "IL1B|Macrophage": 0.0109,
+   "NLRP3|Endothelial": 0.0494,
+   "PYCARD|Endothelial": 0.0291,
+   "CASP1|Endothelial": 0.0475,
+   "IL1B|Endothelial": 0.0,
+   "xs|NLRP3": -0.656,
+   "xs|PYCARD": -0.144,
+   "xs|CASP1": 0.42,
+   "xs|IL1B": 0.255,
+   "xs|GSDMD": 0.811,
+   "xs|IL18": 0.22,
+   "xs|CD163": -0.027,
+   "xs|F13A1": 0.077,
+   "xs|MRC1": -0.041,
+   "xs|PTPRC": 0.027,
+   "xs|TYROBP": -0.541,
+   "xs|FCER1G": 0.276
+  },
+  {
+   "donor": "P1440_1n",
+   "grp": "No AF",
+   "NLRP3|Cardiomyocyte": 0.0737,
+   "PYCARD|Cardiomyocyte": 0.0027,
+   "CASP1|Cardiomyocyte": 0.0157,
+   "IL1B|Cardiomyocyte": 0.0059,
+   "NLRP3|Fibroblast": 0.0911,
+   "PYCARD|Fibroblast": 0.0,
+   "CASP1|Fibroblast": 0.0,
+   "IL1B|Fibroblast": 0.0375,
+   "NLRP3|Macrophage": 0.7467,
+   "PYCARD|Macrophage": 0.0,
+   "CASP1|Macrophage": 0.0549,
+   "IL1B|Macrophage": 0.119,
+   "NLRP3|Endothelial": 0.1161,
+   "PYCARD|Endothelial": 0.0,
+   "CASP1|Endothelial": 0.0352,
+   "IL1B|Endothelial": 0.0,
+   "xs|NLRP3": -0.228,
+   "xs|PYCARD": 1.496,
+   "xs|CASP1": 0.394,
+   "xs|IL1B": -0.337,
+   "xs|GSDMD": 0.758,
+   "xs|IL18": 0.312,
+   "xs|CD163": 0.018,
+   "xs|F13A1": 0.008,
+   "xs|MRC1": 0.014,
+   "xs|PTPRC": -0.008,
+   "xs|TYROBP": -0.26,
+   "xs|FCER1G": -0.134
+  },
+  {
+   "donor": "P1465_1n",
+   "grp": "AF",
+   "NLRP3|Cardiomyocyte": 0.0158,
+   "PYCARD|Cardiomyocyte": 0.0121,
+   "CASP1|Cardiomyocyte": 0.0068,
+   "IL1B|Cardiomyocyte": 0.0053,
+   "NLRP3|Fibroblast": 0.0214,
+   "PYCARD|Fibroblast": 0.0257,
+   "CASP1|Fibroblast": 0.0306,
+   "IL1B|Fibroblast": 0.0,
+   "NLRP3|Macrophage": 0.3186,
+   "PYCARD|Macrophage": 0.0181,
+   "CASP1|Macrophage": 0.0779,
+   "IL1B|Macrophage": 0.0065,
+   "NLRP3|Endothelial": 0.0642,
+   "PYCARD|Endothelial": 0.0094,
+   "CASP1|Endothelial": 0.0743,
+   "IL1B|Endothelial": 0.0072,
+   "xs|NLRP3": -0.205,
+   "xs|PYCARD": 0.978,
+   "xs|CASP1": 0.118,
+   "xs|IL1B": 1.067,
+   "xs|GSDMD": 0.767,
+   "xs|IL18": 0.171,
+   "xs|CD163": -0.053,
+   "xs|F13A1": 0.124,
+   "xs|MRC1": 0.034,
+   "xs|PTPRC": -0.016,
+   "xs|TYROBP": -0.263,
+   "xs|FCER1G": 0.016
+  },
+  {
+   "donor": "P1488_2n",
+   "grp": "No AF",
+   "NLRP3|Cardiomyocyte": 0.0211,
+   "PYCARD|Cardiomyocyte": 0.0068,
+   "CASP1|Cardiomyocyte": 0.0026,
+   "IL1B|Cardiomyocyte": 0.0,
+   "NLRP3|Fibroblast": 0.0354,
+   "PYCARD|Fibroblast": 0.0,
+   "CASP1|Fibroblast": 0.0,
+   "IL1B|Fibroblast": 0.0,
+   "NLRP3|Macrophage": 0.2107,
+   "PYCARD|Macrophage": 0.0266,
+   "CASP1|Macrophage": 0.0181,
+   "IL1B|Macrophage": 0.0,
+   "NLRP3|Endothelial": 0.031,
+   "PYCARD|Endothelial": 0.0056,
+   "CASP1|Endothelial": 0.0458,
+   "IL1B|Endothelial": 0.0,
+   "xs|NLRP3": 0.032,
+   "xs|PYCARD": 0.501,
+   "xs|CASP1": 0.331,
+   "xs|IL1B": 1.055,
+   "xs|GSDMD": 0.132,
+   "xs|IL18": 0.312,
+   "xs|CD163": -0.062,
+   "xs|F13A1": 0.164,
+   "xs|MRC1": 0.062,
+   "xs|PTPRC": 0.095,
+   "xs|TYROBP": -0.13,
+   "xs|FCER1G": -0.181
+  },
+  {
+   "donor": "P1490_3n",
+   "grp": "No AF",
+   "NLRP3|Cardiomyocyte": 0.0475,
+   "PYCARD|Cardiomyocyte": 0.0082,
+   "CASP1|Cardiomyocyte": 0.0094,
+   "IL1B|Cardiomyocyte": 0.0046,
+   "NLRP3|Fibroblast": 0.0372,
+   "PYCARD|Fibroblast": 0.0267,
+   "CASP1|Fibroblast": 0.0297,
+   "IL1B|Fibroblast": 0.0009,
+   "NLRP3|Macrophage": 0.5913,
+   "PYCARD|Macrophage": 0.0378,
+   "CASP1|Macrophage": 0.0206,
+   "IL1B|Macrophage": 0.1303,
+   "NLRP3|Endothelial": 0.0723,
+   "PYCARD|Endothelial": 0.0234,
+   "CASP1|Endothelial": 0.028,
+   "IL1B|Endothelial": 0.0068,
+   "xs|NLRP3": -0.2,
+   "xs|PYCARD": 0.379,
+   "xs|CASP1": 0.69,
+   "xs|IL1B": -0.383,
+   "xs|GSDMD": 0.321,
+   "xs|IL18": 0.046,
+   "xs|CD163": -0.013,
+   "xs|F13A1": 0.179,
+   "xs|MRC1": 0.084,
+   "xs|PTPRC": -0.101,
+   "xs|TYROBP": 0.013,
+   "xs|FCER1G": -0.095
+  },
+  {
+   "donor": "P1498_1n",
+   "grp": "No AF",
+   "NLRP3|Cardiomyocyte": 0.0317,
+   "PYCARD|Cardiomyocyte": 0.0,
+   "CASP1|Cardiomyocyte": 0.0,
+   "IL1B|Cardiomyocyte": 0.0,
+   "NLRP3|Fibroblast": 0.0376,
+   "PYCARD|Fibroblast": 0.0,
+   "CASP1|Fibroblast": 0.0107,
+   "IL1B|Fibroblast": 0.0,
+   "NLRP3|Macrophage": 0.2435,
+   "PYCARD|Macrophage": 0.0384,
+   "CASP1|Macrophage": 0.0447,
+   "IL1B|Macrophage": 0.0,
+   "NLRP3|Endothelial": 0.0224,
+   "PYCARD|Endothelial": 0.0,
+   "CASP1|Endothelial": 0.0249,
+   "IL1B|Endothelial": 0.0,
+   "xs|NLRP3": -0.269,
+   "xs|PYCARD": -0.952,
+   "xs|CASP1": -1.017,
+   "xs|IL1B": 0.652,
+   "xs|GSDMD": 0.059,
+   "xs|IL18": -0.148,
+   "xs|CD163": -0.147,
+   "xs|F13A1": 0.116,
+   "xs|MRC1": -0.015,
+   "xs|PTPRC": 0.046,
+   "xs|TYROBP": -0.488,
+   "xs|FCER1G": 0.015
+  },
+  {
+   "donor": "P1513_1n",
+   "grp": "No AF",
+   "NLRP3|Cardiomyocyte": 0.0085,
+   "PYCARD|Cardiomyocyte": 0.0,
+   "CASP1|Cardiomyocyte": 0.0,
+   "IL1B|Cardiomyocyte": 0.0304,
+   "NLRP3|Fibroblast": 0.0212,
+   "PYCARD|Fibroblast": 0.0178,
+   "CASP1|Fibroblast": 0.0739,
+   "IL1B|Fibroblast": 0.0303,
+   "NLRP3|Macrophage": 0.3961,
+   "PYCARD|Macrophage": 0.026,
+   "CASP1|Macrophage": 0.162,
+   "IL1B|Macrophage": 0.1753,
+   "NLRP3|Endothelial": 0.0391,
+   "PYCARD|Endothelial": 0.0,
+   "CASP1|Endothelial": 0.0959,
+   "IL1B|Endothelial": 0.0192,
+   "xs|NLRP3": -0.73,
+   "xs|PYCARD": -0.46,
+   "xs|CASP1": -1.27,
+   "xs|IL1B": 0.196,
+   "xs|GSDMD": -0.328,
+   "xs|IL18": 0.276,
+   "xs|CD163": -0.176,
+   "xs|F13A1": 0.402,
+   "xs|MRC1": 0.176,
+   "xs|PTPRC": 0.188,
+   "xs|TYROBP": -0.227,
+   "xs|FCER1G": -0.898
+  },
+  {
+   "donor": "P1515_1n",
+   "grp": "No AF",
+   "NLRP3|Cardiomyocyte": 0.0238,
+   "PYCARD|Cardiomyocyte": 0.0042,
+   "CASP1|Cardiomyocyte": 0.0088,
+   "IL1B|Cardiomyocyte": 0.0,
+   "NLRP3|Fibroblast": 0.0269,
+   "PYCARD|Fibroblast": 0.017,
+   "CASP1|Fibroblast": 0.0088,
+   "IL1B|Fibroblast": 0.0028,
+   "NLRP3|Macrophage": 0.3948,
+   "PYCARD|Macrophage": 0.0162,
+   "CASP1|Macrophage": 0.0635,
+   "IL1B|Macrophage": 0.0,
+   "NLRP3|Endothelial": 0.0103,
+   "PYCARD|Endothelial": 0.0356,
+   "CASP1|Endothelial": 0.0115,
+   "IL1B|Endothelial": 0.0073,
+   "xs|NLRP3": -0.094,
+   "xs|PYCARD": 0.671,
+   "xs|CASP1": 0.364,
+   "xs|IL1B": 1.193,
+   "xs|GSDMD": 0.758,
+   "xs|IL18": 0.792,
+   "xs|CD163": -0.089,
+   "xs|F13A1": 0.161,
+   "xs|MRC1": 0.034,
+   "xs|PTPRC": 0.031,
+   "xs|TYROBP": -0.07,
+   "xs|FCER1G": -0.031
+  },
+  {
+   "donor": "P1540_3n",
+   "grp": "No AF",
+   "NLRP3|Cardiomyocyte": 0.0287,
+   "PYCARD|Cardiomyocyte": 0.0098,
+   "CASP1|Cardiomyocyte": 0.0,
+   "IL1B|Cardiomyocyte": 0.0,
+   "NLRP3|Fibroblast": 0.0116,
+   "PYCARD|Fibroblast": 0.0198,
+   "CASP1|Fibroblast": 0.0169,
+   "IL1B|Fibroblast": 0.0065,
+   "NLRP3|Macrophage": 0.4866,
+   "PYCARD|Macrophage": 0.0731,
+   "CASP1|Macrophage": 0.0472,
+   "IL1B|Macrophage": 0.0932,
+   "NLRP3|Endothelial": 0.0082,
+   "PYCARD|Endothelial": 0.0423,
+   "CASP1|Endothelial": 0.0357,
+   "IL1B|Endothelial": 0.0073,
+   "xs|NLRP3": -0.036,
+   "xs|PYCARD": 0.434,
+   "xs|CASP1": -0.409,
+   "xs|IL1B": -0.711,
+   "xs|GSDMD": 0.621,
+   "xs|IL18": 0.727,
+   "xs|CD163": 0.0,
+   "xs|F13A1": 0.106,
+   "xs|MRC1": -0.0,
+   "xs|PTPRC": -0.017,
+   "xs|TYROBP": 0.024,
+   "xs|FCER1G": -0.256
+  },
+  {
+   "donor": "P1543_1n",
+   "grp": "AF",
+   "NLRP3|Cardiomyocyte": 0.0411,
+   "PYCARD|Cardiomyocyte": 0.0132,
+   "CASP1|Cardiomyocyte": 0.0215,
+   "IL1B|Cardiomyocyte": 0.0,
+   "NLRP3|Fibroblast": 0.0502,
+   "PYCARD|Fibroblast": 0.0045,
+   "CASP1|Fibroblast": 0.0265,
+   "IL1B|Fibroblast": 0.0018,
+   "NLRP3|Macrophage": 0.3065,
+   "PYCARD|Macrophage": 0.0062,
+   "CASP1|Macrophage": 0.0632,
+   "IL1B|Macrophage": 0.0401,
+   "NLRP3|Endothelial": 0.0335,
+   "PYCARD|Endothelial": 0.016,
+   "CASP1|Endothelial": 0.0904,
+   "IL1B|Endothelial": 0.0,
+   "xs|NLRP3": -0.012,
+   "xs|PYCARD": 1.211,
+   "xs|CASP1": 0.447,
+   "xs|IL1B": -0.711,
+   "xs|GSDMD": 0.501,
+   "xs|IL18": 0.352,
+   "xs|CD163": -0.028,
+   "xs|F13A1": 0.219,
+   "xs|MRC1": 0.055,
+   "xs|PTPRC": -0.062,
+   "xs|TYROBP": -0.241,
+   "xs|FCER1G": 0.028
+  },
+  {
+   "donor": "P1558_1n",
+   "grp": "No AF",
+   "NLRP3|Cardiomyocyte": 0.1177,
+   "PYCARD|Cardiomyocyte": 0.005,
+   "CASP1|Cardiomyocyte": 0.0018,
+   "IL1B|Cardiomyocyte": 0.0423,
+   "NLRP3|Fibroblast": 0.1952,
+   "PYCARD|Fibroblast": 0.0109,
+   "CASP1|Fibroblast": 0.0122,
+   "IL1B|Fibroblast": 0.0434,
+   "NLRP3|Macrophage": 1.032,
+   "PYCARD|Macrophage": 0.03,
+   "CASP1|Macrophage": 0.0095,
+   "IL1B|Macrophage": 0.5485,
+   "NLRP3|Endothelial": 0.1665,
+   "PYCARD|Endothelial": 0.0,
+   "CASP1|Endothelial": 0.0226,
+   "IL1B|Endothelial": 0.0753,
+   "xs|NLRP3": -0.208,
+   "xs|PYCARD": 0.23,
+   "xs|CASP1": 0.378,
+   "xs|IL1B": -0.269,
+   "xs|GSDMD": 0.224,
+   "xs|IL18": 0.167,
+   "xs|CD163": -0.017,
+   "xs|F13A1": 0.042,
+   "xs|MRC1": 0.006,
+   "xs|PTPRC": -0.006,
+   "xs|TYROBP": 0.113,
+   "xs|FCER1G": -0.247
+  },
+  {
+   "donor": "P1561_1n",
+   "grp": "AF",
+   "NLRP3|Cardiomyocyte": 0.0,
+   "PYCARD|Cardiomyocyte": 0.028,
+   "CASP1|Cardiomyocyte": 0.0,
+   "IL1B|Cardiomyocyte": 0.013,
+   "NLRP3|Fibroblast": 0.0035,
+   "PYCARD|Fibroblast": 0.0226,
+   "CASP1|Fibroblast": 0.0327,
+   "IL1B|Fibroblast": 0.0101,
+   "NLRP3|Macrophage": 0.2449,
+   "PYCARD|Macrophage": 0.0,
+   "CASP1|Macrophage": 0.1775,
+   "IL1B|Macrophage": 0.0,
+   "NLRP3|Endothelial": 0.0868,
+   "PYCARD|Endothelial": 0.0,
+   "CASP1|Endothelial": 0.0666,
+   "IL1B|Endothelial": 0.0,
+   "xs|NLRP3": -1.35,
+   "xs|PYCARD": 2.564,
+   "xs|CASP1": -1.195,
+   "xs|IL1B": 2.244,
+   "xs|GSDMD": 0.507,
+   "xs|IL18": 0.227,
+   "xs|CD163": 0.027,
+   "xs|F13A1": 0.046,
+   "xs|MRC1": -0.027,
+   "xs|PTPRC": 0.481,
+   "xs|TYROBP": -0.188,
+   "xs|FCER1G": -0.953
+  },
+  {
+   "donor": "P1570_1n",
+   "grp": "AF",
+   "NLRP3|Cardiomyocyte": 0.0465,
+   "PYCARD|Cardiomyocyte": 0.0054,
+   "CASP1|Cardiomyocyte": 0.0429,
+   "IL1B|Cardiomyocyte": 0.0,
+   "NLRP3|Fibroblast": 0.0582,
+   "PYCARD|Fibroblast": 0.0102,
+   "CASP1|Fibroblast": 0.008,
+   "IL1B|Fibroblast": 0.0,
+   "NLRP3|Macrophage": 0.2506,
+   "PYCARD|Macrophage": 0.0145,
+   "CASP1|Macrophage": 0.0191,
+   "IL1B|Macrophage": 0.0206,
+   "NLRP3|Endothelial": 0.0,
+   "PYCARD|Endothelial": 0.0,
+   "CASP1|Endothelial": 0.0289,
+   "IL1B|Endothelial": 0.0,
+   "xs|NLRP3": -0.237,
+   "xs|PYCARD": 0.143,
+   "xs|CASP1": 0.876,
+   "xs|IL1B": -0.805,
+   "xs|GSDMD": -0.199,
+   "xs|IL18": 0.004,
+   "xs|CD163": -0.061,
+   "xs|F13A1": 0.029,
+   "xs|MRC1": -0.029,
+   "xs|PTPRC": 0.266,
+   "xs|TYROBP": 0.059,
+   "xs|FCER1G": -0.101
+  },
+  {
+   "donor": "P1582_1n",
+   "grp": "AF",
+   "NLRP3|Cardiomyocyte": 0.1077,
+   "PYCARD|Cardiomyocyte": 0.0,
+   "CASP1|Cardiomyocyte": 0.0,
+   "IL1B|Cardiomyocyte": 0.0202,
+   "NLRP3|Fibroblast": 0.0547,
+   "PYCARD|Fibroblast": 0.0107,
+   "CASP1|Fibroblast": 0.0309,
+   "IL1B|Fibroblast": 0.0049,
+   "NLRP3|Macrophage": 0.4579,
+   "PYCARD|Macrophage": 0.0464,
+   "CASP1|Macrophage": 0.0994,
+   "IL1B|Macrophage": 0.1205,
+   "NLRP3|Endothelial": 0.0589,
+   "PYCARD|Endothelial": 0.0,
+   "CASP1|Endothelial": 0.0557,
+   "IL1B|Endothelial": 0.0,
+   "xs|NLRP3": 0.013,
+   "xs|PYCARD": -0.967,
+   "xs|CASP1": -1.305,
+   "xs|IL1B": -0.061,
+   "xs|GSDMD": 0.394,
+   "xs|IL18": 0.336,
+   "xs|CD163": -0.109,
+   "xs|F13A1": 0.145,
+   "xs|MRC1": 0.099,
+   "xs|PTPRC": 0.081,
+   "xs|TYROBP": -0.081,
+   "xs|FCER1G": -0.238
+  },
+  {
+   "donor": "P1588_1n",
+   "grp": "No AF",
+   "NLRP3|Cardiomyocyte": 0.0099,
+   "PYCARD|Cardiomyocyte": 0.0,
+   "CASP1|Cardiomyocyte": 0.0075,
+   "IL1B|Cardiomyocyte": 0.0,
+   "NLRP3|Fibroblast": 0.0152,
+   "PYCARD|Fibroblast": 0.0043,
+   "CASP1|Fibroblast": 0.0157,
+   "IL1B|Fibroblast": 0.0,
+   "NLRP3|Macrophage": 0.2306,
+   "PYCARD|Macrophage": 0.019,
+   "CASP1|Macrophage": 0.0995,
+   "IL1B|Macrophage": 0.0,
+   "NLRP3|Endothelial": 0.0172,
+   "PYCARD|Endothelial": 0.0047,
+   "CASP1|Endothelial": 0.0692,
+   "IL1B|Endothelial": 0.0,
+   "xs|NLRP3": -0.21,
+   "xs|PYCARD": -0.141,
+   "xs|CASP1": 0.072,
+   "xs|IL1B": 1.164,
+   "xs|GSDMD": 0.373,
+   "xs|IL18": 0.451,
+   "xs|CD163": 0.028,
+   "xs|F13A1": 0.182,
+   "xs|MRC1": 0.023,
+   "xs|PTPRC": -0.051,
+   "xs|TYROBP": -0.38,
+   "xs|FCER1G": -0.023
+  },
+  {
+   "donor": "P1591_1n",
+   "grp": "No AF",
+   "NLRP3|Cardiomyocyte": 0.0279,
+   "PYCARD|Cardiomyocyte": 0.0015,
+   "CASP1|Cardiomyocyte": 0.0072,
+   "IL1B|Cardiomyocyte": 0.0,
+   "NLRP3|Fibroblast": 0.0201,
+   "PYCARD|Fibroblast": 0.0,
+   "CASP1|Fibroblast": 0.0523,
+   "IL1B|Fibroblast": 0.0,
+   "NLRP3|Macrophage": 0.267,
+   "PYCARD|Macrophage": 0.0322,
+   "CASP1|Macrophage": 0.0626,
+   "IL1B|Macrophage": 0.0,
+   "NLRP3|Endothelial": 0.0317,
+   "PYCARD|Endothelial": 0.0302,
+   "CASP1|Endothelial": 0.0261,
+   "IL1B|Endothelial": 0.0,
+   "xs|NLRP3": -0.076,
+   "xs|PYCARD": -0.186,
+   "xs|CASP1": 0.042,
+   "xs|IL1B": 0.945,
+   "xs|GSDMD": 0.307,
+   "xs|IL18": 0.088,
+   "xs|CD163": -0.035,
+   "xs|F13A1": 0.082,
+   "xs|MRC1": 0.041,
+   "xs|PTPRC": -0.061,
+   "xs|TYROBP": -0.006,
+   "xs|FCER1G": 0.006
+  },
+  {
+   "donor": "P1593_1n",
+   "grp": "No AF",
+   "NLRP3|Cardiomyocyte": 0.0907,
+   "PYCARD|Cardiomyocyte": 0.0,
+   "CASP1|Cardiomyocyte": 0.0111,
+   "IL1B|Cardiomyocyte": 0.0598,
+   "NLRP3|Fibroblast": 0.1646,
+   "PYCARD|Fibroblast": 0.0133,
+   "CASP1|Fibroblast": 0.0243,
+   "IL1B|Fibroblast": 0.039,
+   "NLRP3|Macrophage": 0.3964,
+   "PYCARD|Macrophage": 0.0916,
+   "CASP1|Macrophage": 0.0764,
+   "IL1B|Macrophage": 0.2223,
+   "NLRP3|Endothelial": 0.1307,
+   "PYCARD|Endothelial": 0.0279,
+   "CASP1|Endothelial": 0.0684,
+   "IL1B|Endothelial": 0.0294,
+   "xs|NLRP3": 0.026,
+   "xs|PYCARD": -1.254,
+   "xs|CASP1": -0.087,
+   "xs|IL1B": 0.132,
+   "xs|GSDMD": 0.698,
+   "xs|IL18": 0.215,
+   "xs|CD163": -0.022,
+   "xs|F13A1": 0.007,
+   "xs|MRC1": 0.034,
+   "xs|PTPRC": -0.007,
+   "xs|TYROBP": 0.007,
+   "xs|FCER1G": -0.094
+  },
+  {
+   "donor": "P1603_1n",
+   "grp": "No AF",
+   "NLRP3|Cardiomyocyte": 0.0471,
+   "PYCARD|Cardiomyocyte": 0.0,
+   "CASP1|Cardiomyocyte": 0.0067,
+   "IL1B|Cardiomyocyte": 0.0,
+   "NLRP3|Fibroblast": 0.0443,
+   "PYCARD|Fibroblast": 0.01,
+   "CASP1|Fibroblast": 0.0157,
+   "IL1B|Fibroblast": 0.0123,
+   "NLRP3|Macrophage": 0.7155,
+   "PYCARD|Macrophage": 0.0288,
+   "CASP1|Macrophage": 0.1011,
+   "IL1B|Macrophage": 0.2332,
+   "NLRP3|Endothelial": 0.0779,
+   "PYCARD|Endothelial": 0.0115,
+   "CASP1|Endothelial": 0.045,
+   "IL1B|Endothelial": 0.0,
+   "xs|NLRP3": -0.231,
+   "xs|PYCARD": -0.384,
+   "xs|CASP1": -0.048,
+   "xs|IL1B": -1.324,
+   "xs|GSDMD": 0.58,
+   "xs|IL18": 0.364,
+   "xs|CD163": -0.108,
+   "xs|F13A1": 0.16,
+   "xs|MRC1": 0.108,
+   "xs|PTPRC": 0.241,
+   "xs|TYROBP": -0.393,
+   "xs|FCER1G": -0.229
+  },
+  {
+   "donor": "P1610_1n",
+   "grp": "No AF",
+   "NLRP3|Cardiomyocyte": 0.0281,
+   "PYCARD|Cardiomyocyte": 0.0,
+   "CASP1|Cardiomyocyte": 0.0034,
+   "IL1B|Cardiomyocyte": 0.0,
+   "NLRP3|Fibroblast": 0.0128,
+   "PYCARD|Fibroblast": 0.0424,
+   "CASP1|Fibroblast": 0.0225,
+   "IL1B|Fibroblast": 0.0,
+   "NLRP3|Macrophage": 0.2869,
+   "PYCARD|Macrophage": 0.0766,
+   "CASP1|Macrophage": 0.0716,
+   "IL1B|Macrophage": 0.0066,
+   "NLRP3|Endothelial": 0.0271,
+   "PYCARD|Endothelial": 0.0079,
+   "CASP1|Endothelial": 0.0465,
+   "IL1B|Endothelial": 0.0,
+   "xs|NLRP3": 0.021,
+   "xs|PYCARD": -0.833,
+   "xs|CASP1": -0.158,
+   "xs|IL1B": 0.19,
+   "xs|GSDMD": 0.643,
+   "xs|IL18": 0.099,
+   "xs|CD163": -0.035,
+   "xs|F13A1": 0.151,
+   "xs|MRC1": 0.035,
+   "xs|PTPRC": -0.3,
+   "xs|TYROBP": 0.037,
+   "xs|FCER1G": -0.181
+  },
+  {
+   "donor": "P1623_1n",
+   "grp": "No AF",
+   "NLRP3|Cardiomyocyte": 0.0758,
+   "PYCARD|Cardiomyocyte": 0.0177,
+   "CASP1|Cardiomyocyte": 0.0126,
+   "IL1B|Cardiomyocyte": 0.0277,
+   "NLRP3|Fibroblast": 0.0443,
+   "PYCARD|Fibroblast": 0.0046,
+   "CASP1|Fibroblast": 0.0482,
+   "IL1B|Fibroblast": 0.009,
+   "NLRP3|Macrophage": 0.3879,
+   "PYCARD|Macrophage": 0.0316,
+   "CASP1|Macrophage": 0.1199,
+   "IL1B|Macrophage": 0.0805,
+   "NLRP3|Endothelial": 0.1066,
+   "PYCARD|Endothelial": 0.0,
+   "CASP1|Endothelial": 0.0528,
+   "IL1B|Endothelial": 0.0156,
+   "xs|NLRP3": 0.103,
+   "xs|PYCARD": 0.633,
+   "xs|CASP1": -0.094,
+   "xs|IL1B": 0.413,
+   "xs|GSDMD": 0.167,
+   "xs|IL18": 0.461,
+   "xs|CD163": -0.082,
+   "xs|F13A1": 0.008,
+   "xs|MRC1": -0.105,
+   "xs|PTPRC": 0.041,
+   "xs|TYROBP": -0.008,
+   "xs|FCER1G": 0.014
+  },
+  {
+   "donor": "P1626_1n",
+   "grp": "AF",
+   "NLRP3|Cardiomyocyte": 0.0117,
+   "PYCARD|Cardiomyocyte": 0.0079,
+   "CASP1|Cardiomyocyte": 0.0075,
+   "IL1B|Cardiomyocyte": 0.0075,
+   "NLRP3|Fibroblast": 0.0289,
+   "PYCARD|Fibroblast": 0.0,
+   "CASP1|Fibroblast": 0.0126,
+   "IL1B|Fibroblast": 0.0,
+   "NLRP3|Macrophage": 0.2075,
+   "PYCARD|Macrophage": 0.0224,
+   "CASP1|Macrophage": 0.0853,
+   "IL1B|Macrophage": 0.0181,
+   "NLRP3|Endothelial": 0.0656,
+   "PYCARD|Endothelial": 0.0,
+   "CASP1|Endothelial": 0.0388,
+   "IL1B|Endothelial": 0.0175,
+   "xs|NLRP3": -0.268,
+   "xs|PYCARD": 0.567,
+   "xs|CASP1": -0.036,
+   "xs|IL1B": 0.636,
+   "xs|GSDMD": 0.136,
+   "xs|IL18": 0.359,
+   "xs|CD163": 0.009,
+   "xs|F13A1": 0.194,
+   "xs|MRC1": 0.121,
+   "xs|PTPRC": -0.009,
+   "xs|TYROBP": -0.309,
+   "xs|FCER1G": -0.233
+  },
+  {
+   "donor": "P1696_1n",
+   "grp": "AF",
+   "NLRP3|Cardiomyocyte": 0.0233,
+   "PYCARD|Cardiomyocyte": 0.0,
+   "CASP1|Cardiomyocyte": 0.0,
+   "IL1B|Cardiomyocyte": 0.0,
+   "NLRP3|Fibroblast": 0.0583,
+   "PYCARD|Fibroblast": 0.0129,
+   "CASP1|Fibroblast": 0.0262,
+   "IL1B|Fibroblast": 0.0021,
+   "NLRP3|Macrophage": 0.3146,
+   "PYCARD|Macrophage": 0.0622,
+   "CASP1|Macrophage": 0.04,
+   "IL1B|Macrophage": 0.0323,
+   "NLRP3|Endothelial": 0.0503,
+   "PYCARD|Endothelial": 0.0,
+   "CASP1|Endothelial": 0.0503,
+   "IL1B|Endothelial": 0.0,
+   "xs|NLRP3": -0.358,
+   "xs|PYCARD": -0.994,
+   "xs|CASP1": -0.801,
+   "xs|IL1B": -0.709,
+   "xs|GSDMD": 0.401,
+   "xs|IL18": 0.121,
+   "xs|CD163": -0.13,
+   "xs|F13A1": 0.111,
+   "xs|MRC1": -0.031,
+   "xs|PTPRC": 0.031,
+   "xs|TYROBP": 0.208,
+   "xs|FCER1G": -0.19
+  },
+  {
+   "donor": "P1698_3n",
+   "grp": "AF",
+   "NLRP3|Cardiomyocyte": 0.0065,
+   "PYCARD|Cardiomyocyte": 0.0506,
+   "CASP1|Cardiomyocyte": 0.0196,
+   "IL1B|Cardiomyocyte": 0.0101,
+   "NLRP3|Fibroblast": 0.013,
+   "PYCARD|Fibroblast": 0.031,
+   "CASP1|Fibroblast": 0.0327,
+   "IL1B|Fibroblast": 0.0174,
+   "NLRP3|Macrophage": 0.4209,
+   "PYCARD|Macrophage": 0.1392,
+   "CASP1|Macrophage": 0.1147,
+   "IL1B|Macrophage": 0.2351,
+   "NLRP3|Endothelial": 0.0191,
+   "PYCARD|Endothelial": 0.0172,
+   "CASP1|Endothelial": 0.0413,
+   "IL1B|Endothelial": 0.0448,
+   "xs|NLRP3": -0.734,
+   "xs|PYCARD": 0.653,
+   "xs|CASP1": 0.336,
+   "xs|IL1B": -0.269,
+   "xs|GSDMD": 0.773,
+   "xs|IL18": 0.23,
+   "xs|CD163": 0.033,
+   "xs|F13A1": 0.151,
+   "xs|MRC1": 0.036,
+   "xs|PTPRC": -0.178,
+   "xs|TYROBP": -0.033,
+   "xs|FCER1G": -0.157
+  },
+  {
+   "donor": "P1741_1n",
+   "grp": "AF",
+   "NLRP3|Cardiomyocyte": 0.0301,
+   "PYCARD|Cardiomyocyte": 0.0059,
+   "CASP1|Cardiomyocyte": 0.0,
+   "IL1B|Cardiomyocyte": 0.0,
+   "NLRP3|Fibroblast": 0.0047,
+   "PYCARD|Fibroblast": 0.0,
+   "CASP1|Fibroblast": 0.0105,
+   "IL1B|Fibroblast": 0.0,
+   "NLRP3|Macrophage": 0.3105,
+   "PYCARD|Macrophage": 0.044,
+   "CASP1|Macrophage": 0.0895,
+   "IL1B|Macrophage": 0.0101,
+   "NLRP3|Endothelial": 0.0488,
+   "PYCARD|Endothelial": 0.0109,
+   "CASP1|Endothelial": 0.0586,
+   "IL1B|Endothelial": 0.0043,
+   "xs|NLRP3": 0.129,
+   "xs|PYCARD": 0.366,
+   "xs|CASP1": -0.784,
+   "xs|IL1B": 0.146,
+   "xs|GSDMD": 0.594,
+   "xs|IL18": 0.452,
+   "xs|CD163": 0.046,
+   "xs|F13A1": 0.18,
+   "xs|MRC1": 0.052,
+   "xs|PTPRC": -0.046,
+   "xs|TYROBP": -0.582,
+   "xs|FCER1G": -0.254
+  },
+  {
+   "donor": "P1758_1n",
+   "grp": "AF",
+   "NLRP3|Cardiomyocyte": 0.016,
+   "PYCARD|Cardiomyocyte": 0.0043,
+   "CASP1|Cardiomyocyte": 0.0185,
+   "IL1B|Cardiomyocyte": 0.0,
+   "NLRP3|Fibroblast": 0.0168,
+   "PYCARD|Fibroblast": 0.0164,
+   "CASP1|Fibroblast": 0.0101,
+   "IL1B|Fibroblast": 0.0031,
+   "NLRP3|Macrophage": 0.455,
+   "PYCARD|Macrophage": 0.0588,
+   "CASP1|Macrophage": 0.0604,
+   "IL1B|Macrophage": 0.0207,
+   "NLRP3|Endothelial": 0.0,
+   "PYCARD|Endothelial": 0.0417,
+   "CASP1|Endothelial": 0.02,
+   "IL1B|Endothelial": 0.0,
+   "xs|NLRP3": -0.254,
+   "xs|PYCARD": 0.21,
+   "xs|CASP1": 0.767,
+   "xs|IL1B": -0.067,
+   "xs|GSDMD": -0.004,
+   "xs|IL18": 0.812,
+   "xs|CD163": -0.03,
+   "xs|F13A1": 0.172,
+   "xs|MRC1": 0.03,
+   "xs|PTPRC": -0.03,
+   "xs|TYROBP": 0.101,
+   "xs|FCER1G": -0.058
+  },
+  {
+   "donor": "P1762_1n",
+   "grp": "AF",
+   "NLRP3|Cardiomyocyte": 0.1566,
+   "PYCARD|Cardiomyocyte": 0.0,
+   "CASP1|Cardiomyocyte": 0.009,
+   "IL1B|Cardiomyocyte": 0.1168,
+   "NLRP3|Fibroblast": 0.223,
+   "PYCARD|Fibroblast": 0.0277,
+   "CASP1|Fibroblast": 0.0112,
+   "IL1B|Fibroblast": 0.1703,
+   "NLRP3|Macrophage": 0.903,
+   "PYCARD|Macrophage": 0.0718,
+   "CASP1|Macrophage": 0.1023,
+   "IL1B|Macrophage": 0.6663,
+   "NLRP3|Endothelial": 0.2335,
+   "PYCARD|Endothelial": 0.0048,
+   "CASP1|Endothelial": 0.1131,
+   "IL1B|Endothelial": 0.2223,
+   "xs|NLRP3": -0.15,
+   "xs|PYCARD": -1.093,
+   "xs|CASP1": -0.251,
+   "xs|IL1B": -0.095,
+   "xs|GSDMD": 0.418,
+   "xs|IL18": 0.071,
+   "xs|CD163": -0.118,
+   "xs|F13A1": 0.043,
+   "xs|MRC1": 0.056,
+   "xs|PTPRC": 0.145,
+   "xs|TYROBP": -0.173,
+   "xs|FCER1G": -0.043
+  },
+  {
+   "donor": "P1789_1n",
+   "grp": "AF",
+   "NLRP3|Cardiomyocyte": 0.0295,
+   "PYCARD|Cardiomyocyte": 0.014,
+   "CASP1|Cardiomyocyte": 0.007,
+   "IL1B|Cardiomyocyte": 0.0083,
+   "NLRP3|Fibroblast": 0.0261,
+   "PYCARD|Fibroblast": 0.0295,
+   "CASP1|Fibroblast": 0.0249,
+   "IL1B|Fibroblast": 0.0072,
+   "NLRP3|Macrophage": 0.3121,
+   "PYCARD|Macrophage": 0.0558,
+   "CASP1|Macrophage": 0.0561,
+   "IL1B|Macrophage": 0.1214,
+   "NLRP3|Endothelial": 0.0329,
+   "PYCARD|Endothelial": 0.0145,
+   "CASP1|Endothelial": 0.0284,
+   "IL1B|Endothelial": 0.0166,
+   "xs|NLRP3": -0.168,
+   "xs|PYCARD": 0.319,
+   "xs|CASP1": 0.044,
+   "xs|IL1B": -0.238,
+   "xs|GSDMD": 0.189,
+   "xs|IL18": 0.594,
+   "xs|CD163": -0.061,
+   "xs|F13A1": 0.079,
+   "xs|MRC1": -0.0,
+   "xs|PTPRC": -0.068,
+   "xs|TYROBP": 0.024,
+   "xs|FCER1G": 0.0
+  }
+ ]
+}
