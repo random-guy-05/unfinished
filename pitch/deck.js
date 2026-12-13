@@ -1,338 +1,92 @@
-// Run from pitch/ with npm install && node deck.js
-const pptxgen = require("pptxgenjs"),
-  PDF = require("pdfkit"),
-  fs = require("fs");
-const pres = new pptxgen(),
-  pdf = new PDF({ size: [960, 540], autoFirstPage: false, margin: 0 });
-pres.layout = "LAYOUT_WIDE";
-pres.title = "Unfinished";
-pdf.pipe(fs.createWriteStream("Unfinished_pitch.pdf"));
-const ink = "10283F",
-  paper = "FFFFFF",
-  red = "B43320",
-  accent = "FFAA96";
-let slide, fg, hi;
-function page(note, source, dark = false) {
-  slide = pres.addSlide();
-  fg = dark ? paper : ink;
-  hi = dark ? accent : red;
-  const bg = dark ? ink : paper;
-  slide.background = { color: bg };
-  pdf
-    .addPage()
-    .rect(0, 0, 960, 540)
-    .fill("#" + bg);
-  slide.addNotes(note + "\n\nSources\n" + source);
+const Pptx=require("pptxgenjs"), deck=new Pptx()
+const D=require("../site/data.json"),A=D.af
+const ink="182638",rust="A03722",muted="475665",white="FFFFFF",pale="F7F3ED"
+const repo="https://github.com/random-guy-05/unfinished",site="https://random-guy-05.github.io/unfinished/",grant=D.chosen.reporter
+const studies=["ellinor","carebank","periheart"],names=["Ellinor","CAREBANK","PERIHEART"]
+deck.layout="LAYOUT_WIDE"; deck.title="Unfinished"; deck.author="Unfinished"
+let slide,n=0,fg
+function page(label,cue,sources,bg=white){
+ slide=deck.addSlide();n++;slide.background={color:bg};fg=bg===ink?white:ink
+ slide.addNotes(cue+"\n\nSources\n"+sources.join("\n"))
+ if(label){
+ text(label.toUpperCase(),46,31,690,12,"bold",bg===ink?"FCB59E":rust)
+ text("Unfinished     /     0"+n,766,30,165,13,"italic",fg)
+ }
 }
-function t(str, x, y, w, size, style = "", color = fg, url) {
-  const face = "Arial",
-    bold = style === "b" || style === "title";
-  pdf
-    .font(
-      face === "Arial"
-        ? bold
-          ? "Helvetica-Bold"
-          : "Helvetica"
-        : "Times-Roman",
-    )
-    .fontSize(size)
-    .fillColor("#" + color);
-  const lines = [];
-  for (const paragraph of str.split("\n")) {
-    let line = "";
-    for (const word of paragraph.split(" ")) {
-      if (line && pdf.widthOfString(line + " " + word) > w * 0.97) {
-        lines.push(line);
-        line = "";
-      }
-      line += (line ? " " : "") + word;
-    }
-    lines.push(line);
-  }
-  lines.forEach((line, i) => {
-    const top = y + i * size * 1.23;
-    if (top + size > 540 || pdf.widthOfString(line) > w) throw Error(line);
-    pdf.text(line, x, top, { lineBreak: false, link: url });
-    slide.addText(line, {
-      x: x / 72,
-      y: (top - size * 0.1) / 72,
-      w: w / 72,
-      h: (size * 1.3) / 72,
-      fontSize: size,
-      fontFace: face,
-      margin: 0,
-      wrap: false,
-      valign: "top",
-      bold,
-      color,
-      objectName: style === "title" ? "Title" : line.slice(0, 30),
-      ...(url ? { hyperlink: { url } } : {}),
-    });
-  });
+function text(str,x,y,w,size,kind="body",color=fg,url){
+ const serif=["title","italic","serif"].includes(kind)
+ slide.addText(str,{objectName:kind==="title"?"Title":str.slice(0,45),x:x/72,y:y/72,w:w/72,h:size*1.25/72,fontFace:serif?"Times New Roman":"Arial",fontSize:size,italic:kind==="italic",bold:kind==="bold",color,margin:0,paraSpaceAfter:0,paraSpaceBefore:0,wrap:true,valign:"top",...(url?{hyperlink:{url}}:{})})
 }
-function art(file, x, y, w, h) {
-  const path = "assets/" + file;
-  slide.addImage({ path, x: x / 72, y: y / 72, w: w / 72, h: h / 72 });
-  pdf.image(path, x, y, { width: w, height: h });
+function art(path,x,y,w,h,altText){
+ slide.addImage({path,x:x/72,y:y/72,w:w/72,h:h/72,altText})
 }
-function foot(str) {
-  t(str, 52, 498, 872, 11, "", fg);
+function foot(s){text(s,46,500,878,11,"body",muted)}
+function title(s){text(s,44,69,883,40,"title")}
+function table(rows,widths,x,y,height){
+ const cells=rows.map((row,i)=>row.map((str,j)=>({text:str,options:{align:j?"right":"left",color:i&&j===1?rust:ink,bold:!i||j===1,fill:i%2?pale:white}})))
+ slide.addTable(cells,{x:x/72,y:y/72,w:widths.reduce((a,b)=>a+b)/72,colW:widths.map(w=>w/72),rowH:height/72,fontFace:"Arial",fontSize:17,margin:[0,.12,0,.12],border:{type:"none"},autoPage:false,valign:"middle"})
 }
-function title(str) {
-  t(str, 52, 46, 875, 35, "title");
-}
-function data(rows, widths, x, y, height) {
-  slide.addTable(
-    rows.map((row, i) =>
-      row.map((text, j) => ({
-        text,
-        options: {
-          align: j ? "right" : "left",
-          bold: !i || j === 1,
-          color: i && j === 1 ? red : ink,
-        },
-      })),
-    ),
-    {
-      x: x / 72,
-      y: y / 72,
-      w: widths.reduce((a, b) => a + b) / 72,
-      colW: widths.map((w) => w / 72),
-      rowH: height / 72,
-      fontFace: "Arial",
-      fontSize: 18,
-      margin: 0,
-      fill: paper,
-      border: { type: "none" },
-      autoPage: false,
-      valign: "middle",
-    },
-  );
-  rows.forEach((row, i) => {
-    let a = x;
-    row.forEach((v, j) => {
-      pdf
-        .font(!i || j === 1 ? "Helvetica-Bold" : "Helvetica")
-        .fontSize(18)
-        .fillColor("#" + (i && j === 1 ? red : ink))
-        .text(v, a, y + i * height + height / 2 - 9, {
-          width: widths[j],
-          align: j ? "right" : "left",
-        });
-      a += widths[j];
-    });
-  });
-}
-const grant = "https://reporter.nih.gov/project-details/10843764",
-  repo = "https://github.com/random-guy-05/unfinished",
-  site = "https://random-guy-05.github.io/unfinished/";
-page(
-  "What can we still learn from a heart research award after its funding status changes?",
-  grant + "\nGSE331446, section 9A",
-);
-t("BLIND SPOT 2026     /     AFTER THE HEADLINES", 52, 49, 460, 13, "b", hi);
-t("Unfinished", 48, 168, 459, 76, "title");
-t(
-  "Revisiting an NIH fellowship on inflammation and atrial fibrillation",
-  52,
-  285,
-  402,
-  25,
-);
-art("map0.png", 496, 55, 422, 410);
-foot(
-  "Human right atrium, section 9A. Red marks stronger macrophage signal. Dark dots mark NLRP3 RNA.",
-);
-page(
-  "Our archive distinguishes the screening count from the subset with written notes. A disruption record cannot establish that a lab stopped work.",
-  "Grant Witness NIH, data/analysis/cardio_funnel.json and site/data.json",
-);
-title("Which questions could we revisit?");
-t("43", 48, 142, 330, 152, "title", hi);
-t("heart awards still listed as disrupted in our analysis", 52, 324, 330, 24);
-t(
-  "We screened 5,590 NIH grants that faced funding disruptions. Of those, 383 involved heart research.",
-  425,
-  157,
-  470,
-  24,
-);
-t(
-  "We published feasibility notes on 15 awards. Two had questions we could investigate with public data, including a UC Davis fellowship.",
-  425,
-  303,
-  475,
-  22,
-);
-foot(
-  "Grant Witness and Unfinished grant screen, December 2026. The index includes a selected subset of awards.",
-);
-page(
-  "The planned end predates the recorded termination. We cannot infer which experiments the team completed.",
-  grant,
-  true,
-);
-t("UC DAVIS     /     F31HL168956", 52, 52, 700, 15, "b", hi);
-t(
-  "Can strain on the atrium trigger an irregular heartbeat?",
-  50,
-  119,
-  855,
-  48,
-  "title",
-);
-t(
-  "The fellowship proposed testing whether strain activates an inflammation sensor called NLRP3 in engineered heart tissue.",
-  52,
-  294,
-  800,
-  24,
-);
-t(
-  "The model included heart muscle cells and fibroblasts.",
-  52,
-  404,
-  844,
-  24,
-  "b",
-  hi,
-);
-foot(
-  "NIH RePORTER and Grant Witness. Planned end July 31, 2025. Recorded termination August 28, 2025.",
-);
-page(
-  "The three studies below cover 135 donors. Hulsmans measured whole cells in another 12 people and had no comparable muscle group.",
-  repo + "/blob/main/site/data.json",
-);
-title("Most NLRP3 RNA came from macrophages");
-t(
-  "We analyzed 835,551 cells and nuclei from 147 people. Three studies let us compare immune cells with heart muscle directly.",
-  52,
-  120,
-  850,
-  21,
-);
-data(
-  [
-    ["Study", "Macrophages", "Heart muscle", "Other cells"],
-    ["Ellinor", "62.3%", "6.3%", "31.4%"],
-    ["CAREBANK", "78.1%", "3.6%", "18.3%"],
-    ["PERIHEART", "65.5%", "8.1%", "26.4%"],
-  ],
-  [215, 206, 212, 182],
-  52,
-  204,
-  50,
-);
-t("The proposed tissue model left out macrophages.", 52, 433, 855, 23, "b", hi);
-foot(
-  "Share of NLRP3 transcripts in each single-nucleus study. The fourth study, Hulsmans, measured whole cells.",
-);
-page(
-  "A ratio near one is compatible with contamination. This test cannot exclude low expression in particular cells.",
-  repo + "/tree/main/data/analysis",
-);
-title("Could stray RNA explain the muscle signal?");
-t(
-  "We estimated how much immune RNA mixed into each donor’s heart muscle sample using six immune markers.",
-  52,
-  120,
-  852,
-  21,
-);
-data(
-  [
-    ["Study", "NLRP3", "GSDMD"],
-    ["Ellinor", "0.7×", "2.5×"],
-    ["CAREBANK", "0.9×", "37.6×"],
-    ["PERIHEART", "0.9×", "27.7×"],
-  ],
-  [175, 115, 130],
-  52,
-  214,
-  52,
-);
-t("1×", 536, 213, 310, 60, "title", hi);
-t(
-  "matches estimated background. NLRP3 stayed below that level at the median. The comparison gene GSDMD cleared it in every study.",
-  538,
-  297,
-  356,
-  20,
-);
-foot(
-  "Median donor ratios in heart muscle nuclei. Ellinor, CAREBANK and PERIHEART single-nucleus data.",
-);
-page(
-  "We limited this comparison to the left atrial cohort. We cannot infer equivalence or rule out a role at onset.",
-  repo + "/blob/main/data/analysis/af_ellinor.json",
-);
-title("Did expression differ with atrial fibrillation?");
-t("0 of 32", 48, 161, 420, 102, "title", hi);
-t(
-  "comparisons reached statistical significance after correction.",
-  52,
-  300,
-  378,
-  23,
-);
-t(
-  "We compared 18 people with atrial fibrillation and 16 without it across eight genes and four cell types.",
-  493,
-  164,
-  407,
-  23,
-);
-t(
-  "This small study could miss a difference, especially early in the disease.",
-  493,
-  334,
-  407,
-  21,
-);
-foot(
-  "Ellinor left atrial cohort, GSE255612. The smallest Benjamini–Hochberg adjusted p-value was 0.65.",
-);
-page(
-  "The association was positive in all eight sections with sufficient signal. The spots contain multiple cells and neighboring spots are correlated.",
-  repo + "/blob/main/data/analysis/spatial_nlrp3.json",
-);
-title("The tissue maps tell a similar story");
-art("map1.png", 45, 130, 424, 330);
-t("8 of 14 sections", 505, 138, 405, 39, "title", hi);
-t(
-  "had enough NLRP3 to analyze. In all eight, areas with more macrophage markers also had more NLRP3 RNA.",
-  507,
-  211,
-  386,
-  21,
-);
-t(
-  "Several cells share each spot, so a map cannot identify the source cell on its own.",
-  507,
-  357,
-  386,
-  19,
-);
-foot(
-  "Healthy right atrium, Heart Cell Atlas HCAHeartST10238251. Red indicates macrophage signal. Dark dots mark NLRP3.",
-);
-page(
-  "Our result raises a question about model design. The atlases lack blood pressure measurements and RNA does not establish protein activation.",
-  grant + "\n" + repo,
-  true,
-);
-t("PROPOSED FOLLOW-UP", 52, 52, 790, 15, "b", hi);
-t("What changes when we add macrophages?", 50, 110, 805, 51, "title");
-t(
-  "Compare tissue models with and without macrophages under the same load. Stain human atrial tissue to see which cells carry NLRP3 protein.",
-  52,
-  283,
-  835,
-  24,
-);
-t("The RNA data leave the pressure mechanism open.", 52, 410, 850, 22, "b", hi);
-t("Explore the study and grant index", 52, 492, 480, 16, "b", fg, site);
-t("View code and results on GitHub", 570, 492, 350, 16, "b", fg, repo);
-pdf.end();
-pres.writeFile({ fileName: "Unfinished_pitch.pptx" });
+page("", "A funding record took us to a question about the cells in a proposed heart model.",[grant,"Henry Gray, Anatomy of the Human Body, 1918, plate 496. https://commons.wikimedia.org/wiki/File:Gray496.png"])
+art("../site/heart.png",494,52,437,427,"Left atrium and ventricle, Gray’s Anatomy, 1918")
+text("BLIND SPOT 2026     /     AFTER THE HEADLINES",45,45,446,12,"bold",rust)
+text("Unfinished",40,143,453,89,"title")
+text("A heart study’s",46,270,440,40,"serif")
+text("missing cell",46,314,440,43,"italic",rust)
+text("UC Davis fellowship F31HL168956",46,482,440,14,"body",muted)
+text("Gray’s Anatomy, 1918, fig. 496",675,491,260,12,"italic",muted)
+page("The grant search","The directory separates projects that need new experiments from questions we can revisit using existing records.",[repo+"/blob/main/data/analysis/cardio_funnel.json",repo+"/blob/main/site/data.json",site+"#grants"],pale)
+title("What could public data still tell us?")
+text("We screened 5,590 NIH awards affected by funding disruptions. We published notes on 15 projects, including these three.",46,135,835,21)
+const projects=[["R01HL144928","A smartphone test for heart disease","The team needs a physical sensor to test the device."],["R01MD019298","Travel time to congenital heart care","Public records can estimate driving times to clinics."],["F31HL168956","Inflammation in the atrium","Human tissue data can reveal which cells carry NLRP3 RNA."]]
+projects.forEach(([id,name,desc],i)=>{
+ const y=239+i*79
+ text(id,46,y+4,175,16,"bold",i===2?rust:muted)
+ text(name,233,y,673,24,"serif",i===2?rust:ink)
+ text(desc,234,y+34,673,16,"body",muted)
+})
+foot("Grant Witness and NIH RePORTER, December 2026. A change in funding status alone cannot tell us what work a lab completed.")
+page("UC Davis     /     F31HL168956","Daphne Diloretto proposed testing how pressure overload contributes to atrial fibrillation. Our narrower question is about RNA localization.",[grant,"https://commons.wikimedia.org/wiki/File:Gray493.png"])
+title("Which cells belong in the model?")
+art("assets/atrium.png",38,169,417,303,"Right chambers of the heart, Gray’s Anatomy, figure 493")
+text("The proposed experiment",489,163,425,26,"serif",rust)
+text("Apply strain to tissue made of heart muscle cells and fibroblasts. Does it activate NLRP3, an inflammation sensor linked to atrial fibrillation?",489,212,414,19)
+text("Our question",489,356,420,26,"serif",rust)
+text("Which cells carry NLRP3 RNA in human atria?",489,400,414,21)
+foot("NIH RePORTER, F31HL168956. Planned end July 31, 2025. Recorded termination August 28, 2025. Illustration from Gray’s Anatomy, 1918.")
+page("Single-nucleus RNA     /     135 donors","Across four studies we analyzed 835,551 cells and nuclei from 147 donors. The whole-cell study lacked a comparable heart muscle group. Macrophages are immune cells.",[repo+"/blob/main/site/data.json"])
+title("Macrophages held most of the NLRP3 RNA")
+text("Macrophages are immune cells. They accounted for 62–78% of NLRP3 RNA.",46,133,858,20,"body",muted)
+const series=["Macrophages","Heart muscle","Other cells"].map((name,i)=>({name,labels:names,values:studies.map(c=>{const s=A.share[c];return Math.round([s.Macrophage,s.Cardiomyocyte,100-s.Macrophage-s.Cardiomyocyte][i]*10)/1000})}))
+slide.addChart(deck.ChartType.bar,series,{x:.55,y:2.38,w:12.1,h:3.21,barDir:"bar",barGrouping:"stacked",catAxisOrientation:"maxMin",valAxisMinVal:0,valAxisMaxVal:1,catAxisLabelFontSize:14,catAxisLabelFontFace:"Arial",valAxisHidden:true,showLegend:true,legendPos:"t",legendFontSize:14,chartColors:["B33E24","213C57","617683"],showValue:true,dataLabelPosition:"ctr",dataLabelFormatCode:"0.0%",dataLabelColor:white,dataLabelFormatBold:true,dataLabelFormatFontSize:10,catAxisLineShow:false,showCatName:false,catAxisMajorTickMark:"none",valGridLine:{style:"none"},gapSizePct:48,overlap:100})
+text("The proposed tissue left out macrophages.",46,423,860,29,"italic",rust)
+foot("Ellinor, 34 donors. CAREBANK, 47. PERIHEART, 54. The fourth study measured whole cells and lacked a comparable muscle group.")
+page("Background RNA","Immune RNA can mix into heart muscle samples. We estimated background for each donor with six immune markers. Low expression is still possible.",[repo+"/tree/main/data/analysis"])
+title("Could stray RNA explain the muscle signal?")
+text("We used six immune markers to estimate how much RNA from immune cells entered each donor’s heart muscle sample.",46,137,855,21)
+table([["Study","NLRP3","GSDMD"],...studies.map((c,i)=>[names[i],...["NLRP3","GSDMD"].map(g=>A.amb[c].Cardiomyocyte.tests[g].fold_over_ambient+"×")])],[181,119,122],46,225,53)
+text("1× matches the expected background.",516,236,391,28,"serif",rust)
+text("Median NLRP3 stayed below that mark in all three studies. GSDMD, our comparison gene, exceeded it in all three.",516,328,391,18)
+foot("Median ratio to estimated background in heart muscle nuclei. Values below 1× do not rule out low expression.")
+page("Spatial RNA     /     Right atrium","Eight of fourteen sections had enough NLRP3 to test. Spots mix cells and the two examples come from different studies. Avoid a disease comparison.",[repo+"/blob/main/data/analysis/spatial_nlrp3.json"])
+title("Where did the signals overlap?")
+text("In all eight sections we could test, spots with stronger macrophage markers tended to contain more NLRP3 RNA.",46,131,864,19)
+art("assets/map1.png",68,190,342,266,"Healthy right atrium")
+art("assets/map0.png",565,188,268,260,"Remodeled right atrium")
+text("Healthy atrium",172,461,270,16,"bold")
+text("Remodeled atrium",612,461,290,16,"bold")
+foot("Red indicates macrophage signal. Dark dots mark NLRP3 RNA. Heart Cell Atlas HCAHeartST10238251 and GSE331446 section 9A.")
+page("Atrial fibrillation","The adjusted p-values refer to all 32 comparisons. The study had limited power and the donors had established disease.",[repo+"/blob/main/site/data.json"])
+title("Did RNA levels differ with atrial fibrillation?")
+text("We compared 18 donors with established atrial fibrillation and 16 without it.",46,136,860,20)
+table([["Cell type","With AF","Without AF"],...A.tests.filter(t=>t.gene==="NLRP3").sort((a,b)=>b.af-a.af).map(t=>[t.ct==="Cardiomyocyte"?"Heart muscle":t.ct,t.af.toFixed(3),t.ctrl.toFixed(3)])],[177,100,125],46,193,45)
+text("None of the 32 comparisons reached significance after correction.",496,210,421,28,"serif",rust)
+text("The study could miss smaller differences or changes near the onset of disease.",496,353,408,19)
+foot("Ellinor left atrial cohort. Mean log-transformed NLRP3 expression by group. Eight genes across four cell types. Minimum adjusted p = 0.65.")
+page("The next experiment","The public data lack blood pressure measurements. RNA localization cannot establish whether strain activates the NLRP3 protein.",[grant,site,repo],ink)
+text("What changes when we",44,91,880,62,"serif")
+text("add macrophages?",44,160,880,67,"italic","FFAA90")
+text("Compare the original tissue model with one that includes macrophages under the same load. Measure whether NLRP3 activates in each cell type.",48,289,810,24)
+text("Explore the tissue maps",48,466,300,17,"bold",white,site+"#summary")
+text("Browse the grant directory",353,466,340,17,"bold",white,site+"#grants")
+text("Code and data",735,466,210,17,"bold",white,repo)
+deck.writeFile({fileName:"Unfinished_pitch.pptx"}).then(()=>require("node:child_process").execFileSync("soffice",["--headless","--convert-to","pdf","Unfinished_pitch.pptx"]))

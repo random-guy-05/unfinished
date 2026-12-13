@@ -22,39 +22,21 @@
       <article id="study">
         <div class="layout">
           <div class="paper">
-            <section id="cells">
+            <section id="cover">
               <div class="lead">
-                <div class="eyebrow">
-                  NIH award <a href="#fellowship">F31HL168956</a>
-                </div>
-                <h1>The immune cells missing from a heart study</h1>
-                <p>
-                  A UC Davis team proposed testing how strain triggers
-                  inflammation in the heart. Most of the RNA for the sensor they
-                  planned to study appeared in macrophages, a cell type their
-                  model left out.
-                </p>
-                <time datetime="2026-12-12">December 12, 2026</time>
+                <div class="eyebrow">After the headlines &nbsp; / &nbsp; December 2026</div>
+                <h1>A heart study’s<br><em>missing cell</em></h1>
+                <p>When NIH listed a UC Davis fellowship as terminated, we went back to the proposal. Did its model of heart tissue include the cells most likely to carry the inflammation sensor under study?</p>
+                <a class="read" href="#fellowship">Read the investigation ↓</a>
               </div>
-              <figure class="exhibit">
-                <div class="switch">
-                  <button id="plot" aria-pressed="true">Chart</button
-                  ><button id="tabular" aria-pressed="false">Table</button
-                  ><a id="csv" download="nlrp3-shares.csv">Download CSV ↓</a>
-                </div>
-                <h2>Where we found NLRP3 RNA</h2>
-                <p>Share of transcripts by cell type in each study</p>
-                <div id="bars"></div>
-                <div id="numbers" hidden></div>
-                <figcaption>
-                  135 donors across three single-nucleus studies.
-                  <a href="#sources">Data and methods</a>
-                </figcaption>
+              <figure class="plate">
+                <img src="heart.png" width="500" height="489" alt="Cutaway of the heart showing the left atrium and ventricle">
+                <figcaption><a href="https://commons.wikimedia.org/wiki/File:Gray496.png">Gray’s Anatomy, 1918</a> &nbsp; / &nbsp; Fig. 496</figcaption>
               </figure>
             </section>
             <nav class="contents" aria-label="Article sections">
               <a href="#fellowship">Grant record</a
-              ><a href="#summary">Tissue maps</a
+              ><a href="#cells">RNA by cell type</a><a href="#summary">Tissue maps</a
               ><a href="#background">Background RNA</a
               ><a href="#af">Atrial fibrillation</a
               ><a href="#next">Next experiment</a>
@@ -88,6 +70,22 @@
                 termination on August 28. Those dates alone cannot tell us which
                 experiments the lab completed.
               </aside>
+            </section>
+            <section id="cells"><figure class="exhibit">
+                <div class="switch">
+                  <button id="plot" aria-pressed="true">Chart</button
+                  ><button id="tabular" aria-pressed="false">Table</button
+                  ><a id="csv" download="nlrp3-shares.csv">Download CSV ↓</a>
+                </div>
+                <h2>Where we found NLRP3 RNA</h2>
+                <p>Share of transcripts by cell type in each study</p>
+                <div id="bars"></div>
+                <div id="numbers" hidden></div>
+                <figcaption>
+                  135 donors across three single-nucleus studies.
+                  <a href="#sources">Data and methods</a>
+                </figcaption>
+              </figure><p>Across all three studies, macrophages accounted for 62–78% of NLRP3 RNA. Heart muscle cells accounted for 4–8%. The proposed tissue model included heart muscle cells and fibroblasts, but it left out macrophages.</p>
             </section>
             <section id="summary">
               <h2>Inside the right atrium</h2>

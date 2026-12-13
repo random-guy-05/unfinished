@@ -31,7 +31,7 @@ The proposed model left out macrophages. We suggest comparing models with and wi
 
 ## Built with
 
-Python, Scanpy, AnnData, pandas, statsmodels, SciPy, CELLxGENE Census, NIH RePORTER, Grant Witness, HTML, CSS, JavaScript, PptxGenJS and PDFKit. See [AI disclosures](AI_USAGE.md) for Claude Code and OpenAI Codex.
+Python, Scanpy, AnnData, pandas, statsmodels, SciPy, CELLxGENE Census, NIH RePORTER, Grant Witness, HTML, CSS, JavaScript, PptxGenJS and LibreOffice. See [AI disclosures](AI_USAGE.md) for Claude Code and OpenAI Codex.
 
 ## Submission checklist
 

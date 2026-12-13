@@ -102,7 +102,7 @@ See [AI_USAGE.md](AI_USAGE.md).
 
 ## Pre-existing code declaration
 
-None. All code, results, the page and the deck in this repository were written during the hackathon, on 2026-12-12. The page serves Public Sans locally. To rebuild the PDF and PowerPoint, run `cd pitch && npm install && npm run build`. All data is public and credited above.
+None. All code, results, the page and the deck in this repository were written during the hackathon, on 2026-12-12. The page serves Public Sans locally. Anatomical plates 493 and 496 come from Gray’s Anatomy (1918). To rebuild the PDF and PowerPoint with LibreOffice (soffice on PATH), run `cd pitch && npm install && npm run build`. All data is public and credited above.
 
 ## License
 

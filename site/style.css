@@ -324,41 +324,17 @@ header [aria-current="page"] {
   font: bold 34px Georgia;
   letter-spacing: -1.8px;
 }
-#cells {
-  display: grid;
-  grid-template-columns: 43fr 50fr;
-  align-items: center;
-  gap: 6%;
-  padding: 52px 0;
-}
-.eyebrow,
-time {
-  font-size: 14px;
-  color: #596575;
-}
-.eyebrow a {
-  font-family: monospace;
-  font-size: 15px;
-  font-weight: bold;
-  color: var(--accent);
-}
-h1 {
-  font: normal clamp(48px, 5.5vw, 80px)/1.02 Georgia;
-  letter-spacing: -0.052em;
-  margin: 19px 0 22px;
-  text-wrap: balance;
-}
-.lead p {
-  font-size: 20px;
-  line-height: 1.5;
-  color: #364353;
-}
-.exhibit {
-  margin: 0;
-  min-width: 0;
-  padding-left: 9%;
-  border-left: 1px solid var(--line);
-}
+#cover{display:grid;grid-template-columns:1.15fr 1fr;align-items:center;gap:4%;padding:38px 0 46px}
+.eyebrow{font-size:12px;text-transform:uppercase;letter-spacing:.13em;color:#813125;font-weight:650}
+h1{font:normal clamp(68px,7.7vw,107px)/.98 Georgia,"Times New Roman",serif;letter-spacing:-.061em;margin:27px 0}
+h1 em{color:#a03722;font-weight:400}
+.lead p{font-size:clamp(18px,1.55vw,21px);line-height:1.55;max-width:495px;color:#384350;margin-bottom:30px}
+.read{display:inline-block;font-weight:650;color:inherit;text-underline-offset:7px;text-decoration-color:#af3c23;text-decoration-thickness:2px}
+.plate{margin:0;text-align:center}
+.plate img{width:100%;max-width:490px;height:auto;display:block;margin:auto}
+.plate figcaption{border:0;padding:8px 0 0;font:italic 14px Georgia;color:#535761}
+.plate a{color:inherit;text-decoration:none}
+.exhibit{margin:0 0 22px}
 .switch {
   gap: 20px;
   font-size: 14px;
@@ -467,7 +443,7 @@ h1 {
 .paper section {
   scroll-margin-top: 24px;
 }
-.paper section:not(#cells) {
+.paper section:not(#cover) {
   max-width: 760px;
   margin: 56px auto;
 }
@@ -480,7 +456,7 @@ h1 {
   max-width: 760px;
   margin-inline: auto;
 }
-.paper section:not(#cells) h2,
+.paper section:not(#cover) h2,
 #grants h2 {
   font: normal 39px/1.12 Georgia;
   letter-spacing: -0.03em;
@@ -503,9 +479,8 @@ footer {
   flex-wrap: wrap;
 }
 @media (max-width: 900px) {
-  #cells {
-    display: block;
-    padding: 32px 0;
+  #cover {
+    grid-template-columns:1.05fr 1fr;padding:32px 0;
   }
   .exhibit {
     padding: 0;
@@ -587,3 +562,5 @@ footer {
     display: block;
   }
 }
+@media(max-width:900px){h1{font-size:7.6vw}.eyebrow{font-size:10px}.lead p{font-size:17px}}
+@media(max-width:680px){#cover{display:block}.plate{margin:32px auto 0;width:85%}h1{font-size:14vw;margin:18px 0}.lead p{margin-bottom:20px}.read{font-size:15px}.plate img{max-width:340px}}
