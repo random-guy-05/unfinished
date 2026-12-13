@@ -8,19 +8,27 @@ We revisited an NIH heart fellowship and found a reason to add immune cells to i
 
 Funding records tell us when a grant changed status. They rarely tell us which scientific questions we can still investigate with public data.
 
-## After the headlines
+## Connection to “After the headlines”
 
-After the 2025 NIH funding disruptions, we followed one award back to its research question. The record alone cannot tell us how much work the lab completed, but the proposal gave us a question we could investigate independently.
+“After the headlines” made me wonder what happened to the experiments behind the 2025 NIH funding cuts. Unfinished follows those grants back to their scientific questions and shows which ones researchers can still investigate with public data.
 
 ## Project description
 
-We screened 5,590 NIH awards affected by funding disruptions. Our December 2026 analysis counted 383 heart research awards, including 43 still marked as disrupted. Our searchable directory covers 356 still-cut NIH, NSF and AHRQ awards we read by hand, in every field; 82 have an aim public data can answer today.
+I’ve used public datasets to study heart disease, so when I read about the NIH funding cuts, I wondered whether those same datasets could help answer questions in the affected proposals.
 
-One UC Davis fellowship, F31HL168956, proposed testing whether strain on heart tissue activates an inflammation sensor called NLRP3 and contributes to atrial fibrillation. Its engineered tissue would contain heart muscle cells and fibroblasts. We asked which cells carry NLRP3 RNA in human atria.
+We built Unfinished to make those questions searchable. We screened 5,590 NIH awards and reviewed 356 disrupted grants across NIH, NSF and AHRQ. You can search by institution, project or award number and see what each study would need. We identified 12 projects where public data could address a research aim and 70 where it could address part of one.
 
-We analyzed 835,551 cells and nuclei from 147 people across four public studies. In the three studies that measured nuclei, macrophages accounted for 62–78% of NLRP3 RNA and heart muscle for 4–8%. Median heart muscle levels stayed within the background we estimated from immune RNA in each donor’s sample. In all eight tissue sections with enough signal to analyze, NLRP3 rose with macrophage markers.
+We tried it ourselves with a UC Davis fellowship on atrial fibrillation. The proposed experiment would apply strain to tissue made of heart muscle cells and fibroblasts to see whether it activated an inflammation sensor called NLRP3. We wanted to know which cells in human hearts carry RNA for that sensor.
 
-The proposed model left out macrophages. We suggest comparing models with and without them under the same load. The public data cannot establish whether strain activates the protein. Our interactive tissue maps and donor results let readers examine the evidence for that next experiment.
+We analyzed 835,551 cells and nuclei from 147 donors across four public studies. In the three studies that measured nuclei, macrophages accounted for 62–78% of NLRP3 RNA. Heart muscle accounted for 4–8%. The proposed model left out macrophages.
+
+On the site, you can toggle the tissue maps to see where the signals overlap, inspect donor measurements and download the chart data. RNA alone can’t tell us whether strain activates the sensor. It does give us a concrete experiment to propose. Compare the same tissue model with and without macrophages under identical strain.
+
+## Background research
+
+We used Grant Witness and NIH RePORTER to identify affected awards and read the proposal for UC Davis fellowship F31HL168956 (https://reporter.nih.gov/project-details/10843764). Its recorded termination followed the planned end date, so we cannot infer which experiments the lab completed.
+
+Prior work linked macrophages to atrial fibrillation (Hulsmans et al., Science, 2023, https://doi.org/10.1126/science.abq3061). We asked how that evidence bears on the cell types in this specific proposal. We estimated background RNA separately for each donor and checked the pattern in eight of fourteen tissue sections with sufficient signal. Tissue spots can contain several cells, and the datasets lack blood pressure measurements.
 
 ## Links
 
