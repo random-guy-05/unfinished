@@ -33,7 +33,7 @@ function render(D) {
         ...P.slice(1).map((p) => Math.hypot(p[0] - P[0][0], p[1] - P[0][1])),
       ) * 0.46;
     const circle = ([a, b, z, n], i) =>
-      `<circle cx="${a}" cy="${b}" r="${r}" fill="#eee6e9"/><circle data-i="${i}" cx="${a}" cy="${b}" r="${r}" fill="#ce1557" opacity="${Math.min(1, Math.max(0, (z + 0.3) / 2.5))}"/>${n > 0 ? `<circle cx="${a}" cy="${b}" r="${r * 0.6}" class="rna" fill="#24203b"/>` : ""}`;
+      `<circle cx="${a}" cy="${b}" r="${r}" fill="#e5e7e6"/><circle data-i="${i}" cx="${a}" cy="${b}" r="${r}" fill="#df5424" opacity="${Math.min(1, Math.max(0, (z + 0.3) / 2.5))}"/>${n > 0 ? `<circle cx="${a}" cy="${b}" r="${r * 0.6}" class="rna" fill="#24203b"/>` : ""}`;
     const title = k ? "Healthy right atrium" : "Remodeled right atrium";
     const count = P.filter((p) => p[3] > 0).length;
     const panel = document.createElement("div");
@@ -65,18 +65,42 @@ function render(D) {
   }
   $("immune").onchange = $("sensor").onchange = layers;
 
-  $("bars").innerHTML = cohorts
-    .map(
-      (c, i) =>
-        `<h3>${names[i]} / ${A.n[c].donors} donors</h3>` +
-        ["Macrophage", "Cardiomyocyte"]
-          .map((g, j) => {
-            const v = A.share[c][g].toFixed(1);
-            return `<div class="row">${j ? "Heart muscle" : "Macrophages"}<div class="bar"><b class="${j ? "mus" : ""}" style="width:${v}%"></b></div><strong>${v}%</strong></div>`;
-          })
-          .join(""),
-    )
-    .join("");
+  const shares = cohorts.map((c, i) => {
+    const m = A.share[c].Macrophage,
+      h = A.share[c].Cardiomyocyte;
+    return [
+      names[i],
+      A.n[c].donors,
+      ...[m, h, 100 - m - h].map((v) => v.toFixed(1)),
+    ];
+  });
+  $("bars").innerHTML =
+    '<div class="legend"><span>Macrophages</span><span>Heart muscle</span><span>Other cells</span></div>' +
+    shares
+      .map(
+        ([name, n, m, h, o]) =>
+          `<div class="series"><b>${name}</b> · ${n} donors<div class="stack" role="img" aria-label="Macrophages ${m}%, heart muscle ${h}%, other cells ${o}%"><span style="width:${m}%">${m}%</span><span style="width:${h}%"></span><span style="width:${o}%">${o}%</span><em style="left:${Number(m) + h / 2}%">${h}%</em></div></div>`,
+      )
+      .join("");
+  $("numbers").innerHTML = table(
+    ["Study", "Donors", "Macrophages", "Muscle", "Other"],
+    shares.map((r) => r.map((v, i) => (i > 1 ? v + "%" : v))),
+  );
+  $("csv").href =
+    "data:text/csv;charset=utf-8," +
+    encodeURIComponent(
+      [
+        "Study,Donors,Macrophages (%),Heart muscle (%),Other cells (%)",
+        ...shares.map((r) => r.join(",")),
+      ].join("\r\n"),
+    );
+  for (const id of ["plot", "tabular"])
+    $(id).onclick = () => {
+      $("bars").hidden = id !== "plot";
+      $("numbers").hidden = id === "plot";
+      for (const key of ["plot", "tabular"])
+        $(key).setAttribute("aria-pressed", key === id);
+    };
   $("ratios").innerHTML = table(
     ["Median ratio", "NLRP3", "GSDMD"],
     cohorts.map((c, i) => [
@@ -198,15 +222,3 @@ load("data.json")
     $("map").textContent = "Could not load study data. Please reload the page.";
     console.error(e);
   });
-
-const anchors = [...document.querySelectorAll(".toc a")];
-function highlight() {
-  let current = anchors[0];
-  for (const a of anchors)
-    if ($(a.hash.slice(1)).getBoundingClientRect().top <= 120) current = a;
-  if (window.scrollY + innerHeight >= document.documentElement.scrollHeight - 2)
-    current = anchors.at(-1);
-  anchors.forEach((a) => a.classList.toggle("active", a === current));
-}
-window.addEventListener("scroll", highlight, { passive: true });
-highlight();

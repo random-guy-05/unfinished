@@ -10,8 +10,8 @@
   <body>
     <header>
       <nav>
-        <a class="brand" href="#study"><span class="mark"></span>Unfinished</a
-        ><a data-view="study" href="#study">Study</a
+        <a class="brand" href="#study">Unfinished</a
+        ><a data-view="study" href="#study">Investigation</a
         ><a data-view="grants" href="#grants">Grant directory</a
         ><a class="code" href="https://github.com/random-guy-05/unfinished"
           >GitHub ↗</a
@@ -20,53 +20,47 @@
     </header>
     <main>
       <article id="study">
-        <div class="mast">
-          <h1>Unfinished</h1>
-          <p>
-            Revisiting an NIH heart research grant with public data. <br />Which
-            cells carry NLRP3 RNA in the human atrium?
-          </p>
-          <ul>
-            <li><b>835,551</b> cells and nuclei</li>
-            <li><b>147</b> donors</li>
-            <li><b>4</b> studies</li>
-            <li><b>14</b> tissue sections</li>
-          </ul>
-        </div>
         <div class="layout">
           <div class="paper">
-            <section id="summary">
-              <h2>Study overview</h2>
-              <p>
-                Macrophages accounted for 62–78% of NLRP3 RNA in three studies
-                of human atrial tissue. These immune cells were missing from the
-                tissue model proposed in a UC Davis fellowship on atrial
-                fibrillation.
-              </p>
-              <figure class="viewer" id="viewer">
-                <div id="map"></div>
-                <div class="layers">
-                  <label
-                    ><input type="checkbox" id="immune" checked />Macrophage
-                    signal</label
-                  ><label
-                    ><input type="checkbox" id="sensor" checked />NLRP3
-                    RNA</label
-                  >
+            <section id="cells">
+              <div class="lead">
+                <div class="eyebrow">
+                  NIH award <a href="#fellowship">F31HL168956</a>
                 </div>
+                <h1>The immune cells missing from a heart study</h1>
+                <p>
+                  A UC Davis team proposed testing how strain triggers
+                  inflammation in the heart. Most of the RNA for the sensor they
+                  planned to study appeared in macrophages, a cell type their
+                  model left out.
+                </p>
+                <time datetime="2026-12-12">December 12, 2026</time>
+              </div>
+              <figure class="exhibit">
+                <div class="switch">
+                  <button id="plot" aria-pressed="true">Chart</button
+                  ><button id="tabular" aria-pressed="false">Table</button
+                  ><a id="csv" download="nlrp3-shares.csv">Download CSV ↓</a>
+                </div>
+                <h2>Where we found NLRP3 RNA</h2>
+                <p>Share of transcripts by cell type in each study</p>
+                <div id="bars"></div>
+                <div id="numbers" hidden></div>
                 <figcaption>
-                  <div id="probe" aria-live="polite"></div>
+                  135 donors across three single-nucleus studies.
+                  <a href="#sources">Data and methods</a>
                 </figcaption>
               </figure>
-              <aside>
-                Each point marks a sampling spot in the right atrium. Deeper
-                pink indicates a stronger macrophage signal. Dark dots mark
-                spots with detectable NLRP3 RNA. The sections come from
-                different studies and cannot establish a disease effect.
-              </aside>
             </section>
+            <nav class="contents" aria-label="Article sections">
+              <a href="#fellowship">Grant record</a
+              ><a href="#summary">Tissue maps</a
+              ><a href="#background">Background RNA</a
+              ><a href="#af">Atrial fibrillation</a
+              ><a href="#next">Next experiment</a>
+            </nav>
             <section id="fellowship">
-              <h2>The fellowship</h2>
+              <h2>The grant record</h2>
               <a
                 class="award"
                 href="https://reporter.nih.gov/project-details/10843764"
@@ -95,19 +89,48 @@
                 experiments the lab completed.
               </aside>
             </section>
-            <section id="cells">
-              <h2>RNA by cell type</h2>
+            <section id="summary">
+              <h2>Inside the right atrium</h2>
+              <p>
+                Each map shows a slice of human heart tissue. Switch off the
+                macrophage signal to isolate spots containing NLRP3 RNA. Turn it
+                back on to see where the two overlap.
+              </p>
+              <figure class="viewer" id="viewer">
+                <div id="map"></div>
+                <div class="layers">
+                  <label
+                    ><input type="checkbox" id="immune" checked />Macrophage
+                    signal</label
+                  ><label
+                    ><input type="checkbox" id="sensor" checked />NLRP3
+                    RNA</label
+                  >
+                </div>
+                <figcaption>
+                  <div id="probe" aria-live="polite"></div>
+                </figcaption>
+              </figure>
+              <aside>
+                Each point marks a sampling spot in the right atrium. Deeper
+                orange indicates a stronger macrophage signal. Dark dots mark
+                spots with detectable NLRP3 RNA. The sections come from
+                different studies and cannot establish a disease effect.
+              </aside>
+            </section>
+            <section id="sources">
+              <h2>Data and methods</h2>
               <p>
                 We analyzed 835,551 cells and nuclei from 147 people. Three
                 studies measured nuclei from 135 people. Each placed most NLRP3
                 RNA in macrophages, a type of immune cell.
               </p>
-              <figure id="bars"></figure>
+
               <aside>
-                Share of all NLRP3 transcripts in each study. Other cell types
-                account for the remaining share. A fourth study (Hulsmans, 12
-                people) measured whole cells and lacked a comparable heart
-                muscle group.
+                The chart divides each cell type’s NLRP3 transcript count by the
+                study total. Other cells include fibroblasts and endothelial
+                cells. A fourth study (Hulsmans, 12 people) measured whole cells
+                and lacked a comparable heart muscle group.
               </aside>
             </section>
             <section id="background">
@@ -185,15 +208,6 @@
               >
             </section>
           </div>
-          <aside class="toc">
-            <b>On this page</b><a href="#summary">Study overview</a
-            ><a href="#fellowship">The fellowship</a
-            ><a href="#cells">RNA by cell type</a
-            ><a href="#background">Background RNA</a
-            ><a href="#af">Atrial fibrillation</a
-            ><a href="#spatial">Tissue sections</a
-            ><a href="#next">Next experiment</a>
-          </aside>
         </div>
       </article>
       <section id="grants" hidden>
@@ -223,14 +237,6 @@
       </section>
     </main>
     <footer>
-      <div class="credit">
-        Cover micrograph of cardiac muscle by
-        <a
-          href="https://commons.wikimedia.org/wiki/File:Muscle_Tissue_Cardiac_Muscle_(27187637147).jpg"
-          >Berkshire Community College Bioscience Image Library</a
-        >
-        (CC0). The cover image is illustrative.
-      </div>
       <span>Unfinished &nbsp; / &nbsp; Blind Spot 2026</span
       ><a href="https://grantwitness.org/nih">Grant Witness</a
       ><a href="data.json">Study data</a><a href="grants.json">Candidate data</a
