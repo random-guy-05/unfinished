@@ -48,6 +48,9 @@ D={'funnel':F,'cf':cf,'orphans':orph,'chosen':chosen,
          'total_units':sum(v['nuclei'] for v in A.values()),'total_donors':sum(v['donors'] for v in A.values())},
    'built':datetime.date.today().isoformat()}
 json.dump(D,open(f'{W}/site/data.json','w'),separators=(',',':'))
-# the grant directory (site/directory.json) and funnel are written by build_directory.py, run after this script
+G=json.load(open(f'{W}/site/grants.json'))
+if not any(g['id']=='HL168956' for g in G):
+    G.append({'id':'HL168956','code':'F31','title':chosen['title'],'org':'UNIVERSITY OF CALIFORNIA AT DAVIS','left':chosen['left'],'orphan':True,'cardio':True,'pmid':6,'geo':0})
+json.dump(G,open(f'{W}/site/grants.json','w'),separators=(',',':'))
 print(D['af']['total_units'],D['af']['total_donors'],len(xs),len(el)); print({n:round(share[n].get('Macrophage',0),1) for n in share})
 print([t for t in D['af']['tests'] if t['gene']=='NLRP3'])
