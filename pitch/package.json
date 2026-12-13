@@ -4,7 +4,6 @@
     "build": "node deck.js"
   },
   "dependencies": {
-    "pptxgenjs": "4.0.1",
-    "pdfkit": "0.21.0"
+    "pptxgenjs": "4.0.1"
   }
 }
