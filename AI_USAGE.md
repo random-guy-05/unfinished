@@ -16,7 +16,7 @@ I pushed for a different grant twice before settling on the UC Davis fellowship 
 
 I reviewed the results and asked for a second check using tissue sections. The single-nucleus data told us which cells carried NLRP3 RNA, but they lost the information about where those cells sat. I wanted to see whether areas with stronger macrophage signals also contained more NLRP3 RNA.
 
-I also decided how to present the evidence. When the group averages made the difference between donors with and without atrial fibrillation look more convincing than the statistics supported, I asked to replace the table with a plot showing individual donors. I wanted judges to see the variation behind those averages and understand why the question of protein activation still needs a lab experiment.
+I also decided how to present the evidence. When the group averages made the difference between donors with and without atrial fibrillation look more convincing than the statistics supported, I asked to replace the table with a plot showing individual donors. I wanted judges to see how much the two groups overlapped. I also kept the conclusion focused on what the RNA data could support. Whether strain activates the NLRP3 protein remains an open question for the lab.
 
 ## How we kept the AI honest
 
