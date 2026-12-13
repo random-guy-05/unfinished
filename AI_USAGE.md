@@ -4,6 +4,7 @@ The rules ask every team to say which AI tools were used and how.
 
 | Tool | What we used it for |
 |---|---|
+| OpenAI Codex | Redesigned the website and pitch deck, implemented the interactive tissue viewer and grant directory, checked displayed results against repository data, and revised the submission and demo copy. |
 | **Claude Code** (Anthropic, model Claude Opus 5.5, in the Claude desktop app) | Wrote and ran nearly all of the code in `scripts/`: pulling the grant tables, the RePORTER and NCBI lookups, the single-cell and spatial analyses, the statistics, and the build scripts. Built the live page (`site/`), the deck (`pitch/`), and drafted this README, SUBMISSION.md and DEMO.md. |
 | Claude connectors (PubMed) | Literature checks: what is already known about NLRP3 in atrial fibrillation, so we could say what is and isn't new. |
 
