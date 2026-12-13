@@ -1,282 +1,221 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Unfinished</title>
-<meta name="claude:search" content="A hackathon project page that traces cardiology research NIH cut in 2025 and never restored, picks a terminated UC Davis fellowship on atrial fibrillation and the NLRP3 inflammasome, and continues it with public single-nucleus data from 147 human atria: which cells carry NLRP3, a contamination test for cardiomyocyte signal, and AF versus no AF. Funnel, candidate list, per-donor plots, handoff and a searchable grant table. Bold condensed type with a vermilion funnel on white, like an annual report cover.">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Condensed:wght@600;800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-<style>
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#120d0b);--ink:light-dark(#111111,#f4ece8);--mut:light-dark(#5c5c5c,#b9aaa3);--line:light-dark(#e6e6e6,#33261f);--v:light-dark(#ff4a1c,#ff5a2e);--vs:light-dark(#ffe3da,#3a1a10);--ok:light-dark(#0f7b4a,#47c98a);--no:light-dark(#b3261e,#ff7a6e);--warn:light-dark(#8a5a00,#f2b94b);--card:light-dark(#f6f6f6,#1b1411);--g1:light-dark(#9a9a9a,#7d716b)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:72px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Instrument Sans",system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3,.num{font-family:"Sofia Sans Condensed","Arial Narrow",sans-serif;font-weight:800;line-height:1.05;margin:0}
-h1{font-size:clamp(44px,8vw,96px);letter-spacing:-.01em}
-h2{font-size:clamp(32px,4.4vw,52px);margin-bottom:14px}
-h3{font-size:24px;margin-bottom:6px}
-p{margin:0 0 12px;max-width:68ch}
-a{color:inherit;text-decoration-color:var(--v);text-underline-offset:3px}
-.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
-.wrap{max-width:1240px;margin:0 auto}
-.mut{color:var(--mut)}.small{font-size:14px}
-nav.scroll{display:flex;gap:18px;overflow-x:auto;padding:12px max(5vw,16px);border-bottom:1px solid var(--line);font-size:15px;white-space:nowrap}
-nav.scroll a{flex:none;text-decoration:none;color:var(--mut)}nav.scroll a:hover,nav.scroll a:focus-visible{color:var(--ink)}
-@media(min-width:900px){nav.scroll{position:sticky;top:0;background:var(--bg);z-index:5}}
-.hero{display:grid;grid-template-columns:minmax(0,1fr);gap:28px;padding-top:clamp(20px,4vw,56px)}
-.kick{font-size:18px;color:var(--mut);margin-bottom:10px}
-.lede{font-size:clamp(18px,2vw,22px);max-width:40ch;margin-top:18px}
-.funnel{margin-right:calc(-1*max(5vw,16px))}
-.fr{display:grid;gap:4px;margin-bottom:10px}
-.fb{background:var(--v);color:#fff;height:42px;display:flex;align-items:center;padding:0 14px;min-width:64px}
-.fb .num{font-size:28px}
-.fr.zero .fb{background:transparent;color:var(--v);border:3px solid var(--v)}
-.fr:last-child .fb{background:var(--ink);color:var(--bg)}
-.fl{font-size:15px;color:var(--mut)}
-@media(min-width:900px){.hero{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);align-items:center}}
-.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:18px;margin-top:24px}
-.fig .num{font-size:clamp(40px,5vw,60px);color:var(--v)}
-.fig div:last-child{font-size:15px;color:var(--mut)}
-.vband{background:var(--v);color:#fff}.vband .mut{color:#ffe1d8}.vband a{text-decoration-color:#fff}
-.two{display:grid;grid-template-columns:minmax(0,1fr);gap:32px}
-@media(min-width:900px){.two{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr)}}
-dl.facts{display:grid;grid-template-columns:minmax(0,8em) minmax(0,1fr);gap:6px 16px;margin:16px 0 0}
-dl.facts dt{color:#ffe1d8}dl.facts dd{margin:0}
-ol.aims{margin:8px 0 0;padding-left:1.2em}ol.aims li{margin-bottom:8px}
-ol.aims li.on{font-weight:600}
-.orph{display:grid;gap:0;border-top:2px solid #fff}
-.og{display:grid;grid-template-columns:4.2em minmax(0,1fr);gap:10px;padding:10px 0;border-bottom:1px solid rgba(255,255,255,.35);font-size:14px}
-.og b{font-weight:600}
-.pill{font-weight:600;font-size:13px;padding:2px 6px;border-radius:3px;text-align:center;align-self:start}
-.p-Yes{background:#fff;color:#c2300c}.p-Partly{background:rgba(255,255,255,.28);color:#fff}.p-No{background:transparent;color:#ffe1d8;border:1px solid rgba(255,255,255,.5)}
-.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:2px;margin-top:18px}
-.step{background:var(--card);padding:16px}.step .num{font-size:34px;color:var(--v)}
-.res{display:grid;grid-template-columns:minmax(0,1fr);gap:28px;margin-top:28px}
-@media(min-width:900px){.res{grid-template-columns:repeat(3,minmax(0,1fr))}}
-.panel{border-top:2px solid var(--ink);padding-top:12px}
-.verdict{font-weight:600;margin-bottom:6px}.v-ok{color:var(--ok)}.v-no{color:var(--no)}.v-warn{color:var(--warn)}
-.dp{margin-top:10px}
-.drow{display:grid;grid-template-columns:minmax(0,9.5em) minmax(0,1fr);gap:10px;align-items:stretch;min-height:34px}
-.drow>.small{align-self:center;line-height:1.25;padding-block:3px}
-.track{position:relative;height:100%;border-bottom:1px solid var(--line)}
-.track .zero{position:absolute;top:0;bottom:0;width:1px;background:var(--line)}
-.track .mean{position:absolute;top:8px;bottom:8px;width:3px;margin-left:-1px;background:var(--ink)}
-.dot{position:absolute;top:50%;width:12px;height:12px;margin:-6px 0 0 -6px;border-radius:50%;opacity:.8}
-.d-h{background:var(--g1)}.d-n,.d-dcm{background:var(--ink)}.d-c,.d-covid{background:var(--v)}.d-pm{background:transparent;border:2px solid var(--g1)}.d-lab{background:var(--bg);border:3px solid var(--v);width:14px;height:14px;margin:-7px 0 0 -7px;opacity:1}
-.gb{display:grid;grid-template-columns:minmax(0,4em) minmax(0,1fr);gap:8px;align-items:center;margin-bottom:12px}
-.gb .bars{display:grid;gap:3px}.gb .bar{height:12px}.b-ts{background:var(--g1)}.b-lab{border:2px solid var(--v);background:var(--bg)}.b-cov{background:var(--v)}
-.ax{display:grid;grid-template-columns:minmax(0,9.5em) minmax(0,1fr);gap:10px;font-size:12px;color:var(--mut)}
-.ax div:last-child{display:flex;justify-content:space-between}
-.stat{font-size:14px;margin-top:8px}
-.callout{border-left:6px solid var(--v);padding:6px 0 6px 16px;margin:28px 0 0;font-size:19px;max-width:70ch}
-.comp{display:grid;gap:6px;margin-top:8px}
-.cb{display:grid;grid-template-columns:minmax(0,10em) minmax(0,1fr);gap:10px;align-items:center;font-size:13px}
-.stackbar{display:flex;height:18px}
-.stackbar span{display:block;height:100%}
-.key{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px;margin-top:10px;color:var(--mut)}
-.key i{display:inline-block;width:12px;height:12px;margin-right:6px;vertical-align:-1px}
-.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:28px}
-ul.list{list-style:none;padding:0;margin:0}ul.list li{padding:10px 0;border-bottom:1px solid var(--line)}ul.list li b{display:block}
-.ctl{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0}
-input,select,button{font:inherit;font-size:16px;min-height:44px;padding:8px 12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:4px}
-input{flex:1 1 220px}button{cursor:pointer;background:var(--ink);color:var(--bg);border-color:var(--ink)}
-:focus-visible{outline:3px solid var(--v);outline-offset:2px}
-.scroll{overflow-x:auto}
-table{border-collapse:collapse;width:100%;font-size:14px}
-th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}th{font-weight:600;color:var(--mut)}
-td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}tr.me td{background:var(--vs)}
-.tag{display:inline-block;font-size:12px;padding:1px 6px;border-radius:3px;background:var(--vs);margin-left:4px}
-footer{border-top:1px solid var(--line)}
-@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mut)}.stack td:empty{display:none}td.n{text-align:start}}
-.sbar{display:flex;height:22px;margin-top:4px}.sbar span{display:block;height:100%}
-.srow{margin-bottom:12px;font-size:13px}
-.xrow{display:grid;grid-template-columns:minmax(0,4.5em) minmax(0,1fr);gap:10px;align-items:stretch;min-height:30px}
-.xrow>b{align-self:center;font-size:14px}
-.a-ellinor{background:var(--v)}.a-carebank{background:var(--ink)}.a-periheart{background:var(--g1)}
-.dot.sm{width:8px;height:8px;margin:-4px 0 0 -4px;opacity:.55}
-.maps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:28px;margin-top:18px}.maps figure{margin:0}.maps svg{width:100%;height:auto;display:block}.maps figcaption{font-size:13px;color:var(--mut);margin-top:6px}
-.band-note{font-size:14px;color:var(--mut);margin-top:6px}
-</style>
-<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
-</head>
-<body>
-<nav class="scroll" aria-label="Sections"><a href="#top">Unfinished</a><a href="#chosen">The grant</a><a href="#continued">The continuation</a><a href="#handoff">Handoff</a><a href="#explore">All grants</a><a href="#method">Method</a></nav>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Unfinished — A second look at a heart research grant</title>
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="app.js"></script>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <a class="brand" href="#study">Unfinished<span>.</span></a
+        ><a data-view="study" href="#study">Case study</a
+        ><a data-view="grants" href="#grants">Grant directory</a
+        ><a class="code" href="https://github.com/random-guy-05/unfinished"
+          >Source code ↗</a
+        >
+      </nav>
+    </header>
+    <main>
+      <article id="study">
+        <div class="mast">
+          <div class="meta">
+            <strong>Cardiovascular research</strong>
+            <time>December 12, 2026</time>
+          </div>
+          <h1>Which cells carry NLRP3 in the human atrium?</h1>
+          <p>
+            A UC Davis fellowship proposed studying inflammation in heart muscle
+            cells and fibroblasts. In three public datasets, macrophages
+            accounted for 62–78% of NLRP3 RNA. The model left those immune cells
+            out.
+          </p>
+        </div>
+        <div class="layout">
+          <div class="paper">
+            <section>
+              <h2>The fellowship</h2>
+              <a
+                class="award"
+                href="https://reporter.nih.gov/project-details/10843764"
+                >F31HL168956 &nbsp; NIH RePORTER ↗</a
+              >
+              <p>
+                We screened 5,590 NIH awards after the 2025 funding disruptions.
+                Our analysis flagged 43 of 383 heart research awards as still
+                disrupted. We <a href="#grants">reviewed selected grants</a> for
+                questions that public data could address.
+              </p>
+              <p>
+                Daphne Diloretto’s fellowship asked whether strain on the atrium
+                activates NLRP3 and contributes to atrial fibrillation (AF), an
+                irregular heart rhythm. The proposed tissue model combined heart
+                muscle cells and fibroblasts.
+              </p>
+              <p>
+                The proposed experiment would test how cells respond to strain.
+                We used existing RNA measurements to check which cells would be
+                most informative to include.
+              </p>
+              <aside>
+                The award’s planned end was July 31, 2025. The record lists
+                termination on August 28. Those dates alone cannot tell us which
+                experiments the lab completed.
+              </aside>
+            </section>
+            <section>
+              <h2>RNA by cell type</h2>
+              <p>
+                We analyzed 835,551 cells and nuclei from 147 people. Three
+                studies measured nuclei from 135 people. Each placed most NLRP3
+                RNA in macrophages, a type of immune cell.
+              </p>
+              <figure id="bars"></figure>
+              <aside>
+                Share of all NLRP3 transcripts in each study. Other cell types
+                account for the remaining share. A fourth study (Hulsmans, 12
+                people) measured whole cells and lacked a comparable heart
+                muscle group.
+              </aside>
+            </section>
+            <section>
+              <h2>Could stray RNA explain the muscle signal?</h2>
+              <p>
+                RNA from immune cells can mix into other samples. We used six
+                immune markers to estimate that background for each donor. A
+                ratio of 1× matches the estimate.
+              </p>
+              <p>
+                Median NLRP3 stayed below 1× in all three studies. The
+                comparison gene GSDMD exceeded it in all three.
+              </p>
+              <figure id="ratios"></figure>
+              <details>
+                <summary>See individual donors</summary>
+                <div id="dots"></div>
+                <aside>
+                  Each dot represents one donor with a measurement. The vertical
+                  line marks 1× on a logarithmic scale.
+                </aside>
+              </details>
+            </section>
+            <section>
+              <h2>Did expression differ with AF?</h2>
+              <p>
+                In the Ellinor study, we compared 18 people with established AF
+                and 16 without. None of the 32 comparisons across eight genes
+                and four cell types reached statistical significance after
+                correction. The smallest adjusted p-value was 0.65.
+              </p>
+              <details>
+                <summary>Inspect all 32 comparisons</summary>
+                <div id="tests"></div>
+              </details>
+              <aside>
+                This small sample could miss differences, especially near
+                disease onset.
+              </aside>
+            </section>
+            <section>
+              <h2>Where the signals overlap</h2>
+              <p>
+                Eight of 14 sections had enough NLRP3 to analyze. In all eight,
+                spots with stronger macrophage markers tended to contain more
+                NLRP3 RNA.
+              </p>
+              <p>
+                Each spot can contain several cells. Neighboring spots also
+                share features, so the maps alone cannot identify which cell
+                produced the RNA.
+              </p>
+              <div id="spatial"></div>
+            </section>
 
-<header class="band" id="top">
- <div class="wrap hero">
-  <div>
-   <div class="kick">After the headlines · cardiology research cut in 2025</div>
-   <h1>Unfinished</h1>
-   <p class="lede" id="lede">Most heart grants NIH cut in 2025 were restored; 43 were not. We picked up one, a fellowship asking what starts atrial fibrillation, and tested its premise in 147 human hearts.</p>
-  </div>
-  <div class="funnel" id="funnel" aria-label="Funnel from disrupted NIH grants to the one cardiology award continued"></div>
- </div>
- <div class="wrap figs" id="figs"></div>
-</header>
-
-<section class="band vband" id="chosen">
- <div class="wrap two">
-  <div>
-   <div class="mut">Chosen award</div>
-   <h2 id="c-title">Mechanisms underpinning afterload-induced atrial fibrillation</h2>
-   <p>Atrial fibrillation is the most common heart rhythm disorder, and high blood pressure is its biggest driver. This UC Davis fellowship asked how: does pressure on the atrium switch on the NLRP3 inflammasome, an inflammation trigger, which then scars the tissue and disturbs its electrical signals? Its premise follows an influential 2018 Circulation paper that placed NLRP3 inside atrial heart muscle cells. NIH terminated the award in August 2025.</p>
-   <dl class="facts" id="c-facts"></dl>
-   <h3 style="margin-top:22px">What it set out to do</h3>
-   <ol class="aims">
-    <li>Build engineered human atrial tissue (stem-cell heart muscle cells and fibroblasts) inside a stiff gel that mimics the extra load of hypertension.</li>
-    <li>Show that the load activates NLRP3, turning on fibroblasts and remodeling the tissue the way AF does.</li>
-    <li>Repeat with NLRP3 knocked out, to prove the inflammasome is required.</li>
-    <li class="on">The premise under all three: in human atria, NLRP3 sits in heart muscle and rises in AF. <span class="mut">Tested here with public data.</span></li>
-   </ol>
-  </div>
-  <div>
-   <h3>Every heart award still cut that we could judge</h3>
-   <p class="small mut">From the 43 still cut: whether public data can continue each, in our judgement from the abstract. Training programs and conference grants are left out.</p>
-   <div class="orph" id="orph"></div>
-  </div>
- </div>
-</section>
-
-<section class="band" id="continued">
- <div class="wrap">
-  <h2>The premise, tested in 147 human atria</h2>
-  <p>Four public single-cell atlases of human atrial tissue, from four cohorts in three labs. Three profiled nuclei, which capture heart muscle cells; one profiled whole cells. We asked which cells make the inflammasome's parts: NLRP3 (the sensor), PYCARD (the adaptor), CASP1 (the enzyme), IL1B and IL18 (the signals it releases) and GSDMD (the pore it opens). Then, in the 34-person atlas, whether any of it rises with AF. Every test is per person, and a spatial check follows the three panels.</p>
-  <div class="steps" id="steps"></div>
-
-  <div class="res">
-   <div class="panel" id="p1"></div>
-   <div class="panel" id="p2"></div>
-   <div class="panel" id="p3"></div>
-  </div>
-  <div class="callout" id="call"></div>
-
-  <h3 style="margin-top:48px;font-size:clamp(26px,3vw,36px)">Spatial check: where NLRP3 sits in the tissue</h3>
-  <p id="sp-intro"></p>
-  <div class="maps" id="maps"></div>
-  <div class="two" style="margin-top:28px">
-   <div class="panel" id="p4"></div>
-   <div class="panel" id="p5"></div>
-  </div>
- </div>
-</section>
-
-<section class="band" id="handoff" style="background:var(--card)">
- <div class="wrap">
-  <h2>Handoff to the original team</h2>
-  <p>Offered back to the fellow and the lab with credit, with the code and per-person results. Nothing here is published on their behalf.</p>
-  <div class="cols">
-   <div><h3>Done here</h3><ul class="list" id="done"></ul></div>
-   <div><h3>Next, still computational</h3><ul class="list" id="next"></ul></div>
-   <div><h3>Needs a lab and funding</h3><ul class="list" id="lab"></ul></div>
-  </div>
- </div>
-</section>
-
-<section class="band" id="explore">
- <div class="wrap">
-  <h2>Every grant still cut</h2>
-  <p>All 631 NIH research grants that remain terminated or frozen, plus the fellowship continued here. "Orphaned" means RePORTER shows no other active award for the project.</p>
-  <div class="ctl">
-   <input id="q" type="search" placeholder="Search title, institution or grant number" aria-label="Search grants">
-   <select id="f" aria-label="Filter grants"><option value="cardio">Cardiology</option><option value="orphan">All orphaned</option><option value="all">All</option></select>
-  </div>
-  <div class="scroll"><table class="stack" id="tbl"><thead><tr><th>Grant</th><th>Title</th><th>Institution</th><th>Unspent</th><th>Papers</th><th>GEO</th></tr></thead><tbody></tbody></table></div>
-  <div class="ctl"><button id="more" type="button">Show more</button><span class="mut small" id="cnt" style="align-self:center"></span></div>
- </div>
-</section>
-
-<footer class="band" id="method">
- <div class="wrap cols">
-  <div>
-   <h3>Method</h3>
-   <p class="small">Grants: Grant Witness NIH table (CC BY 4.0); cardiology by keywords and spending category; status checked in the NIH RePORTER API. Expression: counts per 10,000 per nucleus, averaged per person and cell type (20 or more nuclei), then log-transformed. Contamination test: in nuclei suspensions, free RNA from immune cells leaks into every other cell type. For each person we measured how much of six genes made only by immune cells (CD163, F13A1, MRC1, PTPRC, TYROBP, FCER1G) shows up in heart muscle relative to macrophages, and compared each inflammasome gene against that level; 1× means "explained by leakage". Wilcoxon signed-rank across people. AF tests: two-sided Mann-Whitney, Benjamini-Hochberg across 32 gene × cell-type tests. Cell labels are each atlas's own. Spatial: Poisson models of NLRP3 counts per spot with a log-read-depth offset, on z-scored marker scores (macrophage, heart muscle, fibrosis, fat), robust standard errors; sections need 15 or more NLRP3 reads.</p>
-  </div>
-  <div>
-   <h3>Limits</h3>
-   <p class="small">RNA, not protein: NLRP3 could still be present or activated in heart muscle without its RNA, which is what the 2018 study measured with antibodies. The contamination test assumes immune-only genes leak like NLRP3 does. Spatial models treat spots as independent, which overstates certainty; the healthy and remodeled sections differ in lab and chemistry, so only within-section patterns are compared. None of the atlases records blood pressure, so the "afterload" half of the hypothesis is untested. The right-atrial cohorts have no AF labels and are used only to locate the genes. The two right-atrial cohorts come from one study. We first continued a different grant, U01CA260513, and found its signal came from autopsy tissue handling; that work is described in the candidate list.</p>
-  </div>
-  <div>
-   <h3>Sources</h3>
-   <p class="small"><a href="https://grantwitness.org/nih">Grant Witness</a> · <a href="https://reporter.nih.gov/project-details/10843764">RePORTER: F31HL168956</a> · <a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE255612">GSE255612</a> (<a href="https://doi.org/10.1038/s41467-024-54296-w">Ellinor lab, Nat Commun 2024</a>) · <a href="https://cellxgene.cziscience.com/">CZ CELLxGENE</a>: right-atrial CAREBANK and PERIHEART cohorts; <a href="https://doi.org/10.1126/science.abq3061">Hulsmans et al., Science 2023</a> · <a href="https://doi.org/10.1161/CIRCULATIONAHA.118.035202">Yao et al., Circulation 2018</a> · Spatial: <a href="https://doi.org/10.1038/s41586-023-06311-1">Kanemaru et al., Nature 2023</a> (CELLxGENE Visium) and <a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE331446">GSE331446</a></p>
-   <p class="small mut" id="built"></p>
-  </div>
- </div>
-</footer>
-
-<script>
-{
-const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const $=id=>document.getElementById(id);
-const money=n=>n==null?'':n>=1e6?'$'+(n/1e6).toFixed(2).replace(/0$/,'')+'M':n>=1e3?'$'+Math.round(n/1e3)+'k':'$'+Math.round(n);
-const CHOSEN='HL168956';
-function render(D){
- const F=D.funnel,max=Math.log10(F[0].n+1);
- $('funnel').innerHTML=F.map(s=>`<div class="fr${s.n===0?' zero':''}"><div class="fb" style="width:${s.n===0?12:Math.max(9,Math.log10(s.n+1)/max*100)}%"><span class="num">${s.n.toLocaleString()}</span></div><div class="fl">${esc(s.label)}</div></div>`).join('');
- const C=D.chosen,A=D.af,cf=D.cf;
- const sh=A.share;
- const macs=['ellinor','carebank','periheart'].map(n=>Math.round(sh[n].Macrophage||0));
- $('figs').innerHTML=[[cf.cardio_still_cut_pct+'%','of cardiology grants are still cut, against '+cf.all_still_cut_pct+'% across NIH'],[String(cf.cardio_still_cut),'heart awards still cut; 3 have an aim public data can test'],[String(A.total_donors),'human atria re-analysed, '+Math.round(A.total_units/1000)+'k cells and nuclei'],[Math.min(...macs)+'–'+Math.max(...macs)+'%','of atrial NLRP3 RNA is in macrophages, not heart muscle']].map(f=>`<div class="fig"><div class="num">${esc(f[0])}</div><div>${esc(f[1])}</div></div>`).join('');
- $('c-facts').innerHTML=[['Award',C.code+C.id+' · '+C.mechanism],['Fellow',C.pi+', '+C.org],['Started',C.start],['Terminated',C.disrupted+' (last budget period ended '+C.end_planned+')'],['Money',money(C.spent)+' spent, '+money(C.left)+' left of '+money(C.obligated)],['Output',C.papers+' papers cite it; no datasets deposited']].map(r=>`<dt>${esc(r[0])}</dt><dd>${esc(r[1])}</dd>`).join('');
- $('orph').innerHTML=D.orphans.map(o=>`<div class="og"><span class="pill p-${esc(o.can)}">${esc(o.can)}</span><div><b>${esc(o.code+o.id)} · ${esc(o.title)}</b><div class="small" style="opacity:.9">${esc(o.org)}${o.left?' · '+money(o.left)+' unspent':''}. ${esc(o.why)}</div></div></div>`).join('');
-
- const N=A.n,L=A.labels;
- $('steps').innerHTML=[[String(A.total_donors),'people',`${N.ellinor.donors} left atria with and without AF, ${N.carebank.donors+N.periheart.donors} right atria, ${N.hulsmans.donors} left atria as whole cells.`],[A.total_units.toLocaleString(),'cells and nuclei','Four cohorts from three labs, all public.'],['6','inflammasome parts','Sensor, adaptor, enzyme, two cytokines and the pore.'],['1×','contamination line','The level a gene would show in heart muscle if it only leaked in from immune cells.']].map(s=>`<div class="step"><div class="num">${esc(s[0])}</div><b>${esc(s[1])}</b><div class="small mut">${esc(s[2])}</div></div>`).join('');
-
- // panel 1: where NLRP3 RNA lives
- const cts=[['Macrophage','Macrophages','#ff4a1c'],['Cardiomyocyte','Heart muscle','#111111'],['Fibroblast','Fibroblasts','#7a2310'],['Endothelial','Endothelium','#9a9a9a'],['Lymphoid','Lymphocytes','#f2a900']];
- const bar=(o)=>{const known=cts.map(([k,l,c])=>[k,l,c,o[k]||0]);const rest=Math.max(0,100-known.reduce((a,b)=>a+b[3],0));return `<span class="sbar" role="img" aria-label="${known.map(x=>x[1]+' '+x[3].toFixed(0)+'%').join(', ')}">${known.map(([k,l,c,v])=>`<span title="${l}: ${v.toFixed(1)}%" style="width:${v}%;background:${c}"></span>`).join('')}<span title="Other: ${rest.toFixed(1)}%" style="width:${rest}%;background:var(--line)"></span></span>`};
- const order=['ellinor','carebank','periheart','hulsmans'];
- const cm=A.loc.ellinor.Cardiomyocyte,mc=A.loc.ellinor.Macrophage;
- $('p1').innerHTML=`<div class="verdict v-no">The sensor isn't in heart muscle</div><h3>Where NLRP3 RNA is</h3><p class="small mut">Share of all NLRP3 transcripts in the tissue, by cell type.</p>${order.map(n=>`<div class="srow">${esc(L[n])} <span class="mut">(${N[n].donors} people)</span>${bar(sh[n])}</div>`).join('')}<div class="key" style="margin-top:0">${cts.map(([k,l,c])=>`<span><i style="background:${c}"></i>${l}</span>`).join('')}<span><i style="background:var(--line)"></i>Other</span></div><p class="stat">In the AF atlas macrophages hold ${Math.round(sh.ellinor.Macrophage)}% of NLRP3 RNA but are ${Math.round(A.cell_share.ellinor.Macrophage)}% of nuclei. ${mc.pct.toFixed(1)}% of macrophage nuclei carry NLRP3 against ${cm.pct.toFixed(1)}% of heart-muscle nuclei.</p>`;
-
- // panel 2: contamination test, per person
- const genes=['NLRP3','IL1B','PYCARD','CASP1','IL18','GSDMD'];
- const vals=A.xs.flatMap(r=>genes.map(g=>r[g]).filter(v=>v!=null));
- const lo=Math.max(-1.5,Math.min(...vals)),hi=Math.min(3,Math.max(...vals)),x=v=>(Math.min(hi,Math.max(lo,v))-lo)/(hi-lo)*100;
- const med=(n,g)=>{const t=A.amb[n].Cardiomyocyte.tests[g];return t?t.fold_over_ambient:null};
- $('p2').innerHTML=`<div class="verdict v-no">Heart-muscle NLRP3 is leakage</div><h3>Heart muscle vs contamination</h3><p class="small mut">Each dot is one person; 0 = the level expected from immune-cell RNA leaking into heart-muscle nuclei.</p><div class="dp">${genes.map(g=>`<div class="xrow"><b>${g}</b><div class="track"><span class="zero" style="left:${x(0)}%;background:var(--ink);width:2px"></span>${A.xs.filter(r=>r[g]!=null).map(r=>`<span class="dot sm a-${r.a}" style="left:${x(r[g])}%"></span>`).join('')}</div></div>`).join('')}<div class="ax" style="grid-template-columns:minmax(0,4.5em) minmax(0,1fr)"><div></div><div><span>${(10**lo).toFixed(2)}×</span><span>1× = leakage</span><span>${Math.round(10**hi)}×</span></div></div></div><div class="key"><span><i class="a-ellinor"></i>Left atria</span><span><i class="a-carebank"></i>CAREBANK</span><span><i class="a-periheart"></i>PERIHEART</span></div><p class="stat">Median NLRP3 in heart muscle: ${['ellinor','carebank','periheart'].map(n=>med(n,'NLRP3')+'×').join(', ')} the leakage level; IL1B ${['ellinor','carebank','periheart'].map(n=>med(n,'IL1B')+'×').join(', ')}. The test does see real expression: GSDMD is ${['ellinor','carebank','periheart'].map(n=>med(n,'GSDMD')+'×').join(', ')} and IL18 ${['ellinor','carebank','periheart'].map(n=>med(n,'IL18')+'×').join(', ')}. Fibroblasts and endothelium give the same answer for NLRP3.</p>`;
-
- // panel 3: AF vs no AF
- const el=A.ellinor_donors,rows=[['mac','Macrophages'],['cm','Heart muscle'],['fb','Fibroblasts']];
- const v3=el.flatMap(d=>rows.map(r=>d[r[0]])).filter(v=>v!=null),hi3=Math.max(...v3)*1.05,x3=v=>v/hi3*100;
- const T=A.tests,tt=(ct,g)=>T.find(t=>t.ct===ct&&t.gene===g),minbh=Math.min(...T.map(t=>t.p_bh));
- $('p3').innerHTML=`<div class="verdict v-no">No rise with AF</div><h3>NLRP3 in AF vs no AF</h3><p class="small mut">Left atria, ${N.ellinor.groups.AF} people with AF and ${N.ellinor.groups['No AF']} without.</p><div class="dp">${rows.flatMap(([k,l])=>[['No AF','h'],['AF','c']].map(([g,c])=>{const v=el.filter(d=>d.grp===g&&d[k]!=null).map(d=>d[k]);const m=v.reduce((a,b)=>a+b,0)/v.length;return `<div class="drow"><div class="small">${l} · ${g} <span class="mut">(${v.length})</span></div><div class="track">${v.map(y=>`<span class="dot d-${c}" style="left:${x3(y)}%"></span>`).join('')}<span class="mean" style="left:${x3(m)}%"></span></div></div>`})).join('')}<div class="ax"><div></div><div><span>0</span><span>log expression</span><span>${hi3.toFixed(2)}</span></div></div></div><p class="stat">Macrophage NLRP3: p=${tt('Macrophage','NLRP3').p}. Across 32 tests (8 inflammasome genes × 4 cell types) nothing changes; the smallest adjusted p is ${minbh}. Macrophages make up ${A.comp.ellinor.Macrophage.af}% of nuclei with AF vs ${A.comp.ellinor.Macrophage.ctrl}% without (p=${A.comp.ellinor.Macrophage.p}); in the smaller whole-cell atlas, ${A.comp.hulsmans.Macrophage.af}% vs ${A.comp.hulsmans.Macrophage.ctrl}% (p=${A.comp.hulsmans.Macrophage.p}).</p>`;
- const SP=A.spatial,secs=SP.sections,rem=secs.filter(x=>x.set.startsWith('Fibro')),hea=secs.filter(x=>x.set.startsWith('Healthy'));
- $('sp-intro').innerHTML=`Single-nucleus data lose where cells sit. Spatial transcriptomics keeps it: each 55 µm spot on a tissue section is read separately. We used ${SP.n_healthy_all} healthy atrial sections from the Heart Cell Atlas and ${SP.n_all-SP.n_healthy_all} right-atrial sections with fibro-fatty remodeling from patients with atrial cardiomyopathy (GSE331446, 2026). ${secs.length} sections had enough NLRP3 signal to test (${hea.length} healthy, ${rem.length} remodeled). For each, we modeled NLRP3 counts per spot against how much macrophage, heart-muscle, fibrosis and fat signal the spot contains.`;
- const map=(name,label)=>{const P=SP.maps[name];if(!P)return'';const xs=P.map(p=>p[0]),ys=P.map(p=>p[1]);const x0=Math.min(...xs),x1=Math.max(...xs),y0=Math.min(...ys),y1=Math.max(...ys);
-  let nn=[];for(let i=0;i<P.length;i+=Math.ceil(P.length/300)){let m=1e18;for(let j=0;j<P.length;j++){if(i===j)continue;const d=(P[i][0]-P[j][0])**2+(P[i][1]-P[j][1])**2;if(d<m)m=d}nn.push(Math.sqrt(m))}nn.sort((a,b)=>a-b);const r=nn[nn.length>>1]*.5,pad=r*2;
-  const pos=P.filter(p=>p[3]>0).length;
-  return `<figure><svg viewBox="${x0-pad} ${y0-pad} ${x1-x0+2*pad} ${y1-y0+2*pad}" role="img" aria-label="${esc(label)}: spots shaded by macrophage content; ${pos} spots with NLRP3 marked">${P.map(p=>`<circle cx="${p[0]}" cy="${p[1]}" r="${r}" fill="var(--line)"/>`).join('')}${P.map(p=>{const o=Math.max(0,Math.min(1,(p[2]+.3)/2.5));return o>0.04?`<circle cx="${p[0]}" cy="${p[1]}" r="${r}" fill="var(--v)" fill-opacity="${o.toFixed(2)}"/>`:''}).join('')}${P.filter(p=>p[3]>0).map(p=>`<circle cx="${p[0]}" cy="${p[1]}" r="${r*.55}" fill="var(--ink)"/>`).join('')}</svg><figcaption><b>${esc(label)}</b> · ${P.length.toLocaleString()} spots, ${pos} with NLRP3 (black). Red = macrophage content.</figcaption></figure>`};
- $('maps').innerHTML=map('Right atrium · HCAHeartST10238251','Healthy right atrium')+map('Remodeled right atrium · 9A','Remodeled right atrium (atrial cardiomyopathy)');
- const fx=v=>(Math.log(Math.min(3,Math.max(.4,v)))-Math.log(.4))/(Math.log(3)-Math.log(.4))*100;
- const facs=[['Macrophage','Macrophage content'],['Heart muscle','Heart-muscle content'],['Fibrosis','Fibrosis']];
- const forest=(get)=>`<div class="dp">${facs.map(([k,l])=>`<div class="drow"><div class="small">${l}</div><div class="track"><span class="zero" style="left:${fx(1)}%;background:var(--ink);width:2px"></span>${secs.map(x=>{const v=get(x);return v&&v[k]?`<span class="dot d-${x.set.startsWith('Healthy')?'h':'c'}" title="${esc(x.name)}: ${v[k].rr}× (p=${v[k].p})" style="left:${fx(v[k].rr)}%"></span>`:''}).join('')}</div></div>`).join('')}<div class="ax"><div></div><div><span>0.4×</span><span>1× = no link</span><span>3×</span></div></div></div><div class="key"><span><i style="background:var(--g1)"></i>Healthy section</span><span><i style="background:var(--v)"></i>Remodeled section</span><span>One dot per section; NLRP3 change per standard deviation of each.</span></div>`;
- const macUp=secs.filter(x=>x.rr.Macrophage.rr>1).length,musDn=secs.filter(x=>x.rr['Heart muscle'].rr<=1.03).length,fibR=rem.map(x=>x.rr.Fibrosis.rr),fibSig=rem.filter(x=>x.rr.Fibrosis.rr>1&&x.rr.Fibrosis.p<0.05).length,fibH=hea.map(x=>x.rr.Fibrosis.rr);
- const ratio=secs.map(x=>x.mus>0?x.mac/x.mus:null).filter(v=>v);
- $('p4').innerHTML=`<div class="verdict v-no">Spatially, too: macrophages, not muscle</div><h3>What NLRP3 follows, section by section</h3>${forest(x=>x.rr)}<p class="stat">NLRP3 rises with macrophage content in all ${macUp} of ${secs.length} sections and never with heart muscle (≤1.03× in all ${musDn}). Spots richest in macrophages carry ${Math.round(Math.min(...ratio))}–${Math.round(Math.max(...ratio))}× more NLRP3 per read than muscle-rich spots. In the healthy sections, the atlas's own cell-type estimates agree (macrophages ${hea.map(x=>x.c2l?x.c2l.Macrophage.rr+'×':'').join(', ')}; heart muscle ${hea.map(x=>x.c2l?x.c2l['Heart muscle'].rr+'×':'').join(', ')}).</p>`;
- $('p5').innerHTML=`<div class="verdict v-warn">New lead: the fibrotic niche</div><h3>In remodeled atria, NLRP3 tracks fibrosis</h3><p>In the remodeled sections, NLRP3 is higher where there is more fibrosis, beyond what the spot's macrophage content explains: ${fibR.map(v=>v+'×').join(', ')} per standard deviation (${fibSig} of ${rem.length} significant). In the healthy sections it does not (${fibH.map(v=>v+'×').join(', ')}). IL-1β is mixed: higher with fibrosis in three remodeled sections, lower in one, and higher in one healthy section too, so it does not separate the groups.</p><p class="stat">Read this as a lead, not a result: neighbouring spots are not independent, so per-section p-values are optimistic; the remodeled and healthy sections come from different labs and chemistries; and a spot mixes several cells, so "NLRP3 in fibrotic spots" could mean activated macrophages there or a fibroblast state the single-nucleus atlases miss.</p>`;
- $('call').textContent='What this means for the fellowship: in human atria the NLRP3 sensor and IL-1β are made by macrophages, not by heart muscle or fibroblasts, and neither rises in established AF. Heart muscle does make the downstream parts (the enzyme, the pore, IL-18), so it could respond to inflammasome signals without making the sensor itself. The fellowship\'s engineered tissue contained heart muscle and fibroblasts only. If pressure drives AF through NLRP3, the cell to add is the macrophage.';
-
- const li=a=>a.map(x=>`<li><b>${esc(x[0])}</b><span class="small mut">${esc(x[1])}</span></li>`).join('');
- $('done').innerHTML=li([['Located the inflammasome in 147 human atria','NLRP3 and IL-1β RNA sit in macrophages in every atlas; heart muscle and fibroblasts are at the contamination level.'],['Built a contamination test','It separates leaked RNA from real expression, and it does find real heart-muscle expression of the enzyme, pore and IL-18.'],['Tested AF vs no AF','No inflammasome gene rises with AF in any cell type in 34 people.'],['Checked it in tissue sections','In 14 atrial sections, NLRP3 follows macrophages, not heart muscle, and in remodeled atria it concentrates in fibrotic areas.']]);
- $('next').innerHTML=li([['The fibrotic niche','Find which cells make NLRP3 in fibrotic patches of remodeled atria: single-cell-resolution spatial data (Xenium, CosMx) or deconvolving the remodeled sections against the atlases.'],['The afterload half','Find atrial cohorts with blood-pressure or hypertension records (the right-atrial cohorts may have them on request) and test whether macrophage NLRP3 tracks pressure.'],['Earlier disease','These are established AF; check postoperative or new-onset AF cohorts, where the 2018 study saw the strongest signal.']]);
- $('lab').innerHTML=li([['Add macrophages to the engineered tissue','The fellowship\'s load model with stem-cell-derived macrophages included, with and without NLRP3.'],['Protein, cell by cell','Stain human atria for NLRP3 together with a macrophage marker, to settle whether heart-muscle staining is macrophage signal.'],[money(C.left)+' left on the award','What remained at termination; the fellowship was in its final year.']]);
- $('built').textContent='Built '+D.built+'. Data: GEO GSE255612 and CZ CELLxGENE Census 2025-11-08.';
-}
-let G=[],shown=60;
-function table(){
- const q=$('q').value.trim().toLowerCase(),f=$('f').value;
- const rows=G.filter(g=>(f==='all'||(f==='orphan'&&g.orphan)||(f==='cardio'&&g.cardio))&&(!q||(g.code+g.id+' '+g.title+' '+g.org).toLowerCase().includes(q)))
-  .sort((a,b)=>(b.id===CHOSEN)-(a.id===CHOSEN)||(b.orphan-a.orphan)||(b.left||0)-(a.left||0));
- $('tbl').tBodies[0].innerHTML=rows.slice(0,shown).map(g=>`<tr class="${g.id===CHOSEN?'me':''}"><td>${esc(g.code+g.id)}${g.orphan?'':'<span class="tag">parent active</span>'}</td><td>${esc(g.title)}</td><td>${esc(g.org)}</td><td class="n">${money(g.left)}</td><td class="n">${g.pmid??''}</td><td class="n">${g.geo??''}</td></tr>`).join('');
- $('cnt').textContent=`Showing ${Math.min(shown,rows.length)} of ${rows.length}`;$('more').hidden=shown>=rows.length;
-}
-$('q').addEventListener('input',()=>{shown=60;table()});$('f').addEventListener('change',()=>{shown=60;table()});$('more').addEventListener('click',()=>{shown+=60;table()});
-fetch('data.json').then(r=>r.json()).then(render).catch(e=>{$('lede').insertAdjacentHTML('afterend','<p class="mut">Could not load results.</p>');console.error(e)});
-fetch('grants.json').then(r=>r.json()).then(d=>{G=d;table()}).catch(()=>{$('cnt').textContent='Could not load the grant table.'});
-}
-</script>
-</body>
+            <section>
+              <h2>What changes when we add macrophages?</h2>
+              <p>
+                Compare the proposed tissue model with a version that includes
+                macrophages under the same load. Staining human atrial tissue
+                for NLRP3 protein alongside cell markers would help locate the
+                sensor.
+              </p>
+              <p>
+                The atlases lack blood pressure measurements. RNA alone cannot
+                tell us whether the protein activates under strain.
+              </p>
+              <a
+                href="https://github.com/random-guy-05/unfinished/tree/main/data/analysis"
+                >Analysis files ↗</a
+              >
+              &nbsp;
+              <a href="https://doi.org/10.1161/CIRCULATIONAHA.118.035202"
+                >Prior work ↗</a
+              >
+            </section>
+          </div>
+          <figure class="viewer" id="viewer">
+            <div class="toolbar">
+              <b>Spatial transcriptomics</b
+              ><select id="section" aria-label="Tissue section">
+                <option>Remodeled</option>
+                <option>Healthy</option>
+              </select>
+            </div>
+            <div id="map"></div>
+            <div class="layers">
+              <label
+                ><input type="checkbox" id="immune" checked />Macrophage
+                signal</label
+              ><label
+                ><input type="checkbox" id="sensor" checked />NLRP3 RNA</label
+              >
+            </div>
+            <figcaption>
+              <b id="sample"></b>
+              <div id="description"></div>
+              <div id="probe" aria-live="polite">
+                Point to a spot to inspect its measurements.
+              </div>
+            </figcaption>
+          </figure>
+        </div>
+      </article>
+      <section id="grants" hidden>
+        <h2>Grant directory</h2>
+        <p>
+          Our notes cover 15 selected awards. Search by project, institution or
+          grant number. The broader candidate list also includes research
+          outside cardiology.
+        </p>
+        <div class="filters">
+          <input
+            id="q"
+            type="search"
+            placeholder="Search awards"
+            aria-label="Search awards"
+          /><select id="filter" aria-label="Filter awards">
+            <option>All review notes</option>
+            <option>Public data available</option>
+            <option>Partly feasible</option>
+            <option>Needs other resources</option>
+            <option>Broader candidate list</option>
+          </select>
+        </div>
+        <aside id="count" aria-live="polite"></aside>
+        <div id="list"></div>
+        <button id="more" hidden>Show more</button>
+      </section>
+    </main>
+    <footer>
+      <span>Unfinished &nbsp; / &nbsp; Blind Spot 2026</span
+      ><a href="https://grantwitness.org/nih">Grant Witness</a
+      ><a href="data.json">Study data</a><a href="grants.json">Candidate data</a
+      ><a
+        href="https://github.com/random-guy-05/unfinished/blob/main/AI_USAGE.md"
+        >AI disclosure</a
+      >
+    </footer>
+  </body>
 </html>
