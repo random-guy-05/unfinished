@@ -19,9 +19,11 @@ function render(D) {
   const A = D.af,
     cohorts = ["ellinor", "carebank", "periheart"],
     names = ["Ellinor", "CAREBANK", "PERIHEART"];
-  function draw() {
-    const k = $("section").selectedIndex,
-      P = Object.values(A.spatial.maps)[1 - k];
+  function draw(k) {
+    const P =
+      A.spatial.maps[
+        k ? "Right atrium · HCAHeartST10238251" : "Remodeled right atrium · 9A"
+      ];
     const [x, y] = [0, 1].map((i) => Math.min(...P.map((p) => p[i])));
     const [w, h] = [0, 1].map(
       (i) => Math.max(...P.map((p) => p[i])) - [x, y][i],
@@ -31,34 +33,30 @@ function render(D) {
         ...P.slice(1).map((p) => Math.hypot(p[0] - P[0][0], p[1] - P[0][1])),
       ) * 0.46;
     const circle = ([a, b, z, n], i) =>
-      `<circle cx="${a}" cy="${b}" r="${r}" fill="#ddd6d1"/><circle data-i="${i}" cx="${a}" cy="${b}" r="${r}" fill="#ed4829" opacity="${Math.min(1, Math.max(0, (z + 0.3) / 2.5))}"/>${n > 0 ? `<circle cx="${a}" cy="${b}" r="${r * 0.6}" class="rna" fill="#0a2141"/>` : ""}`;
-    $("map").innerHTML =
-      `<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Right atrium, macrophage signal in red and NLRP3 in plum" viewBox="${x - r * 2} ${y - r * 2} ${w + r * 4} ${h + r * 4}">${P.map(circle).join("")}</svg>`;
-    $("sample").textContent =
-      "Right atrium / " +
-      P.filter((p) => p[3] > 0).length +
-      " of " +
-      P.length.toLocaleString("en-US") +
-      " spots positive";
-    $("description").textContent = k
-      ? "Healthy tissue, Heart Cell Atlas HCAHeartST10238251"
-      : "Remodeled tissue, GSE331446 section 9A";
+      `<circle cx="${a}" cy="${b}" r="${r}" fill="#eee6e9"/><circle data-i="${i}" cx="${a}" cy="${b}" r="${r}" fill="#ce1557" opacity="${Math.min(1, Math.max(0, (z + 0.3) / 2.5))}"/>${n > 0 ? `<circle cx="${a}" cy="${b}" r="${r * 0.6}" class="rna" fill="#24203b"/>` : ""}`;
+    const title = k ? "Healthy right atrium" : "Remodeled right atrium";
+    const count = P.filter((p) => p[3] > 0).length;
+    const panel = document.createElement("div");
+    panel.innerHTML = `<h3>${title}</h3><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="${title}, ${count} spots positive for NLRP3" viewBox="${x - r * 2} ${y - r * 2} ${w + r * 4} ${h + r * 4}">${P.map(circle).join("")}</svg><strong>${count} of ${P.length.toLocaleString("en-US")} spots positive</strong><div>${k ? "Heart Cell Atlas, HCAHeartST10238251" : "GSE331446, section 9A"}</div>`;
+    $("map").append(panel);
     const reset = () =>
-      ($("probe").textContent = "Select a spot to see its measurements.");
+      ($("probe").textContent =
+        "Select a spot on either section to inspect its measurements.");
     reset();
-    $("map").onpointerleave = reset;
-    $("map").onpointermove = $("map").onclick = (e) => {
+    panel.onpointerleave = reset;
+    panel.onpointermove = panel.onclick = (e) => {
       const p = P[e.target.dataset.i];
       if (p)
         $("probe").textContent =
-          "Macrophage score " +
+          title +
+          "  /  Macrophage score " +
           p[2].toFixed(2) +
-          " SD   /   NLRP3 count " +
+          " SD  /  NLRP3 count " +
           p[3];
     };
   }
-  draw();
-  $("section").onchange = draw;
+  draw(1);
+  draw(0);
   function layers(e) {
     const other = $(e.target.id === "sensor" ? "immune" : "sensor");
     if (!e.target.checked) other.checked = true;
@@ -188,7 +186,9 @@ function route() {
         a.dataset.view === (dir ? "grants" : "study") ? "page" : "false",
       ),
     );
-  window.scrollTo(0, 0);
+  const target = $(location.hash.slice(1));
+  if (target && target.matches(".paper section")) target.scrollIntoView();
+  else window.scrollTo(0, 0);
 }
 window.addEventListener("hashchange", route);
 route();
@@ -198,3 +198,15 @@ load("data.json")
     $("map").textContent = "Could not load study data. Please reload the page.";
     console.error(e);
   });
+
+const anchors = [...document.querySelectorAll(".toc a")];
+function highlight() {
+  let current = anchors[0];
+  for (const a of anchors)
+    if ($(a.hash.slice(1)).getBoundingClientRect().top <= 120) current = a;
+  if (window.scrollY + innerHeight >= document.documentElement.scrollHeight - 2)
+    current = anchors.at(-1);
+  anchors.forEach((a) => a.classList.toggle("active", a === current));
+}
+window.addEventListener("scroll", highlight, { passive: true });
+highlight();

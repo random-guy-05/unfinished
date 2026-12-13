@@ -10,32 +10,62 @@
   <body>
     <header>
       <nav>
-        <a class="brand" href="#study">Unfinished<span>.</span></a
-        ><a data-view="study" href="#study">Case study</a
+        <a class="brand" href="#study"><span class="mark"></span>Unfinished</a
+        ><a data-view="study" href="#study">Study</a
         ><a data-view="grants" href="#grants">Grant directory</a
         ><a class="code" href="https://github.com/random-guy-05/unfinished"
-          >Source code ↗</a
+          >GitHub ↗</a
         >
       </nav>
     </header>
     <main>
       <article id="study">
         <div class="mast">
-          <div class="meta">
-            <strong>Cardiovascular research</strong>
-            <time>December 12, 2026</time>
-          </div>
-          <h1>Which cells carry NLRP3 in the human atrium?</h1>
+          <h1>Unfinished</h1>
           <p>
-            A UC Davis fellowship proposed studying inflammation in heart muscle
-            cells and fibroblasts. In three public datasets, macrophages
-            accounted for 62–78% of NLRP3 RNA. The model left those immune cells
-            out.
+            Revisiting an NIH heart research grant with public data. <br />Which
+            cells carry NLRP3 RNA in the human atrium?
           </p>
+          <ul>
+            <li><b>835,551</b> cells and nuclei</li>
+            <li><b>147</b> donors</li>
+            <li><b>4</b> studies</li>
+            <li><b>14</b> tissue sections</li>
+          </ul>
         </div>
         <div class="layout">
           <div class="paper">
-            <section>
+            <section id="summary">
+              <h2>Study overview</h2>
+              <p>
+                Macrophages accounted for 62–78% of NLRP3 RNA in three studies
+                of human atrial tissue. These immune cells were missing from the
+                tissue model proposed in a UC Davis fellowship on atrial
+                fibrillation.
+              </p>
+              <figure class="viewer" id="viewer">
+                <div id="map"></div>
+                <div class="layers">
+                  <label
+                    ><input type="checkbox" id="immune" checked />Macrophage
+                    signal</label
+                  ><label
+                    ><input type="checkbox" id="sensor" checked />NLRP3
+                    RNA</label
+                  >
+                </div>
+                <figcaption>
+                  <div id="probe" aria-live="polite"></div>
+                </figcaption>
+              </figure>
+              <aside>
+                Each point marks a sampling spot in the right atrium. Deeper
+                pink indicates a stronger macrophage signal. Dark dots mark
+                spots with detectable NLRP3 RNA. The sections come from
+                different studies and cannot establish a disease effect.
+              </aside>
+            </section>
+            <section id="fellowship">
               <h2>The fellowship</h2>
               <a
                 class="award"
@@ -65,7 +95,7 @@
                 experiments the lab completed.
               </aside>
             </section>
-            <section>
+            <section id="cells">
               <h2>RNA by cell type</h2>
               <p>
                 We analyzed 835,551 cells and nuclei from 147 people. Three
@@ -80,7 +110,7 @@
                 muscle group.
               </aside>
             </section>
-            <section>
+            <section id="background">
               <h2>Could stray RNA explain the muscle signal?</h2>
               <p>
                 RNA from immune cells can mix into other samples. We used six
@@ -101,7 +131,7 @@
                 </aside>
               </details>
             </section>
-            <section>
+            <section id="af">
               <h2>Did expression differ with AF?</h2>
               <p>
                 In the Ellinor study, we compared 18 people with established AF
@@ -118,7 +148,7 @@
                 disease onset.
               </aside>
             </section>
-            <section>
+            <section id="spatial">
               <h2>Where the signals overlap</h2>
               <p>
                 Eight of 14 sections had enough NLRP3 to analyze. In all eight,
@@ -133,7 +163,7 @@
               <div id="spatial"></div>
             </section>
 
-            <section>
+            <section id="next">
               <h2>What changes when we add macrophages?</h2>
               <p>
                 Compare the proposed tissue model with a version that includes
@@ -155,31 +185,15 @@
               >
             </section>
           </div>
-          <figure class="viewer" id="viewer">
-            <div class="toolbar">
-              <b>Spatial transcriptomics</b
-              ><select id="section" aria-label="Tissue section">
-                <option>Remodeled</option>
-                <option>Healthy</option>
-              </select>
-            </div>
-            <div id="map"></div>
-            <div class="layers">
-              <label
-                ><input type="checkbox" id="immune" checked />Macrophage
-                signal</label
-              ><label
-                ><input type="checkbox" id="sensor" checked />NLRP3 RNA</label
-              >
-            </div>
-            <figcaption>
-              <b id="sample"></b>
-              <div id="description"></div>
-              <div id="probe" aria-live="polite">
-                Point to a spot to inspect its measurements.
-              </div>
-            </figcaption>
-          </figure>
+          <aside class="toc">
+            <b>On this page</b><a href="#summary">Study overview</a
+            ><a href="#fellowship">The fellowship</a
+            ><a href="#cells">RNA by cell type</a
+            ><a href="#background">Background RNA</a
+            ><a href="#af">Atrial fibrillation</a
+            ><a href="#spatial">Tissue sections</a
+            ><a href="#next">Next experiment</a>
+          </aside>
         </div>
       </article>
       <section id="grants" hidden>
@@ -209,6 +223,14 @@
       </section>
     </main>
     <footer>
+      <div class="credit">
+        Cover micrograph of cardiac muscle by
+        <a
+          href="https://commons.wikimedia.org/wiki/File:Muscle_Tissue_Cardiac_Muscle_(27187637147).jpg"
+          >Berkshire Community College Bioscience Image Library</a
+        >
+        (CC0). The cover image is illustrative.
+      </div>
       <span>Unfinished &nbsp; / &nbsp; Blind Spot 2026</span
       ><a href="https://grantwitness.org/nih">Grant Witness</a
       ><a href="data.json">Study data</a><a href="grants.json">Candidate data</a
