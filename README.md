@@ -1,6 +1,6 @@
 # Unfinished
 
-[Explore the grant directory](https://random-guy-05.github.io/unfinished/#grants) · [Read the heart study](https://random-guy-05.github.io/unfinished/) · [PowerPoint](pitch/Unfinished_pitch.pptx) · [PDF](pitch/Unfinished_pitch.pdf)
+[Explore the grant directory](https://random-guy-05.github.io/unfinished/#grants) · [Read the heart study](https://random-guy-05.github.io/unfinished/)
 
 When I heard the Blind Spot Hackathon theme, “After the headlines,” I thought about the 2025 NIH funding cuts. I knew where to look up a grant and see how much money it had lost. I had a harder time finding out what someone could still do about the question the researchers had asked.
 
@@ -92,12 +92,10 @@ For the four-agency directory, [screen_all.py](scripts/screen_all.py) reads a Gr
 
 The repository also includes scripts from earlier investigations, including `analyze_gse266988.py` and `analyze_gse209664.py` (a lung grant), and the COVID-heart scripts (`analyze_maatz.py`, `process_delorey.py`, `analyze_covid_heart.py`, `klf2_checks.py`, `check_ts02.py`).
 
-## Hackathon materials
+## Credits and disclosure
 
-The [demo script](DEMO.md) follows the website. The [submission answers](SUBMISSION.md) cover the theme, project and background research. My [AI disclosure](AI_USAGE.md) explains how I used Claude Code and Codex.
+My [AI disclosure](AI_USAGE.md) explains how I used Claude Code and Codex.
 
-I started this project during Blind Spot Hackathon 2026 and brought in no pre-existing project code. The website uses Public Sans. The illustrations come from plates [493](https://commons.wikimedia.org/wiki/File:Gray493.png) and [496](https://commons.wikimedia.org/wiki/File:Gray496.png) of Gray’s Anatomy (1918).
-
-To rebuild the deck, install Node.js and LibreOffice, make sure `soffice` is on your PATH, then run `cd pitch && npm install && npm run build`.
+I started this project during Blind Spot Hackathon 2026 and brought in no pre-existing project code. The website uses Public Sans. The heart illustration comes from [plate 496 of Gray’s Anatomy (1918)](https://commons.wikimedia.org/wiki/File:Gray496.png).
 
 The code uses the [MIT license](LICENSE). The datasets retain their original licenses.

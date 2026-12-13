@@ -1,9 +1,0 @@
-{
-  "private": true,
-  "scripts": {
-    "build": "node deck.js"
-  },
-  "dependencies": {
-    "pptxgenjs": "4.0.1"
-  }
-}
