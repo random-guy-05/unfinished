@@ -49,7 +49,7 @@ Python (scanpy, anndata, pandas, statsmodels, scipy, matplotlib), CZ CELLxGENE C
 
 ## Before you submit
 
-- [ ] Fill in team name, names and contact here, in README.md, and on deck slides 1 and 12 (`pitch/build_deck.py`, then rebuild)
+- [ ] Fill in team name, names and contact here, in README.md, and on deck slides 1 and 12 (`[Team name]` in `pitch/deck.js`, then `cd pitch && npm i pptxgenjs && node deck.js`)
 - [ ] Record the demo video from DEMO.md, upload it (YouTube unlisted or Loom), paste the link here and in README.md
 - [ ] Open the live page and repo link in a private window to confirm they are public
 - [ ] Submit with time to spare and confirm receipt

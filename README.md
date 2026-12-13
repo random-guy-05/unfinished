@@ -106,7 +106,7 @@ scripts/         data pipeline and analyses (Python)
 data/analysis/   results from our run (JSON, CSV, logs)
 data/*.csv       grant candidates and the cardiology slice
 site/            the live page (static HTML + JSON)
-pitch/           deck (.pptx/.pdf), its build script, tissue map renders
+pitch/           deck (.pptx/.pdf), its build script (deck.js) and assets
 SUBMISSION.md    paste-ready submission text
 DEMO.md          2-minute demo video script
 AI_USAGE.md      which AI tools we used and how
@@ -118,7 +118,7 @@ See [AI_USAGE.md](AI_USAGE.md).
 
 ## Pre-existing code declaration
 
-None. All code, results, the page and the deck in this repository were written during the hackathon, on 2026-12-12. The deck uses Microsoft PowerPoint's built-in "Editorial" theme; the page uses Google Fonts. All data is public and credited above.
+None. All code, results, the page and the deck in this repository were written during the hackathon, on 2026-12-12. The deck uses Avenir Next (macOS system font); the page uses Google Fonts. All data is public and credited above.
 
 ## Team
 
