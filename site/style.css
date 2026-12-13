@@ -46,6 +46,12 @@ td:first-child,
 th:first-child {
   text-align: left;
 }
+#ratios {
+  margin-bottom: 0;
+}
+#ratios + details {
+  border-top: 0;
+}
 details {
   border-top: 1px solid #cfc8c4;
   padding: 15px 0;
