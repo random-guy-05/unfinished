@@ -13,3 +13,7 @@ __pycache__/
 .DS_Store
 .env
 .claude/
+!data/directory/
+data/directory/*.pkl
+node_modules
+pitch/node_modules
