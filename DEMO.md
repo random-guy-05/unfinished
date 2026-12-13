@@ -1,57 +1,51 @@
-# Unfinished | Blind Spot demo
+# Unfinished demo
 
-Record the [live app](https://random-guy-05.github.io/unfinished/). Use the slide numbers to follow the PowerPoint notes. Only the quoted paragraphs are spoken. Aim to finish by 1:55.
+Start on the [homepage](https://random-guy-05.github.io/unfinished/). The italic lines are screen cues. Aim to finish by 1:55 so the judges hear the ending.
 
-## 0:00 / Slide 1
+### 0:00 · Homepage
 
-Start on the Unfinished homepage. Keep the heart illustration visible.
+*Leave the heart illustration on screen.*
 
-> Hi, my name’s Arnav Mana. When I heard Blind Spot’s theme, “After the headlines,” I thought about the NIH funding cuts. I wanted to know what happened to the experiments those grants were supposed to fund.
+Hi, my name’s Arnav Mana. When I heard Blind Spot’s theme, “After the headlines,” I thought about the NIH funding cuts. I wanted to know what happened to the experiments those grants were supposed to pay for.
 
-## 0:17 / Slide 2
+### 0:18 · Grant directory
 
-Open Grant directory. Expand a review to show how the team assessed feasibility.
+*Open Grant directory. Select Partly feasible and expand a result.*
 
-> I’ve used public heart data in my own research. That got me wondering how much of a grant proposal we could actually test with data we already have.
+I’ve used public data in my own heart research. So I wondered, how many of those questions could we work on with data someone’s already collected?
 
-## 0:30 / Slide 3
+That’s how Unfinished started.
 
-Select Partly feasible, then return to All review notes. Search HL168956 and expand the UC Davis result.
+### 0:33 · Find the fellowship
 
-> That’s how we came up with Unfinished. We reviewed all 2,951 still-cut grants. For 210, public data could answer at least part of a research question. Here’s what comes up when I search for this UC Davis fellowship.
+*Switch back to All review notes. Search for `HL168956` and open the result.*
 
-## 0:47 / Slide 4
+We reviewed almost three thousand grants. For 210 of them, we found a way to tackle at least part of a research question.
 
-Return to Investigation. Click Grant record and show the proposed model.
+Here’s one we tried ourselves.
 
-> The team wanted to know if strain on the heart activates an inflammation sensor called NLRP3. We asked which cells carry its RNA.
+### 0:47 · The proposed experiment
 
-## 0:58 / Slide 5
+*Click Investigation, then Grant record.*
 
-Click RNA by cell type. Move the pointer along the red bars.
+This UC Davis team wanted to know whether stretching heart tissue switches on an inflammation sensor called NLRP3. They planned to build that tissue using heart muscle cells and fibroblasts.
 
-> Look at the red bars. Most of that RNA was in immune cells called macrophages. The team’s proposed heart model didn’t include them.
+### 1:02 · RNA by cell type
 
-## 1:09 / Slide 6
+*Scroll down to the chart. Point to the red part of each bar.*
 
-Point to the narrow blue segment, then open Background RNA to show the donor comparison.
+So which cells actually carry the RNA for that sensor? We looked at data from 147 people. In all three studies you see here, most of it showed up in macrophages.
 
-> See that little blue sliver? Even that much RNA in heart muscle could be explained by stray RNA from immune cells.
+Those are immune cells. The model didn’t include them.
 
-## 1:19 / Slide 7
+### 1:22 · Tissue maps
 
-Open Tissue maps. Turn Macrophage signal off, then on as you speak. Keep NLRP3 RNA checked.
+*Scroll to the maps. Leave NLRP3 RNA checked and turn Macrophage signal off, then back on.*
 
-> Watch what happens when I turn the red layer back on. The dark dots, where we detected NLRP3, tend to cluster in areas rich in macrophages.
+The dark dots mark NLRP3 RNA. When I turn the orange layer back on, you can see how often those dots land in areas rich in macrophages.
 
-## 1:31 / Slide 8
+### 1:40 · Next experiment
 
-Click Atrial fibrillation and expand the 32 comparisons.
+*Scroll to the last section. Pause on the proposed experiment.*
 
-> We also compared people with and without atrial fibrillation. We didn’t find a statistically significant difference.
-
-## 1:39 / Slide 9
-
-Click Next experiment. End on the proposed comparison and the links to the analysis.
-
-> RNA can’t tell us whether the sensor switches on. So I’d test the same tissue with and without macrophages. That’s why we built Unfinished. You can start with a grant number and leave with an experiment to try.
+RNA can’t tell us whether the sensor switches on. So here’s what I’d try next. Stretch two tissue samples equally, add macrophages to just one, and see what changes.
