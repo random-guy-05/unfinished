@@ -1,0 +1,38 @@
+# Reproducing Unfinished
+
+[Project overview](../README.md) · [Saved analyses](../data/analysis/) · [Review decisions](../data/directory/)
+
+Run commands from the repository root.
+
+
+You can inspect the [saved results and logs](../data/analysis/) without downloading the roughly 10 GB of raw data. To rerun the analyses, put the required inputs under `data/`. Some scripts fetch data directly. Others expect the files listed below.
+
+| Data | Where | Used by |
+|---|---|---|
+| Grant Witness NIH table | https://grantwitness.org/nih (CSV export in `data/nih-grants-all.csv`) | `filter.py`, `score.py`, `cardio_funnel.py` |
+| NIH RePORTER | https://api.reporter.nih.gov/ | `reporter.py`, `reporter_batch.py` |
+| PubMed / GEO links | NCBI E-utilities | `link.py`, `geo_summary.py`, `provenance.py` |
+| Ellinor lab left atria, 34 people, AF vs no AF | [GSE255612](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE255612) | `load_gse255612.py` |
+| Hulsmans 2023, CAREBANK and PERIHEART | CZ CELLxGENE Census `2025-11-08` (dataset IDs in `pull_af_census.py`) | `pull_af_census.py` |
+| Heart Cell Atlas Visium, healthy atria | CELLxGENE datasets `adf0db98-05e8-4834-8ae5-a93e91f56fce`, `affa05cf-6f7a-4868-87d9-a33664680139` ([Kanemaru et al., *Nature* 2023](https://doi.org/10.1038/s41586-023-06311-1)) in `data/spatial/` | `analyze_spatial.py` |
+| Remodeled right atrial appendage, Visium | [GSE331446](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE331446) in `data/spatial/GSE331446/` | `analyze_spatial.py` |
+| COVID-19 autopsy hearts (second grant) | [GSE171668](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE171668), CELLxGENE | `process_delorey.py`, `analyze_covid_heart.py` |
+
+```bash
+python -m venv .venv && source .venv/bin/activate
+pip install -r requirements.txt
+
+# Screen the NIH awards
+python scripts/filter.py && python scripts/reporter_batch.py && python scripts/score.py
+python scripts/link.py && python scripts/provenance.py && python scripts/cardio_funnel.py
+
+# Analyze the UC Davis research question
+python scripts/pull_af_census.py
+python scripts/load_gse255612.py
+python scripts/analyze_af.py        # -> data/analysis/af_*.json
+python scripts/analyze_spatial.py   # -> data/analysis/spatial_nlrp3.json
+```
+
+For the four-agency directory, [screen_all.py](../scripts/screen_all.py) reads a Grant Witness CSV for each agency. [build_directory.py](../scripts/build_directory.py) combines the screening results and review decisions. To rebuild the site from the saved results and review notes, run `python scripts/build_site_af.py`. This uses the [saved directory](../data/directory/directory.json) and does not require the raw agency exports. The separate [candidate exporter](../scripts/export.py) requires the original NIH export and scored grants.
+
+The repository also includes scripts from earlier investigations, including `analyze_gse266988.py` and `analyze_gse209664.py` (a lung grant), and the COVID-heart scripts (`analyze_maatz.py`, `process_delorey.py`, `analyze_covid_heart.py`, `klf2_checks.py`, `check_ts02.py`).

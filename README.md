@@ -2,6 +2,12 @@
 
 [Explore the grant directory](https://random-guy-05.github.io/unfinished/#grants) · [Read the heart study](https://random-guy-05.github.io/unfinished/)
 
+Which questions can researchers still investigate with public data after a grant loses funding? This project pairs a review of 2,951 disrupted awards with a study of NLRP3 expression in human atrial tissue.
+
+[Study findings](#what-we-checked) · [Directory criteria](#whats-in-the-directory) · [Reproduction guide](docs/reproduction.md) · [AI disclosure](AI_USAGE.md)
+
+## Why I started
+
 When I heard the Blind Spot Hackathon theme, “After the headlines,” I thought about the 2025 NIH funding cuts. I knew where to look up a grant and see how much money it had lost. I had a harder time finding out what someone could still do about the question the researchers had asked.
 
 I’d used public datasets in my own heart research, so I started there.
@@ -50,47 +56,17 @@ Our original NIH search covered 5,590 awards affected by funding disruptions, in
 
 ## Run the website locally
 
-The site reads the JSON files already in this repository. From the project root, run the following command and open [localhost:8000](http://localhost:8000/).
+The site reads the JSON files already in this repository. From the project root, run the following command and open [localhost:8000](http://127.0.0.1:8000/).
 
 ```bash
-python -m http.server -d site 8000
+python3 -m http.server 8000 --bind 127.0.0.1 --directory site
 ```
 
 The [GitHub Pages workflow](.github/workflows/pages.yml) publishes the contents of `site/`.
 
-## Check the analysis
+## Check the published data
 
-You can inspect the [saved results and logs](data/analysis/) without downloading the roughly 10 GB of raw data. To rerun the analyses, put the required inputs under `data/`. Some scripts fetch data directly. Others expect the files listed below.
-
-| Data | Where | Used by |
-|---|---|---|
-| Grant Witness NIH table | https://grantwitness.org/nih (CSV export in `data/nih-grants-all.csv`) | `filter.py`, `score.py`, `cardio_funnel.py` |
-| NIH RePORTER | https://api.reporter.nih.gov/ | `reporter.py`, `reporter_batch.py` |
-| PubMed / GEO links | NCBI E-utilities | `link.py`, `geo_summary.py`, `provenance.py` |
-| Ellinor lab left atria, 34 people, AF vs no AF | [GSE255612](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE255612) | `load_gse255612.py` |
-| Hulsmans 2023, CAREBANK and PERIHEART | CZ CELLxGENE Census `2025-11-08` (dataset IDs in `pull_af_census.py`) | `pull_af_census.py` |
-| Heart Cell Atlas Visium, healthy atria | CELLxGENE datasets `adf0db98-05e8-4834-8ae5-a93e91f56fce`, `affa05cf-6f7a-4868-87d9-a33664680139` ([Kanemaru et al., *Nature* 2023](https://doi.org/10.1038/s41586-023-06311-1)) in `data/spatial/` | `analyze_spatial.py` |
-| Remodeled right atrial appendage, Visium | [GSE331446](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE331446) in `data/spatial/GSE331446/` | `analyze_spatial.py` |
-| COVID-19 autopsy hearts (second grant) | [GSE171668](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE171668), CELLxGENE | `process_delorey.py`, `analyze_covid_heart.py` |
-
-```bash
-python -m venv .venv && source .venv/bin/activate
-pip install -r requirements.txt
-
-# Screen the NIH awards
-python scripts/filter.py && python scripts/reporter_batch.py && python scripts/score.py
-python scripts/link.py && python scripts/provenance.py && python scripts/cardio_funnel.py
-
-# Analyze the UC Davis research question
-python scripts/pull_af_census.py
-python scripts/load_gse255612.py
-python scripts/analyze_af.py        # -> data/analysis/af_*.json
-python scripts/analyze_spatial.py   # -> data/analysis/spatial_nlrp3.json
-```
-
-For the four-agency directory, [screen_all.py](scripts/screen_all.py) reads a Grant Witness CSV for each agency. [build_directory.py](scripts/build_directory.py) combines the screening results and review decisions. To rebuild the site from the saved results and review notes, run `python scripts/build_site_af.py`. This uses the [saved directory](data/directory/directory.json) and does not require the raw agency exports. The separate [candidate exporter](scripts/export.py) requires the original NIH export and scored grants.
-
-The repository also includes scripts from earlier investigations, including `analyze_gse266988.py` and `analyze_gse209664.py` (a lung grant), and the COVID-heart scripts (`analyze_maatz.py`, `process_delorey.py`, `analyze_covid_heart.py`, `klf2_checks.py`, `check_ts02.py`).
+Run `python3 scripts/check_site.py` to compare the site with the saved grant reviews. This check uses the Python standard library and requires no downloads. The [reproduction guide](docs/reproduction.md) covers the larger datasets, analysis scripts and site rebuild.
 
 ## Credits and disclosure
 
