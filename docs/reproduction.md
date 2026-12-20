@@ -33,6 +33,15 @@ python scripts/analyze_af.py        # -> data/analysis/af_*.json
 python scripts/analyze_spatial.py   # -> data/analysis/spatial_nlrp3.json
 ```
 
-For the four-agency directory, [screen_all.py](../scripts/screen_all.py) reads a Grant Witness CSV for each agency. [build_directory.py](../scripts/build_directory.py) combines the screening results and review decisions. To rebuild the site from the saved results and review notes, run `python scripts/build_site_af.py`. This uses the [saved directory](../data/directory/directory.json) and does not require the raw agency exports. The separate [candidate exporter](../scripts/export.py) requires the original NIH export and scored grants.
+For the four-agency directory, [screen_all.py](../scripts/screen_all.py) reads a Grant Witness CSV for each agency. [build_directory.py](../scripts/build_directory.py) combines the screening results and review decisions. To rebuild the site from the saved results and review notes, run `python scripts/build_site_af.py`. This uses the [saved directory](../data/directory/directory.json) and does not require the raw agency exports. The build preserves the original analysis date (2026-12-12). Use `--snapshot-date YYYY-MM-DD` for a new analysis. The separate candidate list in `site/grants.json` stays independent of the analysis build.
+
+To compare every byte of the published analysis and validate the grant directory without writing files, run
+
+```sh
+python scripts/build_site_af.py --check
+python scripts/check_site.py
+```
+
+To preview the JSON elsewhere, use `python scripts/build_site_af.py --output-dir /tmp/unfinished-preview`. The separate [candidate exporter](../scripts/export.py) requires the original NIH export and scored grants.
 
 The repository also includes scripts from earlier investigations, including `analyze_gse266988.py` and `analyze_gse209664.py` (a lung grant), and the COVID-heart scripts (`analyze_maatz.py`, `process_delorey.py`, `analyze_covid_heart.py`, `klf2_checks.py`, `check_ts02.py`).
