@@ -1,6 +1,5 @@
 """Robustness of the KLF2 drop: genome-wide null (where does KLF2 rank among all endothelial genes?), specificity panel, clinical links."""
-import os, sys, numpy as np, pandas as pd, scanpy as sc, scipy.sparse as sp, warnings
-from scipy import stats
+import os, numpy as np, pandas as pd, scanpy as sc, scipy.sparse as sp, warnings
 warnings.filterwarnings('ignore')
 W=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 def pb_all(a,key):

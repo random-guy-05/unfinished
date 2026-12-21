@@ -3,7 +3,7 @@ Unit = donor. Endothelial pseudobulk = log1p(mean CP10k over endothelial nuclei)
 COVID autopsy cohorts: Delorey 2021 (Broad, GSE171668) and COVID Tissue Atlas heart (CZ Biohub, eLife 2023).
 Comparators: healthy donor hearts (Reichart 2022; Heart Cell Atlas, Litvinukova 2020), GTEx postmortem hearts (Eraslan 2022),
 dilated cardiomyopathy (Reichart 2022), one CZ Biohub control heart (Tabula Sapiens TS02)."""
-import os, sys, json, numpy as np, pandas as pd, scanpy as sc, scipy.sparse as sp, warnings
+import os, sys, numpy as np, pandas as pd, scanpy as sc, scipy.sparse as sp, warnings
 from scipy import stats
 warnings.filterwarnings('ignore')
 sys.path.insert(0, os.path.dirname(__file__)); from programs import SETS, GENES, QUIESCENCE

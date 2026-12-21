@@ -1,5 +1,5 @@
 """Merge Grant Witness + RePORTER + NCBI links; decide which grants are truly orphaned and have public data."""
-import pandas as pd, json, re
+import pandas as pd, json
 d=pd.read_csv('data/nih-grants-all.csv')
 d=d[(d['Current Status']=='Disrupted')&~d['Activity Code'].str.match(r'^(T|F|K|R25|R13|D43)')].drop_duplicates('Award ID').copy()
 L=json.load(open('data/link_cache.json')); R=json.load(open('data/reporter_cache.json'))

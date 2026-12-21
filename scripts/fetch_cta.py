@@ -1,5 +1,5 @@
 """COVID Tissue Atlas heart (CZ Biohub; eLife 2023) via its public cellxgene API: endothelial nuclei x program genes."""
-import sys, os, numpy as np, pandas as pd
+import sys, os, pandas as pd
 sys.path.insert(0, os.path.dirname(__file__)); import cta_api as A; from programs import GENES
 W=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 o=pd.read_parquet(f'{W}/data/census/cta_heart_obs.parquet')

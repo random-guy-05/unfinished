@@ -1,6 +1,6 @@
 """Screen every still-cut grant (NIH, NSF, CDC, AHRQ on Grant Witness) for aims that public data could answer.
 Writes data/directory/screen.csv: one row per grant with keyword signal counts and a screening score."""
-import os, re, pandas as pd
+import os, pandas as pd
 W = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OMICS = r'single[- ]cell|scrna|snrna|rna[- ]?seq|transcriptom\w*|atac[- ]seq|proteom\w*|metabolom\w*|gwas|genome[- ]wide|whole[- ]genome|exome|methylation|epigenom\w*|microbiome|metagenom\w*|polygenic'
 PUB = (r'nhanes|\bnhis\b|brfss|\bmeps\b|\bpsid\b|health and retirement study|nlsy|american community survey|census data|cdc wonder|\bseer\b|\btcga\b|gtex|'

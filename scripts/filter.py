@@ -1,4 +1,4 @@
-import pandas as pd, re
+import pandas as pd
 d=pd.read_csv('data/nih-grants-all.csv')
 d=d[d['Current Status']=='Disrupted'].copy()
 txt=(d['Grant Title'].fillna('')+' '+d['Grant Abstract'].fillna('')+' '+d['Public Health Relevance'].fillna('')).str.lower()

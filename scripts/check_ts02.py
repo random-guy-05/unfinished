@@ -1,6 +1,6 @@
 """Is the CZ Biohub control heart (TS02 = Tabula Sapiens donor) low in flow/BMP genes because of the donor or the processing?
 Compare Tabula Sapiens' own heart endothelial cells (Census) by donor and suspension type."""
-import cellxgene_census as cc, numpy as np, pandas as pd, scipy.sparse as sp
+import cellxgene_census as cc, numpy as np, pandas as pd
 G=['KLF2','KLF4','ID1','ID3','KANK3','RGCC','PECAM1']
 c=cc.open_soma(census_version="2025-11-08")
 a=cc.get_anndata(c,"Homo sapiens",obs_value_filter="dataset_id == '5a11f879-d1ef-458a-910c-9b0bdfca5ebf' and tissue_general == 'heart'",

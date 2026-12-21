@@ -1,5 +1,5 @@
 """GSE255612 (Ellinor lab, Nat Commun 2024): 34 human left atria, 18 AF / 16 control. Matrix -> h5ad with author metadata (subset to genes of interest + totals)."""
-import os, sys, numpy as np, pandas as pd, scipy.io, scipy.sparse as sp, anndata as ad, gzip
+import os, sys, numpy as np, pandas as pd, scipy.io, anndata as ad
 sys.path.insert(0, os.path.dirname(__file__)); from af_genes import GENES
 W=os.path.dirname(os.path.dirname(os.path.abspath(__file__))); D=f'{W}/data/geo/GSE255612'
 m=pd.read_csv(f'{D}/GSE255612_AF_snRNA_MetaData.txt.gz',sep='\t',skiprows=[1],low_memory=False).set_index('NAME')

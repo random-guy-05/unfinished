@@ -1,5 +1,5 @@
 """Cardiology slice of the Grant Witness NIH table: restoration rate, orphan status, papers, own data."""
-import pandas as pd, json, re
+import pandas as pd, json
 raw = pd.read_csv('data/nih-grants-all.csv')
 u = raw.drop_duplicates('Award ID').copy()
 txt = (u['Grant Title'].fillna('') + ' ' + u['Grant Abstract'].fillna('')).str.lower()

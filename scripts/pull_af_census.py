@@ -1,5 +1,5 @@
 """Atrial replication data from CZ CELLxGENE Census: Hulsmans 2023 (AF vs control left atrium) and large atrial atlases for localization."""
-import sys, os, cellxgene_census as cc, pandas as pd
+import sys, os, cellxgene_census as cc
 sys.path.insert(0, os.path.dirname(__file__)); from af_genes import GENES
 W=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 c=cc.open_soma(census_version="2025-11-08")

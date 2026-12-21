@@ -1,5 +1,5 @@
 """Link disrupted NIH grants -> PubMed papers -> GEO / SRA datasets (NCBI E-utilities)."""
-import pandas as pd, json, time, urllib.parse, os, re, sys, subprocess
+import pandas as pd, json, time, urllib.parse, os, subprocess
 E='https://eutils.ncbi.nlm.nih.gov/entrez/eutils/'
 CACHE='data/link_cache.json'
 cache=json.load(open(CACHE)) if os.path.exists(CACHE) else {}
