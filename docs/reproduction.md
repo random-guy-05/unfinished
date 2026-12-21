@@ -47,6 +47,12 @@ To preview the JSON elsewhere, use `python scripts/build_site_af.py --output-dir
 
 The repository also includes scripts from earlier investigations, including `analyze_gse266988.py` and `analyze_gse209664.py` (a lung grant), and the COVID-heart scripts (`analyze_maatz.py`, `process_delorey.py`, `analyze_covid_heart.py`, `klf2_checks.py`, `check_ts02.py`).
 
+## GSE209664 lung data
+
+Place the Seurat object at `data/geo/GSE209664/obj.rds`. From the repository root, run `Rscript scripts/extract_gse209664.R` with SeuratObject and Matrix installed. The script selects cells labeled `endothelium` and writes counts, gene names and cell metadata to `data/geo/GSE209664/ec/` for `scripts/analyze_gse209664.py`.
+
+Run `Rscript tests/test_endothelial_cells.R` to check cell ordering and missing labels on synthetic counts.
+
 ## Grant counts
 
 The **Broader candidate list** opens a separate [632-record file](../site/grants.json) from an earlier search. It includes publication and dataset counts. Don’t add those records to the 2,951 reviews.
