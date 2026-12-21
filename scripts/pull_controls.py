@@ -1,7 +1,6 @@
 # Pull endothelial nuclei from healthy (and DCM) heart atlases in CELLxGENE Census
-import cellxgene_census as cc, pandas as pd
+import cellxgene_census as cc
 c=cc.open_soma(census_version="2025-11-08")
-o=pd.read_parquet('data/census/heart_obs_all.parquet')
 DS={'reichart':'1062c0f2-2a44-4cf9-a7c8-b5ed58b4728d','hca':'572f3f3e-d3e4-4d13-8e2b-88215e508481','gtex':'4ed927e9-c099-49af-b8ce-a2652d069333'}
 for k,d in DS.items():
     vf=f"dataset_id == '{d}' and tissue in ['heart left ventricle','apex of heart','anterior wall of left ventricle']"
