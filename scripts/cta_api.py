@@ -1,6 +1,11 @@
 """Minimal client for a cellxgene v1 server (COVID Tissue Atlas heart, CZ Biohub)."""
 
-import flatbuffers, numpy as np, json, subprocess, urllib.parse
+import json
+import subprocess
+from urllib.parse import quote
+
+import flatbuffers
+import numpy as np
 from flatbuffers import table, number_types as N
 
 BASE = "https://cta.ds.czbiohub.org/heart/api/v0.2"
@@ -14,58 +19,56 @@ def _get(path):
     ).stdout
 
 
-def _tab(buf, pos):
-    t = table.Table(buf, pos)
-    return t
+def _field(record, slot):
+    return record.Offset(4 + 2 * slot)
 
 
-def _field_off(t, slot):
-    return t.Offset(4 + 2 * slot)
-
-
-def _typed(t, type_slot, val_slot):
-    o = _field_off(t, type_slot)
-    ty = t.Get(N.Uint8Flags, o + t.Pos) if o else 0
-    o2 = _field_off(t, val_slot)
-    if not o2:
+def _typed(record, type_slot, value_slot):
+    offset = _field(record, value_slot)
+    if not offset:
         return None
-    sub = table.Table(t.Bytes, 0)
-    t.Union(sub, o2)
-    o3 = sub.Offset(4)
-    if not o3:
+    values = table.Table(record.Bytes, 0)
+    record.Union(values, offset)
+    vector = _field(values, 0)
+    if not vector:
         return np.array([])
-    n = sub.VectorLen(o3)
-    start = sub.Vector(o3)
-    dt = {1: np.float32, 2: np.int32, 3: np.uint32, 4: np.float64, 5: np.uint8}[ty]
-    arr = np.frombuffer(bytes(sub.Bytes[start : start + n * np.dtype(dt).itemsize]), dtype=dt)
-    return json.loads(arr.tobytes().decode()) if ty == 5 else arr
+
+    tag = record.GetSlot(4 + 2 * type_slot, 0, N.Uint8Flags)
+    start = values.Vector(vector)
+    count = values.VectorLen(vector)
+    if tag == 5:
+        return json.loads(values.Bytes[start : start + count])
+    dtype = {1: np.float32, 2: np.int32, 3: np.uint32, 4: np.float64}[tag]
+    return np.frombuffer(values.Bytes, dtype=dtype, count=count, offset=start)
 
 
 def decode(buf):
-    buf = bytearray(buf)
+    """Read the column vectors and optional index from a cellxgene matrix."""
+    buf = bytes(buf)
     root = flatbuffers.encode.Get(N.UOffsetTFlags.packer_type, buf, 0)
-    m = table.Table(buf, root)
-    o = _field_off(m, 2)
-    cols = []
-    n = m.VectorLen(o)
-    vec = m.Vector(o)
-    for i in range(n):
-        cpos = m.Indirect(vec + 4 * i)
-        c = table.Table(buf, cpos)
-        cols.append(_typed(c, 0, 1))
-    idx = _typed(m, 3, 4)
-    return cols, idx
+    matrix = table.Table(buf, root)
+    columns = _field(matrix, 2)
+    start = matrix.Vector(columns)
+    result = []
+    for i in range(matrix.VectorLen(columns)):
+        column = table.Table(buf, matrix.Indirect(start + 4 * i))
+        result.append(_typed(column, 0, 1))
+    return result, _typed(matrix, 3, 4)
+
+
+def _annotation(axis, name):
+    columns, _ = decode(_get(f"/annotations/{axis}?annotation-name={quote(name)}"))
+    return columns[0]
 
 
 def obs(name):
-    return decode(_get("/annotations/obs?annotation-name=" + urllib.parse.quote(name)))[0][0]
-
-
-def genes(names):
-    q = "&".join("var:name_0=" + urllib.parse.quote(g) for g in names)
-    cols, idx = decode(_get("/data/var?" + q))
-    return cols, idx
+    return _annotation("obs", name)
 
 
 def var(name):
-    return decode(_get("/annotations/var?annotation-name=" + urllib.parse.quote(name)))[0][0]
+    return _annotation("var", name)
+
+
+def genes(names):
+    query = "&".join("var:name_0=" + quote(name) for name in names)
+    return decode(_get("/data/var?" + query))
