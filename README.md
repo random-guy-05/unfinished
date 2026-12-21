@@ -70,7 +70,7 @@ Run `python3 scripts/check_site.py` to compare the site with the saved grant rev
 
 ## Credits and disclosure
 
-My [AI disclosure](AI_USAGE.md) explains how I used Claude Code and Codex.
+Claude Code wrote and ran most of the analysis code. The [AI disclosure](AI_USAGE.md) details my contributions and how I used Codex.
 
 I started this project during Blind Spot Hackathon 2026 and brought in no pre-existing project code. The website uses Public Sans. The heart illustration comes from [plate 496 of Gray’s Anatomy (1918)](https://commons.wikimedia.org/wiki/File:Gray496.png).
 
