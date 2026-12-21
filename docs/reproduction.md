@@ -2,10 +2,7 @@
 
 [Project overview](../README.md) · [Saved analyses](../data/analysis/) · [Review decisions](../data/directory/)
 
-Run commands from the repository root.
-
-
-You can inspect the [saved results and logs](../data/analysis/) without downloading the roughly 10 GB of raw data. To rerun the analyses, put the required inputs under `data/`. Some scripts fetch data directly. Others expect the files listed below.
+Run commands from the repository root. Inspect the saved results without downloading the roughly 10 GB of raw data. To rerun the analyses, put the required inputs under `data/`. Some scripts fetch data directly. Others expect the files listed below.
 
 | Data | Where | Used by |
 |---|---|---|
@@ -45,3 +42,9 @@ python scripts/check_site.py
 To preview the JSON elsewhere, use `python scripts/build_site_af.py --output-dir /tmp/unfinished-preview`. The separate [candidate exporter](../scripts/export.py) requires the original NIH export and scored grants.
 
 The repository also includes scripts from earlier investigations, including `analyze_gse266988.py` and `analyze_gse209664.py` (a lung grant), and the COVID-heart scripts (`analyze_maatz.py`, `process_delorey.py`, `analyze_covid_heart.py`, `klf2_checks.py`, `check_ts02.py`).
+
+## Grant counts
+
+The **Broader candidate list** opens a separate [632-record file](../site/grants.json) from an earlier search. It includes publication and dataset counts. Don’t add those records to the 2,951 reviews.
+
+Our original NIH search covered 5,590 awards affected by funding disruptions, including 383 related to heart research. The [saved analysis](../data/analysis/cardio_funnel.json) counted 43 heart awards still disrupted. Applying the same criteria to the [cardiovascular export](../data/cardio_disrupted_all.csv) gives 45 unique awards. We don’t have the original full export to reconcile that difference.
