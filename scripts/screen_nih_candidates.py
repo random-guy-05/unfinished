@@ -1,4 +1,5 @@
 import pandas as pd
+from grant_cohort import EXCLUDED_ACTIVITIES
 
 grants = pd.read_csv("data/nih-grants-all.csv")
 grants = grants[grants["Current Status"] == "Disrupted"].copy()
@@ -18,9 +19,9 @@ assays = {
 }
 for label, pattern in {**topics, **assays}.items():
     grants[label] = description.str.count(pattern)
-grants["wet_only"] = grants["Activity Code"].str.match(r"^(T|F|K|R25|R13|D43)")
+excluded = grants["Activity Code"].str.match(EXCLUDED_ACTIVITIES)
 candidates = grants[
-    ((grants.cardiac > 0) | (grants.dev > 0)) & (grants.omics > 0) & (~grants.wet_only)
+    ((grants.cardiac > 0) | (grants.dev > 0)) & (grants.omics > 0) & (~excluded)
 ].copy()
 candidates["score"] = (
     candidates.cardiac.clip(0, 5)

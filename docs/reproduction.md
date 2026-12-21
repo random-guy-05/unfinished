@@ -30,9 +30,13 @@ python scripts/cardio_funnel.py
 # Analyze the UC Davis research question
 python scripts/pull_af_census.py
 python scripts/load_gse255612.py
-python scripts/analyze_af.py        # -> data/analysis/af_*.json
+python scripts/analyze_af.py ellinor carebank hulsmans periheart
 python scripts/analyze_spatial.py   # -> data/analysis/spatial_nlrp3.json
 ```
+
+The atrial analysis requires one or more study names. It checks all input paths before writing results. The 20-nucleus minimum applies to donor-level expression summaries. Pooled tissue shares include every nucleus. When every observation has the same value, the two-sided rank test returns 1 because every permutation ties.
+
+Run `python -m unittest discover -s tests` for synthetic donor and grant checks. The grant tests simulate RePORTER and NCBI responses without contacting either service.
 
 For the four-agency directory, [screen_agency_grants.py](../scripts/screen_agency_grants.py) reads a Grant Witness CSV for each agency. [build_directory.py](../scripts/build_directory.py) combines the screening results and review decisions. To rebuild the site from the saved results and review notes, run `python scripts/build_site_af.py`. This uses the [saved directory](../data/directory/directory.json) and does not require the raw agency exports. The build preserves the original analysis date (2026-12-12). Use `--snapshot-date YYYY-MM-DD` for a new analysis. The separate candidate list in `site/grants.json` stays independent of the analysis build.
 

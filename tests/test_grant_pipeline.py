@@ -4,6 +4,7 @@ import json
 import os
 import runpy
 import subprocess
+import sys
 import tempfile
 import unittest
 from pathlib import Path
@@ -24,7 +25,8 @@ class GrantPipelineTests(unittest.TestCase):
             previous = Path.cwd()
             try:
                 os.chdir(directory)
-                self.run_pipeline()
+                with patch.object(sys, "path", [str(SCRIPTS), *sys.path]):
+                    self.run_pipeline()
             finally:
                 os.chdir(previous)
 
@@ -60,10 +62,34 @@ class GrantPipelineTests(unittest.TestCase):
                     "fetch_publication_links",
                     "merge_grant_records",
                 ):
-                    runpy.run_path(str(SCRIPTS / f"{script}.py"))
+                    runpy.run_path(str(SCRIPTS / f"{script}.py"), run_name="__main__")
                 self.assertEqual(requests.call_count, 3)
                 rows = pd.read_pickle("data/scored.pkl")
                 self.assertEqual(rows["Award ID"].tolist(), ["HL000001"])
                 self.assertTrue(rows.loc[0, "orphaned"])
                 self.assertEqual(rows.loc[0, "n_geo"], 1)
                 self.assertEqual(rows.loc[0, "n_pmid"], 0)
+
+
+class RePORTERTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        with patch.object(sys, "path", [str(SCRIPTS), *sys.path]):
+            import fetch_nih_awards
+
+            cls.reporter = fetch_nih_awards
+
+    @patch("time.sleep")
+    def test_page_offsets_follow_received_record_count(self, sleep):
+        with patch.object(
+            self.reporter, "fetch_page", side_effect=[([1, 2], 3), ([3], 3)]
+        ) as fetch:
+            self.assertEqual(self.reporter.fetch_projects(["R01HL1"]), [1, 2, 3])
+            self.assertEqual(fetch.call_args.args[1], 2)
+
+    def test_incomplete_response_cannot_be_cached(self):
+        with (
+            patch.object(self.reporter, "fetch_page", return_value=([], 1)),
+            self.assertRaisesRegex(RuntimeError, "Incomplete"),
+        ):
+            self.reporter.fetch_projects(["R01HL1"])

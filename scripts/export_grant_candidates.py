@@ -5,8 +5,7 @@ import math
 from pathlib import Path
 
 import pandas as pd
-
-raw = pd.read_csv("data/nih-grants-all.csv")
+from grant_cohort import classify_awards
 
 
 def optional_amount(x):
@@ -14,18 +13,7 @@ def optional_amount(x):
 
 
 grants = pd.read_pickle("data/scored.pkl")
-unique_grants = raw.drop_duplicates("Award ID").set_index("Award ID")
-description = (
-    unique_grants["Grant Title"].fillna("")
-    + " "
-    + unique_grants["Grant Abstract"].fillna("")
-).str.lower()
-cardiac_mentions = description.str.count(
-    r"\b(?:heart|cardiac|cardio\w*|cardiomyocyte\w*|myocard\w*|coronary|arrhythm\w*|atrial|ventricul\w*|cardiomyopath\w*)\b"
-)
-cardio = (cardiac_mentions >= 3) | unique_grants["Spending Categories"].fillna(
-    ""
-).str.contains("Cardiovascular|Heart Disease")
+cardio = classify_awards()["cardio"]
 rows = [
     {
         "id": grant["Award ID"],

@@ -4,12 +4,13 @@ import json
 from pathlib import Path
 
 import pandas as pd
+from grant_cohort import EXCLUDED_ACTIVITIES
 
 grants = pd.read_csv("data/nih-grants-all.csv")
 grants = (
     grants[
         (grants["Current Status"] == "Disrupted")
-        & ~grants["Activity Code"].str.match(r"^(T|F|K|R25|R13|D43)")
+        & ~grants["Activity Code"].str.match(EXCLUDED_ACTIVITIES)
     ]
     .drop_duplicates("Award ID")
     .copy()
