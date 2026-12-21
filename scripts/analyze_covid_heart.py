@@ -9,7 +9,7 @@ from scipy import stats
 
 warnings.filterwarnings("ignore")
 sys.path.insert(0, os.path.dirname(__file__))
-from programs import SETS, GENES, QUIESCENCE
+from endothelial_gene_sets import SETS, GENES, QUIESCENCE
 
 W = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 MIN = 50

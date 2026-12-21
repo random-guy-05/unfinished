@@ -1,10 +1,17 @@
-import pandas as pd, json, subprocess, time, re
+import json
+import re
+import subprocess
+import time
+from pathlib import Path
 
-CACHE = "data/reporter_cache.json"
-cache = json.load(open(CACHE))
+import pandas as pd
+
+CACHE = Path("data/reporter_cache.json")
+cache = json.loads(CACHE.read_text()) if CACHE.exists() else {}
 d = pd.read_csv("data/nih-grants-all.csv")
 d = d[
-    (d["Current Status"] == "Disrupted") & ~d["Activity Code"].str.match(r"^(T|F|K|R25|R13|D43)")
+    (d["Current Status"] == "Disrupted")
+    & ~d["Activity Code"].str.match(r"^(T|F|K|R25|R13|D43)")
 ].drop_duplicates("Award ID")
 todo = [(a, c + a) for a, c in zip(d["Award ID"], d["Activity Code"]) if a not in cache]
 fields = [
@@ -48,6 +55,7 @@ for i in range(0, len(todo), 40):
                     "-d",
                     body,
                 ],
+                check=True,
                 capture_output=True,
                 text=True,
             ).stdout
@@ -59,8 +67,10 @@ for i in range(0, len(todo), 40):
         time.sleep(1)
     for a, c in chunk:
         cache[a] = [
-            x for x in res if (x.get("core_project_num") or "") == c or re.search(c, x["project_num"])
+            x
+            for x in res
+            if (x.get("core_project_num") or "") == c or re.search(c, x["project_num"])
         ]
-    json.dump(cache, open(CACHE, "w"))
+    CACHE.write_text(json.dumps(cache))
     print(i + len(chunk), len(todo), len(res), flush=True)
     time.sleep(1)

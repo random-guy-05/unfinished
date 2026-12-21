@@ -21,7 +21,7 @@ RX = re.compile(r'\b(?:' + CORE + r')\b')
 
 # Hand review of every keyword hit. Not listed = read and judged not cardiovascular (e.g. glaucoma, kidney, pancreatic cancer).
 # verdict: Yes = a public-data aim, done here; Partly = some aims testable with named public data; No = needs the team, a cohort, a trial or a lab.
-J = {
+CARDIAC_REVIEWS = {
  'HL168956': ('Arrhythmia', 'Yes', 'Done here. Its premise (NLRP3 inside atrial heart muscle) tested in 147 public human atria: macrophages make it; heart-muscle signal is leakage.'),
  'CA260513': ('Heart & COVID-19', 'Yes', 'Done here. COVID heart endothelium in 27 public autopsy hearts; the signal traced to tissue handling, not COVID.'),
  'HL176055': ('Vascular aging', 'Partly', 'Estrogen receptor alpha (ESR1) in aortic smooth muscle by sex and age, from public human aorta single-cell atlases; stiffness physiology needs the lab.'),
@@ -93,8 +93,8 @@ def reporter(code, aid):
 def main():
     import sys
     sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-    from screen_all import load
-    from judgments_other import J2
+    from screen_agency_grants import load
+    from noncardiac_reviews import NONCARDIAC_REVIEWS
     allg = load()                                   # every still-cut grant, all four agencies
     allg = allg.set_index('id')
     # cardiovascular keyword pass (reported in the funnel)
@@ -102,8 +102,8 @@ def main():
     cv_hits = int(((t.apply(lambda x: len(RX.findall(x))) >= 3) | allg.title.str.lower().apply(lambda x: bool(RX.search(x)))).sum())
     shortlist = pd.read_csv(f'{W}/data/directory/hand_reviewed_shortlist.csv', dtype=str)['id'].tolist()
     verdicts = {}
-    for k, v in J.items():  verdicts[k] = (True,) + v
-    for k, v in J2.items(): verdicts[k] = (False,) + v
+    for k, v in CARDIAC_REVIEWS.items():  verdicts[k] = (True,) + v
+    for k, v in NONCARDIAC_REVIEWS.items(): verdicts[k] = (False,) + v
     for k in shortlist:
         verdicts.setdefault(k, (False, '', 'No', 'Read by hand: needs new samples, lab work, a trial or restricted data.'))
     # every other still-cut grant, read by hand title by title (data/directory/verdicts_rest.json)

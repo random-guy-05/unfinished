@@ -6,9 +6,9 @@ Run commands from the repository root. Inspect the saved results without downloa
 
 | Data | Where | Used by |
 |---|---|---|
-| Grant Witness NIH table | https://grantwitness.org/nih (CSV export in `data/nih-grants-all.csv`) | `filter.py`, `score.py`, `cardio_funnel.py` |
-| NIH RePORTER | https://api.reporter.nih.gov/ | `reporter.py`, `reporter_batch.py` |
-| PubMed / GEO links | NCBI E-utilities | `link.py`, `geo_summary.py`, `provenance.py` |
+| Grant Witness NIH table | https://grantwitness.org/nih (CSV export in `data/nih-grants-all.csv`) | `screen_nih_candidates.py`, `merge_grant_records.py`, `cardio_funnel.py` |
+| NIH RePORTER | https://api.reporter.nih.gov/ | `fetch_nih_awards.py`, `fetch_nih_awards_batch.py` |
+| PubMed / GEO links | NCBI E-utilities | `fetch_publication_links.py`, `geo_summary.py`, `check_geo_authorship.py` |
 | Ellinor lab left atria, 34 people, AF vs no AF | [GSE255612](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE255612) | `load_gse255612.py` |
 | Hulsmans 2023, CAREBANK and PERIHEART | CZ CELLxGENE Census `2025-11-08` (dataset IDs in `pull_af_census.py`) | `pull_af_census.py` |
 | Heart Cell Atlas Visium, healthy atria | CELLxGENE datasets `adf0db98-05e8-4834-8ae5-a93e91f56fce`, `affa05cf-6f7a-4868-87d9-a33664680139` ([Kanemaru et al., *Nature* 2023](https://doi.org/10.1038/s41586-023-06311-1)) in `data/spatial/` | `analyze_spatial.py` |
@@ -19,9 +19,13 @@ Run commands from the repository root. Inspect the saved results without downloa
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 
-# Screen the NIH awards
-python scripts/filter.py && python scripts/reporter_batch.py && python scripts/score.py
-python scripts/link.py && python scripts/provenance.py && python scripts/cardio_funnel.py
+# Screen NIH awards and collect both caches before merging.
+python scripts/screen_nih_candidates.py
+python scripts/fetch_nih_awards_batch.py
+python scripts/fetch_publication_links.py
+python scripts/merge_grant_records.py
+python scripts/check_geo_authorship.py
+python scripts/cardio_funnel.py
 
 # Analyze the UC Davis research question
 python scripts/pull_af_census.py
@@ -30,7 +34,7 @@ python scripts/analyze_af.py        # -> data/analysis/af_*.json
 python scripts/analyze_spatial.py   # -> data/analysis/spatial_nlrp3.json
 ```
 
-For the four-agency directory, [screen_all.py](../scripts/screen_all.py) reads a Grant Witness CSV for each agency. [build_directory.py](../scripts/build_directory.py) combines the screening results and review decisions. To rebuild the site from the saved results and review notes, run `python scripts/build_site_af.py`. This uses the [saved directory](../data/directory/directory.json) and does not require the raw agency exports. The build preserves the original analysis date (2026-12-12). Use `--snapshot-date YYYY-MM-DD` for a new analysis. The separate candidate list in `site/grants.json` stays independent of the analysis build.
+For the four-agency directory, [screen_agency_grants.py](../scripts/screen_agency_grants.py) reads a Grant Witness CSV for each agency. [build_directory.py](../scripts/build_directory.py) combines the screening results and review decisions. To rebuild the site from the saved results and review notes, run `python scripts/build_site_af.py`. This uses the [saved directory](../data/directory/directory.json) and does not require the raw agency exports. The build preserves the original analysis date (2026-12-12). Use `--snapshot-date YYYY-MM-DD` for a new analysis. The separate candidate list in `site/grants.json` stays independent of the analysis build.
 
 To compare every byte of the published analysis and validate the grant directory without writing files, run
 
@@ -39,7 +43,7 @@ python scripts/build_site_af.py --check
 python scripts/check_site.py
 ```
 
-To preview the JSON elsewhere, use `python scripts/build_site_af.py --output-dir /tmp/unfinished-preview`. The separate [candidate exporter](../scripts/export.py) requires the original NIH export and scored grants.
+To preview the JSON elsewhere, use `python scripts/build_site_af.py --output-dir /tmp/unfinished-preview`. The separate [candidate exporter](../scripts/export_grant_candidates.py) requires the original NIH export and scored grants.
 
 The repository also includes scripts from earlier investigations, including `analyze_gse266988.py` and `analyze_gse209664.py` (a lung grant), and the COVID-heart scripts (`analyze_maatz.py`, `process_delorey.py`, `analyze_covid_heart.py`, `klf2_checks.py`, `check_ts02.py`).
 

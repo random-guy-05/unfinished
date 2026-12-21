@@ -4,7 +4,7 @@ import sys, os, pandas as pd
 
 sys.path.insert(0, os.path.dirname(__file__))
 import cta_api as A
-from programs import GENES
+from endothelial_gene_sets import GENES
 
 W = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 o = pd.read_parquet(f"{W}/data/census/cta_heart_obs.parquet")

@@ -1,7 +1,7 @@
 """Hand verdicts for still-cut grants outside cardiology that have an aim public data can answer today.
 Every other grant on the screening shortlist (data/directory/hand_reviewed_shortlist.csv) was read and judged No."""
-SM = 'Public posts (Reddit, YouTube, Bluesky) and archived research datasets; X/Twitter data are now mostly closed.'
-J2 = {
+PUBLIC_POSTS_NOTE = 'Public posts (Reddit, YouTube, Bluesky) and archived research datasets; X/Twitter data are now mostly closed.'
+NONCARDIAC_REVIEWS = {
  # genomics and methods
  'HG013794': ('Genomics', 'Partly', 'Transfer-learning polygenic scores can be built on public GWAS summary statistics (GWAS Catalog, PGS Catalog, 1000 Genomes); testing in diverse cohorts needs All of Us or UK Biobank access.'),
  'HG013814': ('Genomics', 'Partly', 'Gene-by-environment tests for APOL1 in All of Us (free registered access); UK Biobank needs an application.'),
@@ -27,27 +27,27 @@ J2 = {
  'MH128198': ('Mental health', 'Yes', 'Secondary analysis of two public surveys: Americans’ Changing Lives (ICPSR) and the Health and Retirement Study public files.'),
  'AG080113': ('Aging & disparities', 'Partly', 'Structural-racism measures from public Census/ACS data linked to HRS public files; the Medicare linkage is restricted.'),
  'MD016147': ('Health policy', 'Partly', 'Medicare Advantage network-diversity measures from publicly available provider directories; enrollee outcomes need CMS data.'),
- 'MD018340': ('Health misinformation', 'Partly', SM),
- 'CA248720': ('Health misinformation', 'Partly', 'Cancer misinformation prevalence on public platforms; ' + SM),
+ 'MD018340': ('Health misinformation', 'Partly', PUBLIC_POSTS_NOTE),
+ 'CA248720': ('Health misinformation', 'Partly', 'Cancer misinformation prevalence on public platforms; ' + PUBLIC_POSTS_NOTE),
  'HS028671': ('Health policy', 'Yes', 'EMTALA violation citations are published by CMS; the national file can be rebuilt from public records.'),
  'HS029012': ('Health policy', 'Partly', 'AHRQ’s public Compendium of U.S. Health Systems maps vertical integration; spending outcomes need Medicare claims.'),
  'HS029497': ('Health policy', 'Partly', 'State primary-care spending from public CMS and state reports; claims-based outcomes need the team’s data.'),
  'HS030118': ('Clinical informatics', 'Partly', 'Sepsis phenotypes with language models can be developed on MIMIC-IV (free credentialed access); local validation needs the team.'),
  # NSF social, behavioural, computing
- '2247868': ('Information integrity', 'Partly', 'Measurement platform for information manipulation; ' + SM), '2247867': ('Information integrity', 'Partly', 'Measurement platform for information manipulation; ' + SM),
- '2230083': ('Information integrity', 'Partly', 'Misinformation topic shifts; ' + SM),
- '2149321': ('Information integrity', 'Partly', 'COVID-vaccine harm perceptions in public posts; ' + SM),
- '2210023': ('Information integrity', 'Partly', 'Deplatforming effects across platforms with public archives; ' + SM),
+ '2247868': ('Information integrity', 'Partly', 'Measurement platform for information manipulation; ' + PUBLIC_POSTS_NOTE), '2247867': ('Information integrity', 'Partly', 'Measurement platform for information manipulation; ' + PUBLIC_POSTS_NOTE),
+ '2230083': ('Information integrity', 'Partly', 'Misinformation topic shifts; ' + PUBLIC_POSTS_NOTE),
+ '2149321': ('Information integrity', 'Partly', 'COVID-vaccine harm perceptions in public posts; ' + PUBLIC_POSTS_NOTE),
+ '2210023': ('Information integrity', 'Partly', 'Deplatforming effects across platforms with public archives; ' + PUBLIC_POSTS_NOTE),
  '2214203': ('Psychology', 'Partly', 'Emotional content and virality in public posts; the cross-cultural experiments need the team.'),
  '2420721': ('Information integrity', 'Partly', 'Vaccine information from influencers on public platforms; community work needs the team.'),
  '2239879': ('Information integrity', 'Partly', 'Misinformation detection can be trained on public benchmark datasets; live deployment needs the team.'),
- '2045432': ('Information integrity', 'Partly', 'Cross-platform hostility and disinformation; ' + SM),
+ '2045432': ('Information integrity', 'Partly', 'Cross-platform hostility and disinformation; ' + PUBLIC_POSTS_NOTE),
  '2226087': ('Information integrity', 'Partly', 'Machine-learning misinformation detection on public benchmark datasets.'),
  '2210137': ('Information integrity', 'Partly', 'Racial disinformation detection on public datasets; community work needs the team.'),
- '2230692': ('Information integrity', 'Partly', 'Tracking trending misinformation networks; ' + SM),
- '2123618': ('Information integrity', 'Partly', 'Spread of unsubstantiated claims; ' + SM), '2123635': ('Information integrity', 'Partly', 'Spread of unsubstantiated claims; ' + SM),
+ '2230692': ('Information integrity', 'Partly', 'Tracking trending misinformation networks; ' + PUBLIC_POSTS_NOTE),
+ '2123618': ('Information integrity', 'Partly', 'Spread of unsubstantiated claims; ' + PUBLIC_POSTS_NOTE), '2123635': ('Information integrity', 'Partly', 'Spread of unsubstantiated claims; ' + PUBLIC_POSTS_NOTE),
  '2133963': ('Science communication', 'Partly', 'Early prediction of science dissemination from public altmetric and social data.'), '2133964': ('Science communication', 'Partly', 'Early prediction of science dissemination from public altmetric and social data.'),
- '2147305': ('Health information', 'Partly', 'Bias in public health websites and posts; ' + SM),
+ '2147305': ('Health information', 'Partly', 'Bias in public health websites and posts; ' + PUBLIC_POSTS_NOTE),
  '2106666': ('Language technology', 'Partly', 'Language models of grief in public posts; community annotation needs the team.'),
  '2142739': ('Language technology', 'Partly', 'Microaggression detection on public comment datasets.'),
  '2128746': ('Future of work', 'Partly', 'Study 1 (language analysis of public posts by game developers) runs on public data; the platform studies need the team.'),
