@@ -1,24 +1,14 @@
 # Unfinished
 
-[Explore the grant directory](https://random-guy-05.github.io/unfinished/#grants) · [Read the heart study](https://random-guy-05.github.io/unfinished/)
+We reviewed 2,951 disrupted research grants and found 31 with at least one aim we could investigate using public data. For one atrial fibrillation fellowship, we checked which cells in the human atrium express NLRP3.
 
-Which questions can researchers still investigate with public data after a grant loses funding? This project pairs a review of 2,951 disrupted awards with a study of NLRP3 expression in human atrial tissue.
+[Explore the grant directory](https://random-guy-05.github.io/unfinished/#grants) · [Read the heart study](https://random-guy-05.github.io/unfinished/) · [Reproduce the analysis](docs/reproduction.md) · [AI disclosure](AI_USAGE.md)
 
-[Study findings](#what-we-checked) · [Directory criteria](#whats-in-the-directory) · [Reproduction guide](docs/reproduction.md) · [AI disclosure](AI_USAGE.md)
+## Which cells express NLRP3?
 
-## Why I started
+The [UC Davis fellowship](https://reporter.nih.gov/project-details/10843764) (`HL168956`) proposed stretching tissue grown from heart muscle cells and fibroblasts to study NLRP3 activation. The proposed tissue omitted macrophages.
 
-When I heard the Blind Spot Hackathon theme, “After the headlines,” I thought about the 2025 NIH funding cuts. I knew where to look up a grant and see how much money it had lost. I had a harder time finding out what someone could still do about the question the researchers had asked.
-
-I’d used public datasets in my own heart research, so I started there.
-
-## Try it with one grant
-
-Search for **HL168956** in the [directory](https://random-guy-05.github.io/unfinished/#grants). It’s a UC Davis fellowship on atrial fibrillation, an irregular heart rhythm.
-
-The researchers wanted to know whether strain on the atrium could switch on an inflammation sensor called NLRP3. They proposed growing tissue from heart muscle cells and fibroblasts. Reading the [abstract](https://reporter.nih.gov/project-details/10843764), I kept coming back to that choice of cells. Which cells in a human atrium carry the RNA for NLRP3?
-
-We looked at 835,551 cells and nuclei from 147 people across four public studies. Three studies let us compare heart muscle nuclei with macrophages, a type of immune cell. **Macrophages accounted for 62–78% of NLRP3 RNA. Heart muscle accounted for 4–8%.** The proposed model left out macrophages.
+We looked at 835,551 cells and nuclei from 147 people across four public studies. Three studies let us compare heart muscle nuclei with macrophages, a type of immune cell. **Macrophages accounted for 62–78% of NLRP3 RNA. Heart muscle accounted for 4–8%.**
 
 [Open the tissue maps](https://random-guy-05.github.io/unfinished/#summary) and turn off the macrophage layer. The dark dots mark spots where we found NLRP3 RNA. Turn the layer back on to see where those spots fall.
 
@@ -30,7 +20,8 @@ We looked at 835,551 cells and nuclei from 147 people across four public studies
 
 **Did people with atrial fibrillation have more NLRP3 RNA?** We compared 18 people with established atrial fibrillation and 16 without it. Across eight genes and four cell types, none of the 32 comparisons reached significance after correction. The smallest adjusted p-value was 0.65. With 34 people, we could miss smaller differences. We also can’t say what happens when the condition first develops or after surgery.
 
-## The experiment I’d try next
+<details>
+<summary>Study context and proposed follow-up</summary>
 
 [Hulsmans and colleagues](https://doi.org/10.1126/science.abq3061) had already linked macrophages to atrial fibrillation. [A mouse study](https://pubmed.ncbi.nlm.nih.gov/38357791/) also implicated NLRP3 in immune cells. Our question was how those findings might change the design of this particular experiment.
 
@@ -39,6 +30,8 @@ I’d compare two versions of the proposed tissue under the same load and includ
 The public datasets don’t include blood pressure measurements, and RNA alone can’t tell us whether the protein activates. That part of the fellowship’s question is still open.
 
 This is an independent analysis. We haven’t contacted the fellow or published anything on the lab’s behalf. The award’s planned end date was July 31, 2025. The record lists termination on August 28. Those dates don’t tell us which experiments the lab completed.
+
+</details>
 
 ## What’s in the directory?
 
@@ -54,19 +47,14 @@ The **Broader candidate list** opens a separate [632-record file](site/grants.js
 
 Our original NIH search covered 5,590 awards affected by funding disruptions, including 383 related to heart research. The [saved analysis](data/analysis/cardio_funnel.json) counted 43 heart awards still disrupted. Applying the same criteria to the [cardiovascular export](data/cardio_disrupted_all.csv) gives 45 unique awards. We don’t have the original full export to reconcile that difference.
 
-## Run the website locally
+## Check and preview the site
 
-The site reads the JSON files already in this repository. From the project root, run the following command and open [localhost:8000](http://127.0.0.1:8000/).
-
-```bash
+```sh
+python3 scripts/check_site.py
 python3 -m http.server 8000 --bind 127.0.0.1 --directory site
 ```
 
-The [GitHub Pages workflow](.github/workflows/pages.yml) publishes the contents of `site/`.
-
-## Check the published data
-
-Run `python3 scripts/check_site.py` to compare the site with the saved grant reviews. This check uses the Python standard library and requires no downloads. The [reproduction guide](docs/reproduction.md) covers the larger datasets, analysis scripts and site rebuild.
+Open [localhost:8000](http://127.0.0.1:8000/). Both commands use the Python standard library and the saved data.
 
 ## Credits and disclosure
 
