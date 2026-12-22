@@ -50,7 +50,6 @@ pri = txt.str.contains(
 ).astype(int) * 2 + txt.str.contains(
     r"single[- ]cell|scrna|snrna|rna[- ]seq|transcriptom|atac|sequencing"
 ).astype(int)
-# A previous scoring pass can prioritize requests, but a fresh run has no scores.
 if Path("data/scored.pkl").exists():
     previous = pd.read_pickle("data/scored.pkl").set_index("Award ID")["orphaned"]
     pri += 10 * d["Award ID"].map(previous).eq(True).astype(int)
@@ -77,7 +76,6 @@ for n, a in enumerate(ids):
                 for l in dbl.get("links", [])
             ]
             (geo if db == "gds" else sra).extend(out)
-    # direct GEO text match on grant number (some series cite grants)
     g2 = get("esearch.fcgi", db="gds", term=f"{a} AND gse[ETYP]", retmax=100)[
         "esearchresult"
     ]["idlist"]

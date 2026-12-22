@@ -51,7 +51,6 @@ donors = obs.groupby("donor_id", observed=True).agg(
 comp = pd.crosstab(obs.donor_id.astype(str), obs.cell_type.astype(str), normalize="index") * 100
 donors = donors.join(comp.add_prefix("pct_"))
 
-# endothelial pseudobulk per donor
 X = E.X.tocsr() if hasattr(E.X, "tocsr") else E.X
 pb = pd.DataFrame(
     {
@@ -104,12 +103,12 @@ for k, g in sets.items():
     g = [x for x in g if x in lg.columns]
     z = (lg[g] - lg.loc[D.group == "Healthy", g].mean()) / lg[g].std().replace(
         0, 1
-    )  # z vs healthy, then mean
+    )
     D[k] = z.mean(1)
 for g in genes:
     if g in lg.columns:
         D[g] = lg[g]
-D = D[D.ec_nuclei >= 50]  # need enough endothelial nuclei for a stable pseudobulk
+D = D[D.ec_nuclei >= 50]
 
 
 def compare(a, b, cols, sub=None):
@@ -142,10 +141,8 @@ tests = (
     + compare("Post-COVID myocarditis", "Non-COVID myocarditis", feat)
     + compare("Non-COVID myocarditis", "Healthy", feat)
 )
-# sensitivity: same chemistry only (10x 3' v3) to rule out an assay artefact
 v3 = D.assay == "10x 3' v3"
 tests_v3 = compare("Post-COVID myocarditis", "Healthy", feat, v3)
-# composition (all nuclei) by group
 cc = [
     "pct_cardiac endothelial cell",
     "pct_myeloid cell",

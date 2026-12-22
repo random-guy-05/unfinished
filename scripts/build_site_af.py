@@ -9,7 +9,6 @@ import pandas as pd
 from build_directory import directory_items
 
 W = Path(__file__).resolve().parents[1]
-# Date of the published analysis, independent of directory updates and rebuilds.
 SNAPSHOT = date(2026, 12, 12)
 
 

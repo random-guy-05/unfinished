@@ -1,4 +1,3 @@
-# Pull endothelial nuclei from healthy (and DCM) heart atlases in CELLxGENE Census
 import cellxgene_census as cc
 c=cc.open_soma(census_version="2025-11-08")
 DS={'reichart':'1062c0f2-2a44-4cf9-a7c8-b5ed58b4728d','hca':'572f3f3e-d3e4-4d13-8e2b-88215e508481','gtex':'4ed927e9-c099-49af-b8ce-a2652d069333'}

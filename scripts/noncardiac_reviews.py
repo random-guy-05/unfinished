@@ -2,7 +2,6 @@
 Every other grant on the screening shortlist (data/directory/hand_reviewed_shortlist.csv) was read and judged No."""
 PUBLIC_POSTS_NOTE = 'Public posts (Reddit, YouTube, Bluesky) and archived research datasets; X/Twitter data are now mostly closed.'
 NONCARDIAC_REVIEWS = {
- # genomics and methods
  'HG013794': ('Genomics', 'Partly', 'Transfer-learning polygenic scores can be built on public GWAS summary statistics (GWAS Catalog, PGS Catalog, 1000 Genomes); testing in diverse cohorts needs All of Us or UK Biobank access.'),
  'HG013814': ('Genomics', 'Partly', 'Gene-by-environment tests for APOL1 in All of Us (free registered access); UK Biobank needs an application.'),
  'HG012889': ('Genomics', 'Yes', 'Tissue-specific polygenic scores from public GWAS summary statistics and public tissue annotations (GTEx, ENCODE, Roadmap).'),
@@ -23,7 +22,6 @@ NONCARDIAC_REVIEWS = {
  'HG012051': ('Developmental biology', 'Partly', 'Gene-regulatory models from the consortium’s 28 public GEO series; new time courses need the lab.'),
  'AI089992': ('Immunology', 'Partly', 'Vaccine-response signatures from public ImmPort and GEO data (76 GEO series from this program); new cohorts need the team.'),
  'DK133468': ('Microbiome', 'Partly', 'Microbiome metabolic models on public metagenome and glycemic-response datasets; personalised trials need the team.'),
- # population health, health policy
  'MH128198': ('Mental health', 'Yes', 'Secondary analysis of two public surveys: Americans’ Changing Lives (ICPSR) and the Health and Retirement Study public files.'),
  'AG080113': ('Aging & disparities', 'Partly', 'Structural-racism measures from public Census/ACS data linked to HRS public files; the Medicare linkage is restricted.'),
  'MD016147': ('Health policy', 'Partly', 'Medicare Advantage network-diversity measures from publicly available provider directories; enrollee outcomes need CMS data.'),
@@ -33,7 +31,6 @@ NONCARDIAC_REVIEWS = {
  'HS029012': ('Health policy', 'Partly', 'AHRQ’s public Compendium of U.S. Health Systems maps vertical integration; spending outcomes need Medicare claims.'),
  'HS029497': ('Health policy', 'Partly', 'State primary-care spending from public CMS and state reports; claims-based outcomes need the team’s data.'),
  'HS030118': ('Clinical informatics', 'Partly', 'Sepsis phenotypes with language models can be developed on MIMIC-IV (free credentialed access); local validation needs the team.'),
- # NSF social, behavioural, computing
  '2247868': ('Information integrity', 'Partly', 'Measurement platform for information manipulation; ' + PUBLIC_POSTS_NOTE), '2247867': ('Information integrity', 'Partly', 'Measurement platform for information manipulation; ' + PUBLIC_POSTS_NOTE),
  '2230083': ('Information integrity', 'Partly', 'Misinformation topic shifts; ' + PUBLIC_POSTS_NOTE),
  '2149321': ('Information integrity', 'Partly', 'COVID-vaccine harm perceptions in public posts; ' + PUBLIC_POSTS_NOTE),

@@ -36,11 +36,10 @@ for k in ["reichart", "hca"]:
         cpb, cn = pb_all(s, "donor_id")
         cpb = cpb[cn >= 50]
         g = dpb.columns.intersection(cpb.columns)
-        expr = (dpb[g].mean() > 1) & (cpb[g].mean() > 1)  # >= 1 CP10k on average in both
+        expr = (dpb[g].mean() > 1) & (cpb[g].mean() > 1)
         g = g[expr.values]
         lfc = np.log2(dpb[g].mean() + 0.1) - np.log2(cpb[g].mean() + 0.1)
         pct = (lfc < lfc["KLF2"]).mean() * 100
-        # donor-level MWU for every gene -> how extreme is KLF2's p among all genes
         res[f"{k}:{dis}"] = dict(
             n_genes=len(g),
             klf2_lfc=float(lfc["KLF2"]),

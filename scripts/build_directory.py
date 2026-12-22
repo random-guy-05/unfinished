@@ -19,8 +19,6 @@ CORE = (r'heart|cardiac|cardio\w*|cardiomyocyte\w*|myocard\w*|coronary|arrhythm\
         r'syncope|tachycardi\w*|fibrillation|ischemi\w*|infarct\w*|hemodynamic\w*')
 RX = re.compile(r'\b(?:' + CORE + r')\b')
 
-# Hand review of every keyword hit. Not listed = read and judged not cardiovascular (e.g. glaucoma, kidney, pancreatic cancer).
-# verdict: Yes = a public-data aim, done here; Partly = some aims testable with named public data; No = needs the team, a cohort, a trial or a lab.
 CARDIAC_REVIEWS = {
  'HL168956': ('Arrhythmia', 'Yes', 'Done here. Its premise (NLRP3 inside atrial heart muscle) tested in 147 public human atria: macrophages make it; heart-muscle signal is leakage.'),
  'CA260513': ('Heart & COVID-19', 'Yes', 'Done here. COVID heart endothelium in 27 public autopsy hearts; the signal traced to tissue handling, not COVID.'),
@@ -95,9 +93,8 @@ def main():
     sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
     from screen_agency_grants import load
     from noncardiac_reviews import NONCARDIAC_REVIEWS
-    allg = load()                                   # every still-cut grant, all four agencies
+    allg = load()
     allg = allg.set_index('id')
-    # cardiovascular keyword pass (reported in the funnel)
     t = (allg.title + ' ' + allg.abstract).str.lower()
     cv_hits = int(((t.apply(lambda x: len(RX.findall(x))) >= 3) | allg.title.str.lower().apply(lambda x: bool(RX.search(x)))).sum())
     shortlist = pd.read_csv(f'{W}/data/directory/hand_reviewed_shortlist.csv', dtype=str)['id'].tolist()
@@ -106,7 +103,6 @@ def main():
     for k, v in NONCARDIAC_REVIEWS.items(): verdicts[k] = (False,) + v
     for k in shortlist:
         verdicts.setdefault(k, (False, '', 'No', 'Read by hand: needs new samples, lab work, a trial or restricted data.'))
-    # every other still-cut grant, read by hand title by title (data/directory/verdicts_rest.json)
     for k, (verdict, topic, why, _code) in json.load(open(f'{W}/data/directory/verdicts_rest.json')).items():
         verdicts.setdefault(k, (False, topic, verdict, why))
     missing = set(allg.index) - set(verdicts)

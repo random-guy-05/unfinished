@@ -29,14 +29,12 @@ def donor_expression(atlas, donor_key):
 
 
 rows = []
-# Delorey
 d = sc.read_h5ad(DATA / "geo/delorey_heart_ec.h5ad")
 expression, n = donor_expression(d, "donor")
 expression["cohort"] = "COVID autopsy · Broad (Delorey 2021)"
 expression["group"] = "COVID-19 autopsy"
 expression["n_ec"] = n
 rows.append(expression)
-# CTA
 o = pd.read_parquet(DATA / "census/cta_heart_obs.parquet")
 X = pd.read_parquet(DATA / "census/cta_heart_genes_lognorm.parquet")
 ec = o.cell_type_annotation == "endothelial"
@@ -57,7 +55,6 @@ expression["cohort"] = expression.index.map(
 )
 expression["n_ec"] = g.size()
 rows.append(expression)
-# Census controls
 for k, lab in [
     ("reichart", "Reichart 2022"),
     ("hca", "Heart Cell Atlas 2020"),
@@ -66,7 +63,7 @@ for k, lab in [
     a = sc.read_h5ad(DATA / f"census/ctrl_{k}_ec.h5ad")
     a.var_names_make_unique()
     a.obs_names_make_unique()
-    a = a[a.obs.suspension_type == "nucleus"].copy()  # nuclei only, like the autopsy atlases
+    a = a[a.obs.suspension_type == "nucleus"].copy()
     for disease, samples in a.obs.groupby("disease", observed=True):
         if disease not in ("normal", "dilated cardiomyopathy"):
             continue
@@ -97,7 +94,6 @@ QUIESCENCE_LABEL = "Flow/BMP quiescence (KLF2, ID1, ID3, KANK3, RGCC)"
 donors[QUIESCENCE_LABEL] = ((donors[QUIESCENCE] - ref[QUIESCENCE].mean()) / ref[QUIESCENCE].std()).mean(
     1
 )
-# clinical: Delorey days symptoms->death etc; CTA hours test->death
 metadata = pd.read_csv(DATA / "delorey_supp/donor_metadata.csv").set_index("Donor")
 num = lambda s: pd.to_numeric(s, errors="coerce")
 donors[["days_ill", "pmi_h", "imv_days", "prior_heart_dz", "age"]] = np.nan
@@ -193,14 +189,12 @@ print(
     .to_string(index=False)
 )
 print(donors.groupby("cohort")[markers + [QUIESCENCE_LABEL]].mean().round(2).T.to_string())
-# within-COVID duration gradient (batch-free within cohort)
 duration = []
 for c in COVID_COHORTS:
     s = donors[(donors.cohort == c) & donors.days_ill.notna()]
     for v in programs + markers:
         r, p = stats.spearmanr(s.days_ill, s[v])
         duration.append(dict(cohort=c, var=v, n=len(s), rho=r, p=p))
-# pooled: rank within cohort
 s = donors[donors.cohort.isin(COVID_COHORTS) & donors.days_ill.notna()].copy()
 ranks = s.groupby("cohort")[programs + markers + ["days_ill"]].rank(pct=True)
 for v in programs + markers:
@@ -210,7 +204,6 @@ duration = pd.DataFrame(duration)
 print()
 print(duration.round(4).to_string(index=False))
 duration.to_csv(DATA / "analysis/covid_heart_duration.csv", index=False)
-# confounders in Delorey
 s = donors[delorey]
 print("\nDelorey confounders (Spearman with KLF2/4 program):")
 for v in ["pmi_h", "imv_days", "viral_per_million", "n_ec", "days_ill"]:

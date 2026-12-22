@@ -78,7 +78,6 @@ def load(name):
     obs = study.obs
     obs["donor"] = obs.donor_id.astype(str)
     if name == "ellinor":
-        # Cast before mapping so a new label can fall back to Other.
         obs["ct"] = obs.cell_type.astype(object).map(ELLINOR_LABELS).fillna("Other")
         obs["grp"] = obs.af.map({"case": "AF", "control": "No AF"})
         obs["tot"] = obs.total_counts
@@ -101,7 +100,6 @@ def pseudobulk(study, genes):
     if not np.isfinite(totals).all() or (totals <= 0).any():
         raise ValueError("Every nucleus needs a finite, positive library size")
 
-    # The selected gene panel is only part of the full library.
     keys = pd.MultiIndex.from_frame(study.obs[["donor", "ct"]])
     raw = pd.DataFrame(counts, columns=genes, index=keys)
     normalized = raw.div(totals, axis="index") * 1e4
@@ -116,7 +114,6 @@ def pseudobulk(study, genes):
 
 
 def ambient_signal(mean):
-    # Use the median log ratio of the six reference genes within each donor.
     markers = [gene for gene in AMBIENT_IMMUNE if gene in mean and gene != "CD74"]
     genes = [gene for gene in INFLAM if gene in mean]
     by_type = {}
@@ -158,7 +155,6 @@ def ambient_signal(mean):
 
 
 def rank_test(cases, controls):
-    # With a single pooled value, every permutation has the same rank sum.
     if cases.eq(cases.iloc[0]).all() and controls.eq(cases.iloc[0]).all():
         return 1.0
     return stats.mannwhitneyu(cases, controls, alternative="two-sided").pvalue
@@ -192,7 +188,6 @@ def compare_groups(mean, groups):
                 }
             )
     if tests:
-        # Correct across all cell types and genes before rounding for the report.
         adjusted = stats.false_discovery_control(
             [test["p"] for test in tests], method="bh"
         )
@@ -277,7 +272,6 @@ def analyze(study, name):
     groups = obs.groupby("donor").grp.first()
     mean, detection, counts, sizes = pseudobulk(study, INFLAM + AMBIENT_IMMUNE)
 
-    # Pool every nucleus for tissue shares. Only donor-level statistics use the cutoff.
     pooled = counts.groupby("ct").sum()
     shares = (pooled / pooled.sum() * 100).round(1)
     eligible = sizes >= MIN_NUCLEI

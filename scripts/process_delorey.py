@@ -84,7 +84,6 @@ def main():
         [c for c in heart.obs if c.startswith("s_")]
     ].mean()
     lab = scores.idxmax(1).str[2:]
-    # lymphatic guard: endothelial cluster with high lymphatic score -> lymphatic
     for cl in lab.index:
         if (
             lab[cl] == "Endothelial"

@@ -97,7 +97,6 @@ for x in sections():
             continue
         row[g] = glm(y, tot, Z)
         row[g]["umis"] = int(y.sum())
-    # simple contrast: NLRP3 per 10k UMIs in top-decile macrophage spots vs muscle-rich, macrophage-poor spots
     y = c["NLRP3"]
     mac = s["Macrophage"]
     cm = s["Heart muscle"]
@@ -105,7 +104,7 @@ for x in sections():
     musc = (mac <= np.median(mac)) & (cm >= np.median(cm))
     row["nlrp3_mac_rich"] = float(y[top].sum() / tot[top].sum() * 1e4)
     row["nlrp3_muscle_rich"] = float(y[musc].sum() / tot[musc].sum() * 1e4)
-    if "aCM1" in x.obs:  # cell2location check (healthy only)
+    if "aCM1" in x.obs:
         macab = (
             x.obs[
                 [

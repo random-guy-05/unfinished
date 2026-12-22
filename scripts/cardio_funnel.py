@@ -19,7 +19,6 @@ def summarize(awards, scored, provenance):
         & disrupted
         & ~awards["Activity Code"].str.match(EXCLUDED_ACTIVITIES, na=True)
     )
-    # Keep the NIH export order, even if the scoring table is sorted differently.
     candidates = scored.reindex(awards.index[research])
     orphaned = candidates.loc[candidates["orphaned"].eq(True)]
     records = []

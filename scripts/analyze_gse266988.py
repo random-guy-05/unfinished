@@ -59,14 +59,12 @@ def gm(X, g):
     )
 
 
-# sex per cell (pups are pooled within samples)
 fem = gm(A, ["Xist", "Tsix"])
 male = gm(A, ["Ddx3y", "Eif2s3y", "Kdm5d", "Uty"])
 A.obs["sex"] = np.where(
     (fem > 0.25) & (male == 0), "F", np.where((male > 0) & (fem == 0), "M", "unassigned")
 )
 
-# whole-lung clustering -> lineage per cluster
 sc.pp.highly_variable_genes(A, n_top_genes=2000, batch_key="label")
 sc.pp.pca(A, n_comps=30)
 sc.pp.neighbors(A, n_neighbors=20)
@@ -89,7 +87,6 @@ lin[(cm.max(1) - second) < 0.6] = "Doublet/ambiguous"
 A.obs["lineage"] = A.obs.cl.map(lin)
 lineage_counts = pd.crosstab(A.obs.label, A.obs.lineage).reindex(order).fillna(0).astype(int)
 
-# --- p53 sanity check on Cdkn1a (p21), the canonical p53 target, by lineage and genotype
 A.obs["Cdkn1a"] = gm(A, ["Cdkn1a"])
 p21 = (
     A.obs[A.obs.lineage.isin(["Endothelial", "Mesenchymal", "Epithelial"])]
@@ -100,7 +97,6 @@ p21 = (
     .round(1)
 )
 
-# --- endothelial subset
 E = A[A.obs.lineage == "Endothelial"].copy()
 E = E[(gm(E, ["Cdh5"]) > 0) & (gm(E, ["Ptprc"]) == 0) & (gm(E, ["Epcam"]) == 0)].copy()
 sc.pp.highly_variable_genes(E, n_top_genes=2000, batch_key="label")
@@ -140,7 +136,6 @@ for k, g in {**sets, **prog}.items():
 S = E.obs.groupby("ecl")[list(sets)].mean()
 Z = (S - S.mean()) / S.std()
 E.obs["subtype"] = E.obs.ecl.map(Z.idxmax(1)).astype(str)
-# guard: a 'Lymphatic' call needs Prox1; Prox1-negative Slc6a2/Vwf clusters are vein
 prox = E.obs.groupby("ecl").apply(lambda s: float(gm(E[s.index], ["Prox1"]).mean()))
 lab = Z.idxmax(1).copy()
 lab[(lab == "Lymphatic") & (prox < 0.5)] = "Vein"
@@ -170,7 +165,6 @@ marker_table = E.obs.groupby("ecl").apply(
 marker_table["n"] = E.obs.ecl.value_counts()
 marker_table["subtype"] = E.obs.groupby("ecl").subtype.first()
 
-# a transitional capillary state emerging with EC p53 loss: capillary cluster most enriched in EC-KO vs WT hyperoxia
 caps = ["Cap1 (gCap)", "Cap2 (aCap, Car4+)"]
 ct = pd.crosstab(E.obs.ecl, E.obs.label, normalize="columns")
 E.obs["subtype_fine"] = E.obs.subtype
@@ -221,7 +215,6 @@ p21_ec = (
     .round(1)
 )
 
-# --- NEW QUESTION: sex dependence, within the same sample (same litter pool, same chamber, same library)
 sexrows = []
 for lab in order:
     o = E.obs[(E.obs.label == lab)]
@@ -246,7 +239,6 @@ for lab in order:
                 "stress_caps": round(float(qc["Oxidative stress"].mean()), 3),
             }
         )
-# statistics within samples that have both sexes: Fisher test on Cap1 share, Mann-Whitney on p53 score in caps
 sextests = []
 for lab in order:
     o = E.obs[(E.obs.label == lab) & E.obs.subtype_fine.isin(caps)]

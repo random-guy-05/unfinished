@@ -89,7 +89,6 @@ tests = [
     for k in ["cap1_share", "cap1_share_markers", "p53_caps", "p21_pos_caps"]
     for c in ["room_air", "hyperoxia"]
 ]
-# hyperoxia effect per sex (does each sex lose Cap1 share?)
 eff = []
 for s in ["female", "male"]:
     ra = M[(M.condition == "room_air") & (M.sex == s)]

@@ -1,4 +1,3 @@
-# Export the authors' endothelial lineage from the GSE209664 mouse lung study.
 read_counts <- function(object) {
   if (utils::packageVersion("SeuratObject") < "5.0.0") {
     return(SeuratObject::GetAssayData(object, assay = "RNA", slot = "counts"))
@@ -16,7 +15,6 @@ endothelial_cells <- function(counts, metadata) {
     stop("Missing lineage labels in the Seurat metadata.")
   }
 
-  # An RNA assay may have fewer cells or a different order than the full object.
   metadata <- metadata[cells, , drop = FALSE]
   keep <- which(metadata$lineage == "endothelium")
   if (!length(keep)) stop("No RNA cells have the endothelium label.")

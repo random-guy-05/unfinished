@@ -1,6 +1,6 @@
 # Reproducing Unfinished
 
-[Project overview](../README.md) · [Saved analyses](../data/analysis/) · [Review decisions](../data/directory/)
+[Grant directory](https://random-guy-05.github.io/unfinished/#grants) · [Contributions](../AI_USAGE.md) · [Saved analyses](../data/analysis/) · [Review decisions](../data/directory/)
 
 Run commands from the repository root. Inspect the saved results without downloading the roughly 10 GB of raw data. To rerun the analyses, put the required inputs under `data/`. Some scripts fetch data directly. Others expect the files listed below.
 
@@ -62,3 +62,5 @@ Run `Rscript tests/test_endothelial_cells.R` to check cell ordering and missing 
 The **Broader candidate list** opens a separate [632-record file](../site/grants.json) from an earlier search. It includes publication and dataset counts. Don’t add those records to the 2,951 reviews.
 
 Our original NIH search covered 5,590 awards affected by funding disruptions, including 383 related to heart research. The [saved analysis](../data/analysis/cardio_funnel.json) counted 43 heart awards still disrupted. Applying the same criteria to the [cardiovascular export](../data/cardio_disrupted_all.csv) gives 45 unique awards. We don’t have the original full export to reconcile that difference.
+
+The project began at Blind Spot Hackathon 2026 without pre-existing project code. The site uses Public Sans and [Gray’s Anatomy, plate 496](https://commons.wikimedia.org/wiki/File:Gray496.png). The [MIT license](../LICENSE) covers the code. Data retain their original terms.
