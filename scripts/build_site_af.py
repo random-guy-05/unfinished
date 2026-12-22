@@ -19,7 +19,7 @@ def read_json(path):
 def build(snapshot_date):
     stats = read_json("data/analysis/cardio_funnel.json")
     cf = {k: v for k, v in stats.items() if k != "orphans"}
-    F = [
+    funnel = [
         {
             "n": cf["all_nih"],
             "label": "NIH grants frozen or terminated since early 2025 (Grant Witness)",
@@ -32,8 +32,6 @@ def build(snapshot_date):
             "n": cf["cardio_still_cut"],
             "label": f"are still cut today; the other {100 - cf['cardio_still_cut_pct']:.0f}% were reinstated or unfrozen",
         },
-    ]
-    F += [
         {
             "n": 3,
             "label": "have an aim that public data can test today (we read all 43 abstracts)",
@@ -65,21 +63,19 @@ def build(snapshot_date):
         "reporter": r["RePORTER"],
         "papers": 6,
     }
-    A = {}
-    for n in ["ellinor", "carebank", "periheart", "hulsmans"]:
-        A[n] = read_json(f"data/analysis/af_{n}.json")
-    lab = {
+    labels = {
         "ellinor": "Left atria, AF vs none (Ellinor lab, 2024)",
         "carebank": "Right atria, CAREBANK cohort",
         "periheart": "Right atria, PERIHEART cohort",
         "hulsmans": "Left atria, whole cells (Hulsmans 2023)",
     }
-    share = {n: A[n]["share"]["NLRP3"] for n in A}
-    share_il1b = {n: A[n]["share"]["IL1B"] for n in A}
-    amb = {n: A[n]["ambient_by_ct"] for n in ["ellinor", "carebank", "periheart"]}
+    cohorts = {n: read_json(f"data/analysis/af_{n}.json") for n in labels}
+    share = {n: cohorts[n]["share"]["NLRP3"] for n in cohorts}
+    share_il1b = {n: cohorts[n]["share"]["IL1B"] for n in cohorts}
+    amb = {n: cohorts[n]["ambient_by_ct"] for n in ("ellinor", "carebank", "periheart")}
     xs = []
-    for n in ["ellinor", "carebank", "periheart"]:
-        for d in A[n]["donor_table"]:
+    for n in amb:
+        for d in cohorts[n]["donor_table"]:
             row = {"a": n}
             for g in ["NLRP3", "IL1B", "PYCARD", "CASP1", "GSDMD", "IL18"]:
                 if f"xs|{g}" in d:
@@ -93,17 +89,17 @@ def build(snapshot_date):
             "cm": d.get("NLRP3|Cardiomyocyte"),
             "fb": d.get("NLRP3|Fibroblast"),
         }
-        for d in A["ellinor"]["donor_table"]
+        for d in cohorts["ellinor"]["donor_table"]
     ]
-    SP = read_json("data/analysis/spatial_nlrp3.json")
-    secs = [x for x in SP["sections"] if x.get("NLRP3")]
-    D = {
-        "funnel": F,
+    spatial = read_json("data/analysis/spatial_nlrp3.json")
+    secs = [x for x in spatial["sections"] if x.get("NLRP3")]
+    return {
+        "funnel": funnel,
         "cf": cf,
         "orphans": directory_items(),
         "chosen": chosen,
         "af": {
-            "labels": lab,
+            "labels": labels,
             "n": {
                 k: {
                     "units": v["nuclei"],
@@ -111,21 +107,21 @@ def build(snapshot_date):
                     "kind": list(v["suspension"])[0],
                     "groups": v["groups"],
                 }
-                for k, v in A.items()
+                for k, v in cohorts.items()
             },
             "share": share,
             "share_il1b": share_il1b,
             "amb": amb,
             "xs": xs,
             "ellinor_donors": el,
-            "tests": A["ellinor"]["af_tests"],
-            "tests_hulsmans": A["hulsmans"]["af_tests"],
+            "tests": cohorts["ellinor"]["af_tests"],
+            "tests_hulsmans": cohorts["hulsmans"]["af_tests"],
             "comp": {
-                "ellinor": A["ellinor"]["composition"],
-                "hulsmans": A["hulsmans"]["composition"],
+                "ellinor": cohorts["ellinor"]["composition"],
+                "hulsmans": cohorts["hulsmans"]["composition"],
             },
-            "loc": {n: A[n]["loc"]["NLRP3"] for n in A},
-            "cell_share": {n: A[n]["cell_share"] for n in A},
+            "loc": {n: cohorts[n]["loc"]["NLRP3"] for n in cohorts},
+            "cell_share": {n: cohorts[n]["cell_share"] for n in cohorts},
             "spatial": {
                 "sections": [
                     {
@@ -151,19 +147,17 @@ def build(snapshot_date):
                     }
                     for x in secs
                 ],
-                "n_all": len(SP["sections"]),
+                "n_all": len(spatial["sections"]),
                 "n_healthy_all": sum(
-                    1 for x in SP["sections"] if x["set"].startswith("Healthy")
+                    1 for x in spatial["sections"] if x["set"].startswith("Healthy")
                 ),
-                "maps": SP["maps"],
+                "maps": spatial["maps"],
             },
-            "total_units": sum(v["nuclei"] for v in A.values()),
-            "total_donors": sum(v["donors"] for v in A.values()),
+            "total_units": sum(v["nuclei"] for v in cohorts.values()),
+            "total_donors": sum(v["donors"] for v in cohorts.values()),
         },
         "built": snapshot_date,
     }
-
-    return D
 
 
 def main():
