@@ -165,10 +165,6 @@ button {
 select {
   font-size: 15px;
 }
-.toolbar select {
-  font-size: 14px;
-  padding: 6px;
-}
 #grants {
   padding: 48px 0;
   min-height: 80vh;
@@ -331,7 +327,6 @@ header [aria-current="page"] {
   letter-spacing: -1.8px;
 }
 #cover{display:grid;grid-template-columns:1.15fr 1fr;align-items:center;gap:4%;padding:38px 0 46px}
-.eyebrow{font-size:12px;text-transform:uppercase;letter-spacing:.13em;color:#813125;font-weight:650}
 h1{font:normal clamp(68px,7.7vw,107px)/.98 Georgia,"Times New Roman",serif;letter-spacing:-.061em;margin:27px 0}
 h1 em{color:#a03722;font-weight:400}
 .lead p{font-size:clamp(18px,1.55vw,21px);line-height:1.55;max-width:495px;color:#384350;margin-bottom:30px}
@@ -568,5 +563,5 @@ footer {
     display: block;
   }
 }
-@media(max-width:900px){h1{font-size:7.6vw}.eyebrow{font-size:10px}.lead p{font-size:17px}}
+@media(max-width:900px){h1{font-size:7.6vw}.lead p{font-size:17px}}
 @media(max-width:680px){#cover{display:block}.plate{margin:32px auto 0;width:85%}h1{font-size:14vw;margin:18px 0}.lead p{margin-bottom:20px}.read{font-size:15px}.plate img{max-width:340px}}
