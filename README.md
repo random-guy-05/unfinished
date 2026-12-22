@@ -1,14 +1,14 @@
 # Unfinished
 
-Of 2,951 disrupted grants, we identified 31 with at least one aim we could investigate using public data.
+We reviewed 2,951 disrupted grants. For 31, we could investigate at least one aim with public data.
 
-[Explore the grant directory](https://random-guy-05.github.io/unfinished/#grants) · [Read the heart study](https://random-guy-05.github.io/unfinished/) · [Reproduce the analysis](docs/reproduction.md) · [AI disclosure](AI_USAGE.md)
+[Explore the grant directory](https://random-guy-05.github.io/unfinished/#grants) · [Read the heart study](https://random-guy-05.github.io/unfinished/) · [Reproduce the analysis](docs/reproduction.md)
 
 ## Which cells express NLRP3?
 
 The [UC Davis fellowship](https://reporter.nih.gov/project-details/10843764) (`HL168956`) proposed stretching tissue grown from heart muscle cells and fibroblasts to study NLRP3 activation. The proposed tissue omitted macrophages.
 
-We looked at 835,551 cells and nuclei from 147 people across four public studies. Three studies let us compare heart muscle nuclei with macrophages, a type of immune cell. **Macrophages accounted for 62–78% of NLRP3 RNA. Heart muscle accounted for 4–8%.**
+We analyzed 835,551 cells and nuclei from 147 people across four public studies. In the three that allowed a direct comparison, **macrophages accounted for 62–78% of NLRP3 RNA and heart muscle for 4–8%.**
 
 Across three studies, median NLRP3 expression in heart muscle fell at or below our estimate of stray RNA. In all eight [tissue sections](https://random-guy-05.github.io/unfinished/#summary) with enough signal to analyze, NLRP3 tracked macrophage markers. Each spot can contain several cells. Different labs processed healthy and remodeled tissue, limiting direct comparisons.
 
@@ -16,15 +16,15 @@ None of the 32 comparisons between donors with and without atrial fibrillation s
 
 This independent analysis cannot tell us which experiments the original team completed.
 
-## What’s in the directory?
+## Grant directory
 
 Grant Witness listed these awards as disrupted in December 2026. [Review notes](data/directory/directory.csv) · [Earlier searches and count discrepancies](docs/reproduction.md#grant-counts)
 
 | Directory filter | Awards | What it means |
 |---|---:|---|
-| Public data available | 31 | We found a way to address at least one research aim. |
-| Partly feasible | 179 | Public data could answer part of a question. Other parts still need the original team, restricted records or new experiments. |
-| Needs other resources | 2,741 | We couldn’t identify an aim we could address with public data alone. |
+| Public data available | 31 | At least one aim was feasible. |
+| Partly feasible | 179 | Some parts still required the team, restricted data or new experiments. |
+| Needs other resources | 2,741 | No aim we could address with public data alone. |
 
 ## Check and preview the site
 
@@ -33,7 +33,7 @@ python3 scripts/check_site.py
 python3 -m http.server 8000 --bind 127.0.0.1 --directory site
 ```
 
-Open [localhost:8000](http://127.0.0.1:8000/). Both commands use the Python standard library and the saved data.
+Open [localhost:8000](http://127.0.0.1:8000/). No downloads or packages required for preview.
 
 ## Credits and disclosure
 
