@@ -64,8 +64,8 @@ def score(x):
     x = x[keep].copy()
     X = X[keep]
     tot = tot[keep]
-    names = list(x.var_names)
-    idx = {g: names.index(g) for g in names if g in sum(S.values(), []) + TEST}
+    panel = set(TEST).union(*S.values())
+    idx = {g: i for i, g in enumerate(x.var_names) if g in panel}
     lg = lambda g: np.log1p(np.asarray(X[:, idx[g]].todense()).ravel() / tot * 1e4)
     sc_ = {k: np.mean([lg(g) for g in v if g in idx], axis=0) for k, v in S.items()}
     cnt = {g: np.asarray(X[:, idx[g]].todense()).ravel() for g in TEST if g in idx}
@@ -105,24 +105,8 @@ for x in sections():
     row["nlrp3_mac_rich"] = float(y[top].sum() / tot[top].sum() * 1e4)
     row["nlrp3_muscle_rich"] = float(y[musc].sum() / tot[musc].sum() * 1e4)
     if "aCM1" in x.obs:
-        macab = (
-            x.obs[
-                [
-                    k
-                    for k in [
-                        "LYVE1+IGF1+MP",
-                        "LYVE1+TIMD4+MP",
-                        "LYVE1+MP_cycling",
-                        "MoMP",
-                        "CD14+Mo",
-                        "CD16+Mo",
-                    ]
-                    if k in x.obs
-                ]
-            ]
-            .sum(1)
-            .values
-        )
+        markers = ["LYVE1+IGF1+MP", "LYVE1+TIMD4+MP", "LYVE1+MP_cycling", "MoMP", "CD14+Mo", "CD16+Mo"]
+        macab = x.obs[[k for k in markers if k in x.obs]].sum(1).values
         cmab = x.obs[[k for k in x.obs.columns if k.startswith("aCM")]].sum(1).values
         fbab = x.obs[[k for k in x.obs.columns if k.startswith("FB")]].sum(1).values
         Zc = {
