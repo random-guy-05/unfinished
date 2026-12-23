@@ -8,6 +8,7 @@ Unit = donor (pseudobulk); groups: healthy, post-COVID myocarditis, non-COVID my
 
 import scanpy as sc, pandas as pd, numpy as np, json, os, warnings
 from scipy import stats
+from endothelial_gene_sets import SETS
 
 warnings.filterwarnings("ignore")
 W = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -15,19 +16,16 @@ obs = pd.read_parquet(f"{W}/data/census/maatz_obs.parquet")
 E = sc.read_h5ad(f"{W}/data/census/maatz_endothelial.h5ad")
 
 
-def grp(d):
-    d = str(d)
-    return (
-        "Post-COVID myocarditis"
-        if d.startswith("post-COVID")
-        else "Non-COVID myocarditis"
-        if d.startswith("Non-COVID")
-        else "Post-vaccination myocarditis"
-        if d.startswith("Post-Vacc")
-        else "MIS-C"
-        if d.startswith("MIS-C")
-        else "Healthy"
-    )
+def grp(donor):
+    for prefix, group in (
+        ("post-COVID", "Post-COVID myocarditis"),
+        ("Non-COVID", "Non-COVID myocarditis"),
+        ("Post-Vacc", "Post-vaccination myocarditis"),
+        ("MIS-C", "MIS-C"),
+    ):
+        if str(donor).startswith(prefix):
+            return group
+    return "Healthy"
 
 
 for df in (obs, E.obs):
@@ -52,33 +50,17 @@ comp = pd.crosstab(obs.donor_id.astype(str), obs.cell_type.astype(str), normaliz
 donors = donors.join(comp.add_prefix("pct_"))
 
 X = E.X.tocsr() if hasattr(E.X, "tocsr") else E.X
+donor_ids = E.obs.donor_id.astype(str)
 pb = pd.DataFrame(
     {
-        d: np.asarray(X[np.where(E.obs.donor_id.astype(str) == d)[0]].sum(0)).ravel()
-        for d in E.obs.donor_id.astype(str).unique()
+        d: np.asarray(X[np.where(donor_ids == d)[0]].sum(0)).ravel()
+        for d in donor_ids.unique()
     },
     index=E.var_names,
 ).T
-ec_n = E.obs.donor_id.astype(str).value_counts()
+ec_n = donor_ids.value_counts()
 cpm = pb.div(pb.sum(1), axis=0) * 1e6
 lg = np.log2(cpm + 1)
-sets = {
-    "KLF2/4 protective program": ["KLF2", "KLF4", "NOS3", "THBD", "ASS1", "PI16", "TEK"],
-    "Inflammatory activation": ["ICAM1", "VCAM1", "SELE", "SELP", "CCL2", "CXCL2", "IL6", "NFKBIA"],
-    "Interferon response": [
-        "ISG15",
-        "IFI6",
-        "IFIT1",
-        "IFIT3",
-        "MX1",
-        "IFI44L",
-        "STAT1",
-        "CXCL10",
-        "IFITM3",
-    ],
-    "Antigen presentation (MHC II)": ["HLA-DRA", "HLA-DRB1", "HLA-DPA1", "HLA-DPB1", "CD74", "CIITA"],
-    "Pro-thrombotic": ["VWF", "F3", "SERPINE1", "PLAT", "F8"],
-}
 genes = [
     "KLF2",
     "KLF4",
@@ -99,7 +81,7 @@ D = pd.DataFrame(index=lg.index)
 D["group"] = D.index.map(donors.group)
 D["assay"] = D.index.map(donors.assay)
 D["ec_nuclei"] = D.index.map(ec_n)
-for k, g in sets.items():
+for k, g in SETS.items():
     g = [x for x in g if x in lg.columns]
     z = (lg[g] - lg.loc[D.group == "Healthy", g].mean()) / lg[g].std().replace(
         0, 1
@@ -135,7 +117,7 @@ def compare(a, b, cols, sub=None):
     return out
 
 
-feat = list(sets) + [g for g in genes if g in D.columns]
+feat = list(SETS) + [g for g in genes if g in D.columns]
 tests = (
     compare("Post-COVID myocarditis", "Healthy", feat)
     + compare("Post-COVID myocarditis", "Non-COVID myocarditis", feat)
@@ -173,7 +155,7 @@ res = {
     "order": order,
     "nuclei_total": int(len(obs)),
     "ec_nuclei": int(E.n_obs),
-    "donors": donors.reset_index().assign(group=lambda x: x.group).round(2).to_dict("records"),
+    "donors": donors.reset_index().round(2).to_dict("records"),
     "donor_counts": donors.group.value_counts().reindex(order).to_dict(),
     "assay_by_group": pd.crosstab(donors.group, donors.assay).to_dict("index"),
     "ec_donor_table": D.reset_index().rename(columns={"index": "donor_id"}).round(3).to_dict("records"),
@@ -187,7 +169,7 @@ res = {
     .round(2)
     .rename(columns=lambda c: c.replace("pct_", ""))
     .to_dict("index"),
-    "sets": sets,
+    "sets": SETS,
 }
 json.dump(res, open(f"{W}/data/analysis/maatz_results.json", "w"), indent=1, default=str)
 pd.set_option("display.width", 250, "display.max_columns", 30, "display.max_rows", 100)

@@ -5,6 +5,7 @@ from the same marker scores used for GSE266988.
 
 import scanpy as sc, anndata as ad, pandas as pd, numpy as np, scipy.io as sio, json, os, warnings
 from scipy import stats
+from endothelial_gene_sets import CAP1, CAP2, P53
 
 warnings.filterwarnings("ignore")
 W = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -19,33 +20,18 @@ A = A[A.obs.percent_mt < 25].copy()
 sc.pp.normalize_total(A, target_sum=1e4)
 sc.pp.log1p(A)
 sets = {
-    "Cap2": ["Car4", "Apln", "Ednrb", "Tbx2", "Sirpa", "Fibin", "Chst1"],
-    "Cap1": ["Gpihbp1", "Aplnr", "Plvap", "Kit", "Il7r", "Hpgd", "Sema3c"],
-    "p53": [
-        "Cdkn1a",
-        "Mdm2",
-        "Bax",
-        "Eda2r",
-        "Phlda3",
-        "Ccng1",
-        "Zmat3",
-        "Trp53inp1",
-        "Aen",
-        "Sesn2",
-        "Bbc3",
-        "Gtse1",
-        "Ei24",
-    ],
+    "Cap2": CAP2,
+    "Cap1": CAP1,
+    "p53": P53,
 }
 for k, g in sets.items():
     sc.tl.score_genes(A, [x for x in g if x in A.var_names], score_name=k, random_state=0)
 cdk = A[:, "Cdkn1a"].X
 A.obs["p21"] = np.asarray(cdk.todense()).ravel() > 0
-auth = A.obs.CellType_finename.map(
+A.obs["cap_auth"] = A.obs.CellType_finename.map(
     {"CAR4+ Endothelial Cells": "Cap2", "PLVAP+ Endothelial Cells": "Cap1"}
 )
-A.obs["cap_auth"] = auth
-cap_cells = A.obs.CellType_finename.isin(["CAR4+ Endothelial Cells", "PLVAP+ Endothelial Cells"])
+cap_cells = A.obs.cap_auth.notna()
 A.obs["cap_mark"] = np.where(cap_cells, np.where(A.obs.Cap2 > A.obs.Cap1, "Cap2", "Cap1"), None)
 agree = float((A.obs.loc[cap_cells, "cap_mark"] == A.obs.loc[cap_cells, "cap_auth"]).mean())
 

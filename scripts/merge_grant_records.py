@@ -4,17 +4,10 @@ import json
 from pathlib import Path
 
 import pandas as pd
-from grant_cohort import EXCLUDED_ACTIVITIES
+from grant_cohort import disrupted_research
 
 grants = pd.read_csv("data/nih-grants-all.csv")
-grants = (
-    grants[
-        (grants["Current Status"] == "Disrupted")
-        & ~grants["Activity Code"].str.match(EXCLUDED_ACTIVITIES)
-    ]
-    .drop_duplicates("Award ID")
-    .copy()
-)
+grants = grants.loc[disrupted_research(grants)].drop_duplicates("Award ID").copy()
 publication_links = json.loads(Path("data/link_cache.json").read_text())
 awards = json.loads(Path("data/reporter_cache.json").read_text())
 description = (

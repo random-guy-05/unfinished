@@ -13,6 +13,7 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from scipy import stats
+from endothelial_gene_sets import CAP1, CAP2, P53
 
 warnings.filterwarnings("ignore")
 W = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -105,29 +106,15 @@ sc.pp.neighbors(E, n_neighbors=20)
 sc.tl.umap(E, random_state=0)
 sc.tl.leiden(E, resolution=0.6, flavor="igraph", n_iterations=2, key_added="ecl", random_state=0)
 sets = {
-    "Cap2 (aCap, Car4+)": ["Car4", "Apln", "Ednrb", "Tbx2", "Sirpa", "Fibin", "Chst1"],
-    "Cap1 (gCap)": ["Gpihbp1", "Aplnr", "Plvap", "Kit", "Il7r", "Hpgd", "Sema3c"],
+    "Cap2 (aCap, Car4+)": CAP2,
+    "Cap1 (gCap)": CAP1,
     "Artery": ["Gja5", "Bmx", "Efnb2", "Dkk2"],
     "Vein": ["Slc6a2", "Vwf", "Nr2f2", "Prss23"],
     "Lymphatic": ["Prox1", "Ccl21a", "Mmrn1", "Reln"],
     "Proliferating": ["Mki67", "Top2a", "Cenpf", "Birc5"],
 }
 prog = {
-    "p53 targets": [
-        "Cdkn1a",
-        "Mdm2",
-        "Bax",
-        "Eda2r",
-        "Phlda3",
-        "Ccng1",
-        "Zmat3",
-        "Trp53inp1",
-        "Aen",
-        "Sesn2",
-        "Bbc3",
-        "Gtse1",
-        "Ei24",
-    ],
+    "p53 targets": P53,
     "Oxidative stress": ["Hmox1", "Nqo1", "Srxn1", "Txnrd1", "Gclm", "Gsta3", "Slc7a11"],
     "Growth factors": ["Vegfa", "Pdgfb", "Hbegf", "Angpt2", "Edn1", "Kitl"],
 }
@@ -135,9 +122,8 @@ for k, g in {**sets, **prog}.items():
     sc.tl.score_genes(E, [x for x in g if x in E.var_names], score_name=k, random_state=0)
 S = E.obs.groupby("ecl")[list(sets)].mean()
 Z = (S - S.mean()) / S.std()
-E.obs["subtype"] = E.obs.ecl.map(Z.idxmax(1)).astype(str)
 prox = E.obs.groupby("ecl").apply(lambda s: float(gm(E[s.index], ["Prox1"]).mean()))
-lab = Z.idxmax(1).copy()
+lab = Z.idxmax(1)
 lab[(lab == "Lymphatic") & (prox < 0.5)] = "Vein"
 E.obs["subtype"] = E.obs.ecl.map(lab).astype(str)
 marker_table = E.obs.groupby("ecl").apply(
@@ -171,7 +157,7 @@ E.obs["subtype_fine"] = E.obs.subtype
 enrich = ((ct.get("HOX_Tekmut1", 0) + ct.get("HOX_Tekmut2", 0)) / 2 + 1e-4) / (
     ct.get("HOX_wildtype", 0) + 1e-4
 )
-capcl = [c for c in Z.index if Z.idxmax(1)[c] in caps]
+capcl = lab.index[lab.isin(caps)]
 trans_cl = enrich.loc[capcl].idxmax()
 trans_fold = float(enrich.loc[trans_cl])
 if trans_fold >= 2:
@@ -203,10 +189,9 @@ if "Transitional capillary" in set(E.obs.subtype_fine):
 comp = (pd.crosstab(E.obs.label, E.obs.subtype_fine, normalize="index") * 100).reindex(order).round(1)
 cnt = pd.crosstab(E.obs.label, E.obs.subtype_fine).reindex(order).fillna(0)
 cap1_share = (cnt["Cap1 (gCap)"] / cnt[caps].sum(1) * 100).round(1)
-capE = E.obs[E.obs.subtype_fine.isin(caps + ["Transitional capillary"])]
-progs = capE.groupby(["label", "subtype_fine"])[list(prog)].mean().round(3)
 E.obs["Cdkn1a"] = gm(E, ["Cdkn1a"])
 capE = E.obs[E.obs.subtype_fine.isin(caps + ["Transitional capillary"])]
+progs = capE.groupby(["label", "subtype_fine"])[list(prog)].mean().round(3)
 p21_ec = (
     capE.groupby(["label", "subtype_fine"])
     .Cdkn1a.apply(lambda x: (x > 0).mean() * 100)

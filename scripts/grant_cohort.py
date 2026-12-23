@@ -9,6 +9,12 @@ CARDIAC_TERMS = (
 )
 
 
+def disrupted_research(grants):
+    return grants["Current Status"].eq("Disrupted") & ~grants["Activity Code"].str.match(
+        EXCLUDED_ACTIVITIES, na=True
+    )
+
+
 def classify_awards(path="data/nih-grants-all.csv"):
     awards = pd.read_csv(path).drop_duplicates("Award ID").set_index("Award ID")
     description = (

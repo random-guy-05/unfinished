@@ -135,7 +135,7 @@ function render(D) {
     ["Cell type", "Gene", "Adjusted p"],
     A.tests.map((t) => [t.ct, t.gene, t.p_bh]),
   );
-  $("spatial").innerHTML =
+  $("section-results").innerHTML =
     "<h3>NLRP3 per 1 SD increase in marker signal</h3>" +
     table(
       ["Section", "Macrophage", "Muscle"],

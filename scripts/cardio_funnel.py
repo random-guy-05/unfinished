@@ -4,7 +4,7 @@ import json
 from pathlib import Path
 
 import pandas as pd
-from grant_cohort import EXCLUDED_ACTIVITIES, classify_awards
+from grant_cohort import disrupted_research, classify_awards
 
 
 def percent(part, total):
@@ -14,11 +14,9 @@ def percent(part, total):
 def summarize(awards, scored, provenance):
     disrupted = awards["Current Status"].eq("Disrupted")
     cardiac = awards["cardio"]
-    research = (
-        cardiac
-        & disrupted
-        & ~awards["Activity Code"].str.match(EXCLUDED_ACTIVITIES, na=True)
-    )
+    research = cardiac & disrupted_research(awards)
+    cardiac_count = int(cardiac.sum())
+    still_cut = int((cardiac & disrupted).sum())
     candidates = scored.reindex(awards.index[research])
     orphaned = candidates.loc[candidates["orphaned"].eq(True)]
     records = []
@@ -41,11 +39,9 @@ def summarize(awards, scored, provenance):
     return {
         "all_nih": len(awards),
         "all_still_cut_pct": percent(int(disrupted.sum()), len(awards)),
-        "cardio_all": int(cardiac.sum()),
-        "cardio_still_cut": int((cardiac & disrupted).sum()),
-        "cardio_still_cut_pct": percent(
-            int((cardiac & disrupted).sum()), int(cardiac.sum())
-        ),
+        "cardio_all": cardiac_count,
+        "cardio_still_cut": still_cut,
+        "cardio_still_cut_pct": percent(still_cut, cardiac_count),
         "cardio_research_still_cut": int(research.sum()),
         "cardio_orphaned": len(records),
         "cardio_orphaned_papers": sum((row["pmid"] or 0) > 0 for row in records),

@@ -7,7 +7,7 @@ import urllib.parse
 from pathlib import Path
 
 import pandas as pd
-from grant_cohort import EXCLUDED_ACTIVITIES
+from grant_cohort import disrupted_research
 
 EUTILS = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/"
 CACHE = Path("data/link_cache.json")
@@ -40,10 +40,7 @@ def get(path, **params):
 
 
 d = pd.read_csv("data/nih-grants-all.csv")
-d = d[
-    (d["Current Status"] == "Disrupted")
-    & ~d["Activity Code"].str.match(EXCLUDED_ACTIVITIES)
-]
+d = d.loc[disrupted_research(d)]
 txt = (d["Grant Title"].fillna("") + " " + d["Grant Abstract"].fillna("")).str.lower()
 pri = txt.str.contains(
     r"\b(?:heart|cardiac|cardiomyocyte|myocard\w*|embryo\w*|organogenesis|morphogenesis|congenital|birth defect\w*|fetal|organoid\w*|gastrulation|neural crest)\b"

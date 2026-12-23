@@ -1,30 +1,29 @@
 #bars,
 #ratios,
-#spatial {
+#section-results {
   margin: 30px 0;
 }
-.row {
-  display: grid;
-  grid-template-columns: 155px 1fr 70px;
-  align-items: center;
-  gap: 12px;
-  font-size: 16px;
-  margin: 10px 0;
+#dots {
+  font-size: 14px;
 }
-.bar {
-  height: 19px;
-  background: #e6e0dc;
+.track {
+  position: relative;
+  height: 23px;
+  margin: 3px 4px 12px;
 }
-.bar b {
-  display: block;
+.track em {
+  position: absolute;
   height: 100%;
-  background: #ca422b;
+  border-left: 1px solid var(--ink);
 }
-.row + .row .mus {
-  background: #42254c;
-}
-.row strong {
-  text-align: right;
+.track span {
+  position: absolute;
+  width: 7px;
+  height: 7px;
+  margin-left: -3.5px;
+  border-radius: 50%;
+  background: var(--accent);
+  opacity: .65;
 }
 h3 {
   font-size: 18px;
@@ -63,17 +62,11 @@ summary {
 details p {
   margin: 12px 0 0;
 }
-.filters {
-  gap: 12px;
-}
 .filters input {
   flex: 1;
 }
 #list {
   margin-top: 18px;
-}
-#list summary {
-  font: 22px/1.35 Georgia;
 }
 summary .num {
   margin-right: 18px;
@@ -92,7 +85,6 @@ summary .num {
 }
 body {
   margin: 0;
-  color: #152537;
   font:
     17px/1.65 Public,
     Arial,
@@ -144,9 +136,6 @@ figcaption {
   margin: 0;
   padding: 12px 18px;
 }
-figcaption b {
-  color: #142f49;
-}
 #probe {
   font-size: 13px;
   margin-top: 5px;
@@ -166,7 +155,7 @@ select {
   font-size: 15px;
 }
 #grants {
-  padding: 48px 0;
+  padding: 56px 0 48px;
   min-height: 80vh;
 }
 #grants h2 {
@@ -194,20 +183,10 @@ button {
 footer {
   border-top: 1px solid #cbd4de;
   flex-wrap: wrap;
-  padding: 30px 0;
   font-size: 14px;
 }
 footer span {
   order: 1;
-}
-.row {
-  grid-template-columns: 120px 1fr 60px;
-}
-.bar {
-  background: #ebeff2;
-}
-.row + .row .mus {
-  background: #163855;
 }
 #map {
   display: grid;
@@ -238,14 +217,14 @@ footer span {
 }
 .layers {
   justify-content: center;
-  margin: 22px 0 15px;
+  margin: 24px 0 15px;
   font-size: 15px;
 }
 .layers input {
   vertical-align: middle;
   width: 16px;
   height: 16px;
-  accent-color: #c11252;
+  accent-color: #bd411e;
   margin: 0 7px 0 0;
 }
 .layers label,
@@ -258,16 +237,6 @@ summary {
 figcaption {
   text-align: center;
   padding-bottom: 0;
-}
-#grants {
-  padding-top: 56px;
-}
-.filters {
-  gap: 10px;
-}
-footer {
-  flex-wrap: wrap;
-  gap: 18px;
 }
 
 :root {
@@ -467,12 +436,6 @@ h1 em{color:#a03722;font-weight:400}
   border-block: 1px solid var(--line);
   padding: 20px 0;
 }
-.layers {
-  margin-top: 24px;
-}
-.layers input {
-  accent-color: #bd411e;
-}
 footer {
   padding: 25px 0;
 }
@@ -512,9 +475,6 @@ footer {
   .code {
     display: none;
   }
-  h1 {
-    font-size: 44px;
-  }
   .legend {
     gap: 9px;
     font-size: 11px;
@@ -526,9 +486,6 @@ footer {
   }
   #numbers table {
     min-width: 405px;
-  }
-  .layers {
-    flex-wrap: wrap;
   }
   #map {
     grid-template-columns: 1fr;
@@ -542,7 +499,7 @@ footer {
   .viewer,
   #bars,
   #ratios,
-  #spatial {
+  #section-results {
     padding: 15px;
   }
   .layers {
@@ -553,11 +510,6 @@ footer {
   td,
   th {
     font-size: 13px;
-  }
-  .row {
-    grid-template-columns: 103px 1fr 48px;
-    gap: 6px;
-    font-size: 14px;
   }
   #list .num {
     display: block;

@@ -6,7 +6,7 @@ import time
 from pathlib import Path
 
 import pandas as pd
-from grant_cohort import EXCLUDED_ACTIVITIES
+from grant_cohort import disrupted_research
 
 CACHE = Path("data/reporter_cache.json")
 PAGE_SIZE = 500
@@ -75,10 +75,7 @@ def fetch_projects(projects):
 def update_cache(batch_size=1):
     cache = json.loads(CACHE.read_text()) if CACHE.exists() else {}
     grants = pd.read_csv("data/nih-grants-all.csv")
-    eligible = grants["Current Status"].eq("Disrupted") & ~grants[
-        "Activity Code"
-    ].str.match(EXCLUDED_ACTIVITIES, na=True)
-    awards = grants.loc[eligible].drop_duplicates("Award ID")
+    awards = grants.loc[disrupted_research(grants)].drop_duplicates("Award ID")
     pending = [
         (award, code + award)
         for award, code in zip(awards["Award ID"], awards["Activity Code"])

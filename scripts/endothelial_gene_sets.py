@@ -10,3 +10,7 @@ EXTRA = ['ACE2', 'PLCG2', 'PECAM1', 'CDH5', 'ERG', 'HIF1A', 'VEGFA', 'ANGPT2', '
 GENES = sorted({g for v in SETS.values() for g in v} | set(EXTRA))
 
 QUIESCENCE = ['KLF2', 'ID1', 'ID3', 'KANK3', 'RGCC']
+
+CAP2 = ['Car4', 'Apln', 'Ednrb', 'Tbx2', 'Sirpa', 'Fibin', 'Chst1']
+CAP1 = ['Gpihbp1', 'Aplnr', 'Plvap', 'Kit', 'Il7r', 'Hpgd', 'Sema3c']
+P53 = ['Cdkn1a', 'Mdm2', 'Bax', 'Eda2r', 'Phlda3', 'Ccng1', 'Zmat3', 'Trp53inp1', 'Aen', 'Sesn2', 'Bbc3', 'Gtse1', 'Ei24']
